@@ -163,29 +163,6 @@
       "updatedAt": "2026-11-30T21:01:48.231Z"
     },
     {
-      "id": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "fallbackSelectors": [],
-      "currency": null,
-      "active": true,
-      "checkIntervalMinutes": 5,
-      "lastKnownPriceText": "25.59",
-      "lastKnownPriceKey": "25.59|",
-      "lastKnownPriceAmount": 25.59,
-      "lastKnownCurrency": null,
-      "lastKnownScreenshotUrl": "/data/screenshots/439f6fd8-20261114_090724.png",
-      "lastCheckedAt": "2026-11-30T21:06:32.991Z",
-      "lastChangedAt": "2026-11-02T11:07:49.330Z",
-      "lastStatus": "error",
-      "baselineRequested": false,
-      "createdAt": "2026-11-02T11:03:06.174Z",
-      "updatedAt": "2026-11-30T21:06:33.006Z"
-    },
-    {
       "id": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
       "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
       "hostname": "www.ozone.bg",
@@ -2581,36 +2558,6 @@
       }
     },
     {
-      "id": "18c00edb-c32b-4676-8d8b-833d981c5490",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-02T11:07:49.330Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261102_110749.png",
-      "status": "baseline",
-      "errorMessage": null,
-      "changeType": "baseline",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "13.87.231.99",
-        "isTor": false,
-        "checkedAt": "2026-11-02T11:07:41.867Z",
-        "error": null
-      }
-    },
-    {
       "id": "7d0f6e78-cce6-4e62-932b-e94653def2e1",
       "watchTargetId": "5d5ea20f-20e6-4fd7-831d-d02e8d823df8",
       "productUrl": "https://www.imot.bg/obiava-1a179312194157346-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -3027,66 +2974,6 @@
         "ip": "20.29.31.247",
         "isTor": false,
         "checkedAt": "2026-11-02T20:07:00.636Z",
-        "error": null
-      }
-    },
-    {
-      "id": "ce445bde-f91b-454e-bc88-ca8eb9fddf80",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-02T20:08:53.531Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261102_200853.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "20.29.31.247",
-        "isTor": false,
-        "checkedAt": "2026-11-02T20:07:00.636Z",
-        "error": null
-      }
-    },
-    {
-      "id": "39be4c97-982c-418b-bd03-6e0e2a5a3196",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-03T03:24:15.581Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261103_032415.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "172.215.146.227",
-        "isTor": false,
-        "checkedAt": "2026-11-03T03:24:08.993Z",
         "error": null
       }
     },
@@ -3511,66 +3398,6 @@
       }
     },
     {
-      "id": "5b2a11e2-b64f-4471-9e1d-7702c0f870b1",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-03T11:47:43.907Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261103_114743.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "57.154.172.161",
-        "isTor": false,
-        "checkedAt": "2026-11-03T11:45:11.264Z",
-        "error": null
-      }
-    },
-    {
-      "id": "dfbe38d9-5210-483c-9393-94f7b5385d26",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-03T19:19:36.189Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261103_191936.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "172.215.147.162",
-        "isTor": false,
-        "checkedAt": "2026-11-03T19:19:31.162Z",
-        "error": null
-      }
-    },
-    {
       "id": "d62a6a1a-8ac9-453a-86fb-a3dcd728e045",
       "watchTargetId": "5d5ea20f-20e6-4fd7-831d-d02e8d823df8",
       "productUrl": "https://www.imot.bg/obiava-1a179312194157346-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -3987,66 +3814,6 @@
         "ip": "132.196.36.86",
         "isTor": false,
         "checkedAt": "2026-11-04T00:30:53.184Z",
-        "error": null
-      }
-    },
-    {
-      "id": "4acbaf73-7ca8-4bd3-b7af-acb8ffa460cd",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-04T00:32:50.046Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261104_003250.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "132.196.36.86",
-        "isTor": false,
-        "checkedAt": "2026-11-04T00:30:53.184Z",
-        "error": null
-      }
-    },
-    {
-      "id": "27310898-b052-4e24-b65b-1c9087449a46",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-04T08:50:09.383Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261104_085009.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "48.217.140.225",
-        "isTor": false,
-        "checkedAt": "2026-11-04T08:50:02.070Z",
         "error": null
       }
     },
@@ -4471,60 +4238,6 @@
       }
     },
     {
-      "id": "82538116-99f6-48f6-b5b7-77bb873d52b6",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-04T17:57:02.931Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/\", waiting until \"domcontentloaded\"\n",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "52.161.55.203",
-        "isTor": false,
-        "checkedAt": "2026-11-04T17:52:22.430Z",
-        "error": null
-      }
-    },
-    {
-      "id": "0d36f1ce-9ac4-4c3f-ade2-e82509723628",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-04T23:28:54.854Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/\", waiting until \"domcontentloaded\"\n",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "40.116.93.50",
-        "isTor": false,
-        "checkedAt": "2026-11-04T23:26:45.630Z",
-        "error": null
-      }
-    },
-    {
       "id": "59c32df0-6d2e-456c-881a-4416f6b58ac1",
       "watchTargetId": "5d5ea20f-20e6-4fd7-831d-d02e8d823df8",
       "productUrl": "https://www.imot.bg/obiava-1a179312194157346-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -4942,63 +4655,6 @@
       }
     },
     {
-      "id": "de5c7651-a7bf-42ac-a969-193e116de95d",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-05T06:01:18.372Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/\", waiting until \"domcontentloaded\"\n",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "20.55.117.94",
-        "isTor": false,
-        "checkedAt": "2026-11-05T05:55:49.231Z",
-        "error": null
-      }
-    },
-    {
-      "id": "fcf9db3e-b203-4097-9780-32040a45b037",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-05T14:25:14.469Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261105_142514.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "98.89.53.239",
-        "isTor": false,
-        "checkedAt": "2026-11-05T14:25:04.165Z",
-        "error": null
-      }
-    },
-    {
       "id": "1c029dd4-174d-4c75-b576-b20f2854f8f3",
       "watchTargetId": "5d5ea20f-20e6-4fd7-831d-d02e8d823df8",
       "productUrl": "https://www.imot.bg/obiava-1a179312194157346-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -5412,66 +5068,6 @@
         "ip": "20.98.142.50",
         "isTor": false,
         "checkedAt": "2026-11-05T21:50:59.113Z",
-        "error": null
-      }
-    },
-    {
-      "id": "cbb1284c-4a48-4d2e-b030-abdebab2752d",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-05T21:52:58.308Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261105_215258.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "20.98.142.50",
-        "isTor": false,
-        "checkedAt": "2026-11-05T21:50:59.113Z",
-        "error": null
-      }
-    },
-    {
-      "id": "7b06cc1c-f143-4dec-bfc5-9f38678fd8ad",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-06T02:07:12.525Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261106_020712.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "172.214.97.233",
-        "isTor": false,
-        "checkedAt": "2026-11-06T02:07:06.656Z",
         "error": null
       }
     },
@@ -5922,66 +5518,6 @@
         "ip": "20.168.103.3",
         "isTor": false,
         "checkedAt": "2026-11-06T08:36:59.298Z",
-        "error": null
-      }
-    },
-    {
-      "id": "d5278be1-a766-42ac-a31b-4db213161b56",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-06T08:39:32.664Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261106_083932.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "20.168.103.3",
-        "isTor": false,
-        "checkedAt": "2026-11-06T08:36:59.298Z",
-        "error": null
-      }
-    },
-    {
-      "id": "daeba5ed-6ad9-485e-ba13-99106b6ca914",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-06T11:57:01.339Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261106_115701.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "20.119.87.97",
-        "isTor": false,
-        "checkedAt": "2026-11-06T11:56:55.740Z",
         "error": null
       }
     },
@@ -6466,66 +6002,6 @@
       }
     },
     {
-      "id": "f7b2219c-db34-431c-ad6b-0017c1027da8",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-06T19:09:35.493Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261106_190935.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "20.168.125.113",
-        "isTor": false,
-        "checkedAt": "2026-11-06T19:07:23.412Z",
-        "error": null
-      }
-    },
-    {
-      "id": "191255f5-f182-4679-b514-fbf387e69b91",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-07T00:00:50.364Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261107_000050.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "172.169.254.192",
-        "isTor": false,
-        "checkedAt": "2026-11-07T00:00:38.121Z",
-        "error": null
-      }
-    },
-    {
       "id": "3ba37575-cb7e-4c92-add5-1ff8e22387b2",
       "watchTargetId": "5d5ea20f-20e6-4fd7-831d-d02e8d823df8",
       "productUrl": "https://www.imot.bg/obiava-1a179312194157346-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -6996,66 +6472,6 @@
         "ip": "172.184.210.52",
         "isTor": false,
         "checkedAt": "2026-11-07T05:47:01.370Z",
-        "error": null
-      }
-    },
-    {
-      "id": "fc298f08-a128-4a36-9cfb-e07dd42601ee",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-07T05:49:50.543Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261107_054950.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "172.184.210.52",
-        "isTor": false,
-        "checkedAt": "2026-11-07T05:47:01.370Z",
-        "error": null
-      }
-    },
-    {
-      "id": "cf308dac-6020-4087-8f05-ef86c142984b",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-07T12:43:46.588Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261107_124346.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "48.217.155.23",
-        "isTor": false,
-        "checkedAt": "2026-11-07T12:43:39.663Z",
         "error": null
       }
     },
@@ -7537,66 +6953,6 @@
       }
     },
     {
-      "id": "24920d9d-e275-4067-95bb-615c708e36a0",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-07T18:38:08.767Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261107_183808.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "172.178.118.192",
-        "isTor": false,
-        "checkedAt": "2026-11-07T18:33:46.363Z",
-        "error": null
-      }
-    },
-    {
-      "id": "12935195-d658-4232-83b0-0fc0f7d36621",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-07T23:32:23.168Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261107_233223.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "13.86.110.214",
-        "isTor": false,
-        "checkedAt": "2026-11-07T23:32:17.528Z",
-        "error": null
-      }
-    },
-    {
       "id": "0f2e9100-2cb1-40b7-98cf-733583a59093",
       "watchTargetId": "5d5ea20f-20e6-4fd7-831d-d02e8d823df8",
       "productUrl": "https://www.imot.bg/obiava-1a179312194157346-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -8064,66 +7420,6 @@
         "ip": "13.71.226.20",
         "isTor": false,
         "checkedAt": "2026-11-08T05:22:33.461Z",
-        "error": null
-      }
-    },
-    {
-      "id": "efcace21-5b76-44b4-8e08-70c3821b974e",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-08T05:24:57.414Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261108_052457.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "13.71.226.20",
-        "isTor": false,
-        "checkedAt": "2026-11-08T05:22:33.461Z",
-        "error": null
-      }
-    },
-    {
-      "id": "93d6bca8-44da-41ad-9407-bbb9e4c01f4e",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-08T13:01:14.572Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261108_130114.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "20.118.31.201",
-        "isTor": false,
-        "checkedAt": "2026-11-08T13:01:09.728Z",
         "error": null
       }
     },
@@ -8608,66 +7904,6 @@
       }
     },
     {
-      "id": "7d634222-4f00-4755-b4d3-17ab678859dd",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-08T18:45:53.787Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261108_184553.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "40.75.131.20",
-        "isTor": false,
-        "checkedAt": "2026-11-08T18:43:36.030Z",
-        "error": null
-      }
-    },
-    {
-      "id": "8c494416-7f96-450b-9246-296fc95c0118",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-08T23:30:59.706Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261108_233059.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "135.119.109.144",
-        "isTor": false,
-        "checkedAt": "2026-11-08T23:30:55.678Z",
-        "error": null
-      }
-    },
-    {
       "id": "d6805790-6ca1-4641-a5d6-5630223b0b27",
       "watchTargetId": "5d5ea20f-20e6-4fd7-831d-d02e8d823df8",
       "productUrl": "https://www.imot.bg/obiava-1a179312194157346-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -9141,66 +8377,6 @@
         "ip": "52.159.247.72",
         "isTor": false,
         "checkedAt": "2026-11-09T08:10:43.733Z",
-        "error": null
-      }
-    },
-    {
-      "id": "6213aa1e-0fa3-4b0e-a131-742704843eaa",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-09T08:15:00.870Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261109_081500.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "52.159.247.72",
-        "isTor": false,
-        "checkedAt": "2026-11-09T08:10:43.733Z",
-        "error": null
-      }
-    },
-    {
-      "id": "06cae2cc-b378-4879-b508-ba1fe8ed381a",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-09T15:43:14.880Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261109_154314.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "20.98.135.196",
-        "isTor": false,
-        "checkedAt": "2026-11-09T15:43:09.963Z",
         "error": null
       }
     },
@@ -9685,66 +8861,6 @@
       }
     },
     {
-      "id": "3d9d68ad-57e0-48c5-95c7-7231bdffb889",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-10T00:05:58.394Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261110_000558.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "20.99.244.145",
-        "isTor": false,
-        "checkedAt": "2026-11-10T00:03:09.473Z",
-        "error": null
-      }
-    },
-    {
-      "id": "7f6f010a-a6d2-40d0-b7c8-d4cceefe1e18",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-10T07:06:33.195Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261110_070633.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "172.203.206.160",
-        "isTor": false,
-        "checkedAt": "2026-11-10T07:06:26.842Z",
-        "error": null
-      }
-    },
-    {
       "id": "feb2262b-91e3-4f30-8576-7457b8d9ed63",
       "watchTargetId": "5d5ea20f-20e6-4fd7-831d-d02e8d823df8",
       "productUrl": "https://www.imot.bg/obiava-1a179312194157346-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -10218,66 +9334,6 @@
         "ip": "20.106.53.53",
         "isTor": false,
         "checkedAt": "2026-11-10T16:17:44.455Z",
-        "error": null
-      }
-    },
-    {
-      "id": "2a1fc7bb-f8b9-43ab-9eee-4809831d900a",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-10T16:19:51.373Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261110_161951.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "20.106.53.53",
-        "isTor": false,
-        "checkedAt": "2026-11-10T16:17:44.455Z",
-        "error": null
-      }
-    },
-    {
-      "id": "5a3176bc-0c75-41c5-a37f-a34eeeafeb5b",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-10T23:01:05.441Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261110_230105.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "74.235.142.23",
-        "isTor": false,
-        "checkedAt": "2026-11-10T23:01:00.746Z",
         "error": null
       }
     },
@@ -10762,66 +9818,6 @@
       }
     },
     {
-      "id": "fae0925d-70c2-4117-8c8f-b48ba7e71ce4",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-11T05:32:21.200Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261111_053221.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "57.151.108.183",
-        "isTor": false,
-        "checkedAt": "2026-11-11T05:30:04.016Z",
-        "error": null
-      }
-    },
-    {
-      "id": "1ca492a7-e01c-48e0-97b3-fa8b26e25fc7",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-11T21:09:21.262Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261111_210921.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "4.249.22.90",
-        "isTor": false,
-        "checkedAt": "2026-11-11T21:09:15.083Z",
-        "error": null
-      }
-    },
-    {
       "id": "73a7dfff-8e79-4469-8ec9-ffaee0579c3d",
       "watchTargetId": "5d5ea20f-20e6-4fd7-831d-d02e8d823df8",
       "productUrl": "https://www.imot.bg/obiava-1a179312194157346-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -11302,66 +10298,6 @@
       }
     },
     {
-      "id": "d684ed09-f357-4b88-90a7-ad3aca09ccc3",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-12T02:48:22.566Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261112_024822.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "74.249.7.4",
-        "isTor": false,
-        "checkedAt": "2026-11-12T02:46:17.143Z",
-        "error": null
-      }
-    },
-    {
-      "id": "72aae32a-4e4f-4d88-9e38-c6e7bac8272b",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-12T12:24:23.802Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261112_122423.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "130.131.215.86",
-        "isTor": false,
-        "checkedAt": "2026-11-12T12:24:21.249Z",
-        "error": null
-      }
-    },
-    {
       "id": "7dad6978-b4e6-41b6-9f59-cfab57555fb8",
       "watchTargetId": "5d5ea20f-20e6-4fd7-831d-d02e8d823df8",
       "productUrl": "https://www.imot.bg/obiava-1a179312194157346-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -11838,66 +10774,6 @@
         "ip": "74.235.126.80",
         "isTor": false,
         "checkedAt": "2026-11-12T21:23:38.261Z",
-        "error": null
-      }
-    },
-    {
-      "id": "d5974f55-4122-415c-ac79-afc7356ecc8c",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-12T21:25:43.583Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261112_212543.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "74.235.126.80",
-        "isTor": false,
-        "checkedAt": "2026-11-12T21:23:38.261Z",
-        "error": null
-      }
-    },
-    {
-      "id": "688942b3-da32-4b6d-94de-b1aaeb4c197b",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-13T02:29:41.389Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261113_022941.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "172.206.103.30",
-        "isTor": false,
-        "checkedAt": "2026-11-13T02:29:35.210Z",
         "error": null
       }
     },
@@ -12408,66 +11284,6 @@
         "ip": "20.221.60.146",
         "isTor": false,
         "checkedAt": "2026-11-13T08:51:32.739Z",
-        "error": null
-      }
-    },
-    {
-      "id": "0e120441-167a-49d5-98da-74541b6877e0",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-13T08:53:06.683Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261113_085306.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "20.221.60.146",
-        "isTor": false,
-        "checkedAt": "2026-11-13T08:51:32.739Z",
-        "error": null
-      }
-    },
-    {
-      "id": "777b4bc9-17c6-4b48-a7ab-4d8eff859dd4",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-13T11:59:34.389Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261113_115934.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "4.236.94.118",
-        "isTor": false,
-        "checkedAt": "2026-11-13T11:59:29.426Z",
         "error": null
       }
     },
@@ -13012,66 +11828,6 @@
       }
     },
     {
-      "id": "d5323435-059a-4ae1-a4c1-fc9677c5abb9",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-13T19:32:12.087Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261113_193212.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "52.233.87.95",
-        "isTor": false,
-        "checkedAt": "2026-11-13T19:29:14.225Z",
-        "error": null
-      }
-    },
-    {
-      "id": "2d7c94f3-ffd7-44d9-97e2-088559dcddf8",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-14T00:48:43.917Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261114_004843.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "48.217.148.86",
-        "isTor": false,
-        "checkedAt": "2026-11-14T00:48:38.943Z",
-        "error": null
-      }
-    },
-    {
       "id": "9b585ef8-3a3e-4e18-8b7e-e9b476f31b44",
       "watchTargetId": "5d5ea20f-20e6-4fd7-831d-d02e8d823df8",
       "productUrl": "https://www.imot.bg/obiava-1a179312194157346-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -13609,36 +12365,6 @@
       }
     },
     {
-      "id": "672f603b-e36a-414d-b6ae-245eda0ab841",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-14T08:52:11.473Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261114_085211.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
-      "network": {
-        "route": "direct",
-        "ip": "13.88.143.241",
-        "isTor": false,
-        "checkedAt": "2026-11-14T08:47:41.210Z",
-        "error": null
-      }
-    },
-    {
       "id": "ace9d418-a317-4513-8ad6-1a131f38c0f7",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -13660,36 +12386,6 @@
       "errorMessage": null,
       "changeType": "baseline",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "3.42.157.168",
-        "isTor": false,
-        "checkedAt": "2026-11-14T09:07:03.137Z",
-        "error": null
-      }
-    },
-    {
-      "id": "150ad4ae-0774-4c3a-9c39-9812c93681b2",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "25.59",
-      "selectedText": "25.59",
-      "currency": null,
-      "price": {
-        "amount": 25.59,
-        "currency": null
-      },
-      "capturedAt": "2026-11-14T09:07:24.594Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/439f6fd8-20261114_090724.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "25.59|",
       "network": {
         "route": "direct",
         "ip": "3.42.157.168",
@@ -14239,33 +12935,6 @@
       }
     },
     {
-      "id": "29a989aa-d425-4310-bae7-508a5ddbbf41",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-14T16:31:38.646Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "52.230.181.235",
-        "isTor": false,
-        "checkedAt": "2026-11-14T16:28:03.465Z",
-        "error": null
-      }
-    },
-    {
       "id": "37700aad-e142-41a5-b750-1725dee38dd9",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -14317,33 +12986,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.215.231.158",
-        "isTor": false,
-        "checkedAt": "2026-11-14T22:10:35.246Z",
-        "error": null
-      }
-    },
-    {
-      "id": "a743f321-a39b-4a8d-ac4c-205bd8e8fd05",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-14T22:12:11.168Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "172.215.231.158",
@@ -14893,33 +13535,6 @@
       }
     },
     {
-      "id": "9dd32ffd-0171-4671-a6c6-6478322d4a33",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-15T05:45:48.148Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "52.234.1.97",
-        "isTor": false,
-        "checkedAt": "2026-11-15T05:42:26.655Z",
-        "error": null
-      }
-    },
-    {
       "id": "d11e2177-e05a-424e-9985-0649006f19b5",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -14971,33 +13586,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.206.179.214",
-        "isTor": false,
-        "checkedAt": "2026-11-15T13:43:23.042Z",
-        "error": null
-      }
-    },
-    {
-      "id": "45418932-f1ed-4feb-9646-2c14077120a9",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-15T13:44:45.004Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "172.206.179.214",
@@ -15544,33 +14132,6 @@
       }
     },
     {
-      "id": "69d3c49d-2f26-4227-9ec8-ed51f9530086",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-15T19:44:57.017Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "52.159.137.32",
-        "isTor": false,
-        "checkedAt": "2026-11-15T19:39:39.752Z",
-        "error": null
-      }
-    },
-    {
       "id": "49edcd7b-5084-42b7-acb4-6d74a9ecce0e",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -15622,33 +14183,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.202.119.162",
-        "isTor": false,
-        "checkedAt": "2026-11-15T23:52:32.897Z",
-        "error": null
-      }
-    },
-    {
-      "id": "b7b7b28e-a1af-4121-b044-17d7c9b5d9ca",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-15T23:53:57.071Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "172.202.119.162",
@@ -16198,33 +14732,6 @@
       }
     },
     {
-      "id": "2ed9d841-0014-4c9a-ae1a-045bb9657fa0",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-16T05:45:54.200Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "40.80.212.164",
-        "isTor": false,
-        "checkedAt": "2026-11-16T05:42:35.980Z",
-        "error": null
-      }
-    },
-    {
       "id": "2dc3cebe-8ad3-449d-9951-09c46e907461",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -16276,33 +14783,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "128.203.199.209",
-        "isTor": false,
-        "checkedAt": "2026-11-16T15:18:17.344Z",
-        "error": null
-      }
-    },
-    {
-      "id": "922eb383-295a-496a-9c25-57380bc2e1a5",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-16T15:19:39.277Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "128.203.199.209",
@@ -16852,33 +15332,6 @@
       }
     },
     {
-      "id": "5748fdd5-8937-4683-aaec-b5a0ebadea1f",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-17T00:08:29.770Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "20.3.155.170",
-        "isTor": false,
-        "checkedAt": "2026-11-17T00:05:20.747Z",
-        "error": null
-      }
-    },
-    {
       "id": "83990a2a-3a3a-410c-88a4-9d414ac43840",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -16930,33 +15383,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.83.158.249",
-        "isTor": false,
-        "checkedAt": "2026-11-17T10:25:47.022Z",
-        "error": null
-      }
-    },
-    {
-      "id": "4222cc38-74a6-4ff4-adfb-ca5eeea5ee15",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-17T10:27:14.733Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "20.83.158.249",
@@ -17503,33 +15929,6 @@
       }
     },
     {
-      "id": "047c6e9f-d191-4965-b118-0dd2ba3b7e6a",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-17T20:44:59.446Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "40.84.171.232",
-        "isTor": false,
-        "checkedAt": "2026-11-17T20:40:30.923Z",
-        "error": null
-      }
-    },
-    {
       "id": "d32cc0b9-2d97-4a13-b4a0-502ffbe839d4",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -17581,33 +15980,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "3.42.157.92",
-        "isTor": false,
-        "checkedAt": "2026-11-18T03:30:19.331Z",
-        "error": null
-      }
-    },
-    {
-      "id": "4c16d6fc-22ab-4191-88e5-2bb6e214197b",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-18T03:31:42.435Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "3.42.157.92",
@@ -18151,33 +16523,6 @@
       }
     },
     {
-      "id": "0431cc62-1437-4290-87b8-5c87b9d11b5d",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-18T12:53:19.517Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "20.62.207.14",
-        "isTor": false,
-        "checkedAt": "2026-11-18T12:50:01.688Z",
-        "error": null
-      }
-    },
-    {
       "id": "78ad7edf-2ee6-46e8-a72e-32f338c67155",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -18229,33 +16574,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.55.127.137",
-        "isTor": false,
-        "checkedAt": "2026-11-18T21:45:30.111Z",
-        "error": null
-      }
-    },
-    {
-      "id": "868d778f-5e1a-4f68-8bcd-445ad00d0ed2",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-18T21:46:56.811Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "20.55.127.137",
@@ -18799,33 +17117,6 @@
       }
     },
     {
-      "id": "c42feab1-4ba5-4b16-a6f1-868d332ef7eb",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-19T03:05:45.702Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "20.64.183.84",
-        "isTor": false,
-        "checkedAt": "2026-11-19T03:01:03.265Z",
-        "error": null
-      }
-    },
-    {
       "id": "1bfbc34a-1586-4986-98e8-8520ed373c1b",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -18877,33 +17168,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "64.236.177.101",
-        "isTor": false,
-        "checkedAt": "2026-11-19T22:02:22.836Z",
-        "error": null
-      }
-    },
-    {
-      "id": "67f09177-0ee5-4006-b8cc-749c0d37e35e",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-19T22:03:54.669Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "64.236.177.101",
@@ -19444,33 +17708,6 @@
       }
     },
     {
-      "id": "e1dd0e9f-465b-4a45-96a6-1abc89cd6350",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-20T03:06:17.445Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "172.182.225.83",
-        "isTor": false,
-        "checkedAt": "2026-11-20T03:00:31.242Z",
-        "error": null
-      }
-    },
-    {
       "id": "936c8916-bad9-44ea-a072-84342ca38f6f",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -19522,33 +17759,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "128.24.161.24",
-        "isTor": false,
-        "checkedAt": "2026-11-20T12:40:04.501Z",
-        "error": null
-      }
-    },
-    {
-      "id": "e55815e6-4afc-4614-b599-09f191d29472",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-20T12:41:34.596Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "128.24.161.24",
@@ -20092,33 +18302,6 @@
       }
     },
     {
-      "id": "09288b64-6c1b-420e-b528-5bf9b56ad04c",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-20T21:48:24.957Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "20.64.247.121",
-        "isTor": false,
-        "checkedAt": "2026-11-20T21:44:13.076Z",
-        "error": null
-      }
-    },
-    {
       "id": "0d277512-dd9a-49b8-9a48-7ca6a23c6d78",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -20170,33 +18353,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.115.229.49",
-        "isTor": false,
-        "checkedAt": "2026-11-21T03:03:17.087Z",
-        "error": null
-      }
-    },
-    {
-      "id": "1cf2358b-c029-4fe4-b339-5e31c874c9f3",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-21T03:04:50.413Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "20.115.229.49",
@@ -20740,33 +18896,6 @@
       }
     },
     {
-      "id": "4943fd10-c429-48b0-986d-bad2d72558b7",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-21T12:24:42.908Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "51.57.85.163",
-        "isTor": false,
-        "checkedAt": "2026-11-21T12:20:30.727Z",
-        "error": null
-      }
-    },
-    {
       "id": "beee6fec-0a81-4b37-93a4-3af879f092f9",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -20818,33 +18947,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.174.199.249",
-        "isTor": false,
-        "checkedAt": "2026-11-21T20:25:26.120Z",
-        "error": null
-      }
-    },
-    {
-      "id": "e66f2e9c-993a-490c-8f69-4407b55c3703",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-21T20:26:52.613Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "172.174.199.249",
@@ -21388,33 +19490,6 @@
       }
     },
     {
-      "id": "68c8e106-f3c4-43fd-ac56-59c759f499df",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-22T02:04:08.409Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "172.182.226.112",
-        "isTor": false,
-        "checkedAt": "2026-11-22T01:59:16.327Z",
-        "error": null
-      }
-    },
-    {
       "id": "73fe864a-df0a-42e8-9388-dc2c9e0b4d1e",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -21466,33 +19541,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "145.132.99.131",
-        "isTor": false,
-        "checkedAt": "2026-11-22T09:34:13.841Z",
-        "error": null
-      }
-    },
-    {
-      "id": "55c72a2a-76a0-4e8e-88fa-f056a0c3f8bb",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-22T09:35:40.141Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "145.132.99.131",
@@ -22033,33 +20081,6 @@
       }
     },
     {
-      "id": "bf573b00-d656-4859-83e9-cd31f3496341",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-22T17:45:25.438Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "20.221.61.230",
-        "isTor": false,
-        "checkedAt": "2026-11-22T17:42:20.603Z",
-        "error": null
-      }
-    },
-    {
       "id": "b4544a79-5b50-4c52-bb08-9bde1cad6713",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -22111,33 +20132,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.230.251.201",
-        "isTor": false,
-        "checkedAt": "2026-11-22T23:27:04.082Z",
-        "error": null
-      }
-    },
-    {
-      "id": "c92015ed-e9c7-4335-b011-74670396b80e",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-22T23:28:32.977Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "52.230.251.201",
@@ -22681,33 +20675,6 @@
       }
     },
     {
-      "id": "37f3ddd8-29b2-4c71-824d-3996075d3e23",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-23T06:50:16.138Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "104.209.7.230",
-        "isTor": false,
-        "checkedAt": "2026-11-23T06:46:07.416Z",
-        "error": null
-      }
-    },
-    {
       "id": "777102f8-4f8e-4d8b-bb59-12aebd447b81",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -22759,33 +20726,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.203.253.174",
-        "isTor": false,
-        "checkedAt": "2026-11-24T17:16:57.070Z",
-        "error": null
-      }
-    },
-    {
-      "id": "099d771e-1f09-4e36-97b3-a9317f868b12",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-24T17:18:23.777Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "172.203.253.174",
@@ -23326,33 +21266,6 @@
       }
     },
     {
-      "id": "fdfd314d-ba0d-41e1-9db9-e3551dd70c1c",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-25T02:07:58.493Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "4.249.22.93",
-        "isTor": false,
-        "checkedAt": "2026-11-25T02:04:45.113Z",
-        "error": null
-      }
-    },
-    {
       "id": "32ccc2ee-1744-4252-8916-0f49100c175d",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -23404,33 +21317,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "57.154.172.162",
-        "isTor": false,
-        "checkedAt": "2026-11-25T14:02:30.984Z",
-        "error": null
-      }
-    },
-    {
-      "id": "73906296-831e-4afc-a9db-3d77d37889a8",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-25T14:03:58.768Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "57.154.172.162",
@@ -23968,33 +21854,6 @@
       }
     },
     {
-      "id": "0965c875-ee7c-422a-9e38-8126a86d2f8c",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-25T23:06:06.033Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "40.124.234.69",
-        "isTor": false,
-        "checkedAt": "2026-11-25T23:02:39.420Z",
-        "error": null
-      }
-    },
-    {
       "id": "8fc8479a-7441-47de-8760-7df22fdffd37",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -24043,33 +21902,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.83.55.20",
-        "isTor": false,
-        "checkedAt": "2026-11-26T07:45:42.853Z",
-        "error": null
-      }
-    },
-    {
-      "id": "d6d8a667-0ddd-4e57-875b-e087cb617f43",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-26T07:47:05.582Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "20.83.55.20",
@@ -24637,33 +22469,6 @@
       }
     },
     {
-      "id": "5a7e6f34-2ae3-44ed-bf70-006a84999a88",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-26T08:49:17.581Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "20.169.93.126",
-        "isTor": false,
-        "checkedAt": "2026-11-26T08:45:58.125Z",
-        "error": null
-      }
-    },
-    {
       "id": "bf499b13-c657-46f4-8502-3a295018dccc",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -24715,33 +22520,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "3.41.210.133",
-        "isTor": false,
-        "checkedAt": "2026-11-26T18:16:54.617Z",
-        "error": null
-      }
-    },
-    {
-      "id": "ece33413-6f0c-4e3f-b63b-b0f50002dbcc",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-26T18:18:17.107Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "3.41.210.133",
@@ -25333,33 +23111,6 @@
       }
     },
     {
-      "id": "c2d47052-dd05-4a5b-a492-d542ce00c8cd",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-27T02:47:12.516Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "20.169.114.177",
-        "isTor": false,
-        "checkedAt": "2026-11-27T02:43:30.995Z",
-        "error": null
-      }
-    },
-    {
       "id": "43ff0fc0-2449-44de-a1ab-0aef2c9e64e7",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -25441,33 +23192,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.184.220.144",
-        "isTor": false,
-        "checkedAt": "2026-11-27T11:44:26.821Z",
-        "error": null
-      }
-    },
-    {
-      "id": "1be84e3f-ee2b-4eb5-b2ac-9cc8b0855fb9",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-27T11:46:07.707Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "172.184.220.144",
@@ -26062,33 +23786,6 @@
       }
     },
     {
-      "id": "ed6760e3-e95f-486c-bfb4-98f41bb44c8e",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-27T13:44:04.372Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "20.168.124.219",
-        "isTor": false,
-        "checkedAt": "2026-11-27T13:38:39.220Z",
-        "error": null
-      }
-    },
-    {
       "id": "ae88f78b-179e-4a4c-8ed4-d6fd909cf4d4",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -26200,33 +23897,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.170.190.128",
-        "isTor": false,
-        "checkedAt": "2026-11-27T22:35:16.042Z",
-        "error": null
-      }
-    },
-    {
-      "id": "7d37d842-02f1-4bb3-838d-1e45ea751cf3",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-27T22:36:48.680Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "172.170.190.128",
@@ -26818,33 +24488,6 @@
       }
     },
     {
-      "id": "e07647d5-aa6c-44dc-8db5-9ec2c12d1b32",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-28T07:09:43.465Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "20.125.184.101",
-        "isTor": false,
-        "checkedAt": "2026-11-28T07:05:35.135Z",
-        "error": null
-      }
-    },
-    {
       "id": "6527098c-f7ec-4160-bfeb-2d3b2214e3dc",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -26956,33 +24599,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "68.220.157.198",
-        "isTor": false,
-        "checkedAt": "2026-11-28T16:44:51.648Z",
-        "error": null
-      }
-    },
-    {
-      "id": "a31db729-74e6-4708-8181-f1104a2ec0ff",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-28T16:46:28.864Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "68.220.157.198",
@@ -27571,33 +25187,6 @@
       }
     },
     {
-      "id": "03275c73-9f07-48c7-b051-62267f5f56cf",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-28T23:36:23.182Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "20.169.65.224",
-        "isTor": false,
-        "checkedAt": "2026-11-28T23:30:01.665Z",
-        "error": null
-      }
-    },
-    {
       "id": "22fdaa40-954c-4c6e-88f5-0d2d5d3ff6e8",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -27709,33 +25298,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "62000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.176.36.249",
-        "isTor": false,
-        "checkedAt": "2026-11-29T16:51:13.163Z",
-        "error": null
-      }
-    },
-    {
-      "id": "faa9bd9f-7557-454d-a183-421f095759ea",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-29T16:52:45.552Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "52.176.36.249",
@@ -28327,33 +25889,6 @@
       }
     },
     {
-      "id": "8a25768f-173b-44f4-9574-65cd3d6d1af7",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-29T23:56:43.323Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "134.138.45.135",
-        "isTor": false,
-        "checkedAt": "2026-11-29T23:51:33.751Z",
-        "error": null
-      }
-    },
-    {
       "id": "9096bd1b-21d9-433d-a9b6-a467db6b5e09",
       "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -28460,33 +25995,6 @@
       "screenshotUrl": null,
       "status": "error",
       "errorMessage": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika\", waiting until \"domcontentloaded\"\n",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "52.241.30.67",
-        "isTor": false,
-        "checkedAt": "2026-11-30T07:18:43.763Z",
-        "error": null
-      }
-    },
-    {
-      "id": "d060d4a4-9ba5-40e9-a071-4fcfbb67b720",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-30T07:22:15.919Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
       "changeType": "error",
       "priceKey": null,
       "network": {
@@ -29069,33 +26577,6 @@
       "screenshotUrl": null,
       "status": "error",
       "errorMessage": "HTTP 404 when loading https://www.imot.bg/obiava-1a179312194157346-prodava-ednostaen-apartament-grad-vratsa-dabnika",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "52.240.183.74",
-        "isTor": false,
-        "checkedAt": "2026-11-30T21:00:04.105Z",
-        "error": null
-      }
-    },
-    {
-      "id": "4a755439-7f2b-44bc-b48a-04840ed16f97",
-      "watchTargetId": "439f6fd8-4a11-4ada-8584-a0cea48bd689",
-      "productUrl": "https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
-      "hostname": "nikem-bg.net",
-      "pageTitle": "Intenso SSD Top 128 GB 2.5 inch SATA 6 GB s 3812430 - цена.",
-      "productName": "nikem net ssd",
-      "selector": "span:nth-child(3) span:nth-child(1)",
-      "priceText": "",
-      "selectedText": "",
-      "currency": null,
-      "price": null,
-      "capturedAt": "2026-11-30T21:06:32.991Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://nikem-bg.net/computer-components/Intenso-SSD-Top-128-GB-2.5-inch-SATA-6-GB-s-3812430/",
       "changeType": "error",
       "priceKey": null,
       "network": {
