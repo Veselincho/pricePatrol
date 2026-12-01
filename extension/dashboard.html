@@ -99,6 +99,18 @@
       word-break: break-word;
     }
 
+    .subtitle a {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+      text-underline-offset: 2px;
+    }
+
+    .subtitle a:hover {
+      color: var(--primary);
+      text-decoration-color: currentColor;
+    }
+
     .actions {
       display: flex;
       flex-wrap: wrap;

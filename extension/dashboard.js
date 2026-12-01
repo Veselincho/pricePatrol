@@ -635,7 +635,7 @@ async function main() {
 
     const displayName = currentProduct.productName || currentProduct.pageTitle || currentProduct.hostname || productUrl;
     titleEl.textContent = displayName;
-    subtitleEl.textContent = `Tracked product dashboard for ${currentProduct.productUrl}`;
+    subtitleEl.innerHTML = `Tracked product dashboard for <a href="${escapeHtml(currentProduct.productUrl)}" target="_blank" rel="noreferrer">${escapeHtml(currentProduct.productUrl)}</a>`;
     document.title = `${displayName} · pricePatrol`;
 
     renderStats(currentProduct, records);
