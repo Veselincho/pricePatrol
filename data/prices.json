@@ -25,29 +25,6 @@
       "selectorBackup": null
     },
     {
-      "id": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "fallbackSelectors": [],
-      "currency": "EUR",
-      "active": true,
-      "checkIntervalMinutes": 5,
-      "lastKnownPriceText": "71 €",
-      "lastKnownPriceKey": "71.00|EUR",
-      "lastKnownPriceAmount": 71,
-      "lastKnownCurrency": "EUR",
-      "lastKnownScreenshotUrl": "/data/screenshots/22c65478-20261127_114700.png",
-      "lastCheckedAt": "2026-11-30T21:03:57.139Z",
-      "lastChangedAt": "2026-10-31T08:46:50.734Z",
-      "lastStatus": "error",
-      "baselineRequested": false,
-      "createdAt": "2026-10-31T08:40:39.564Z",
-      "updatedAt": "2026-11-30T21:03:57.165Z"
-    },
-    {
       "id": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
       "hostname": "bazar.bg",
@@ -381,36 +358,6 @@
       "selectorBackup": null
     },
     {
-      "id": "7ff92223-267e-4264-b402-6a997306d949",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "65 €",
-      "selectedText": "65 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 65,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-10-31T08:41:31.780Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261031_084131.png",
-      "status": "baseline",
-      "errorMessage": null,
-      "changeType": "baseline",
-      "priceKey": "65.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.250.243.99",
-        "isTor": false,
-        "checkedAt": "2026-10-31T08:41:26.459Z",
-        "error": null
-      }
-    },
-    {
       "id": "d039d9c6-2f3a-4693-b7f2-921cbe0a39d2",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -467,63 +414,6 @@
         "ip": "20.169.57.0",
         "isTor": false,
         "checkedAt": "2026-10-31T08:46:24.622Z",
-        "error": null
-      }
-    },
-    {
-      "id": "f80469ae-d145-4285-9e13-8b220b0107fd",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 € 65 €",
-      "selectedText": "71 € 65 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-10-31T08:46:50.734Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261031_084650.png",
-      "status": "changed",
-      "errorMessage": null,
-      "changeType": "changed",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.169.57.0",
-        "isTor": false,
-        "checkedAt": "2026-10-31T08:46:24.622Z",
-        "error": null
-      }
-    },
-    {
-      "id": "64f35e14-35d7-40bc-b67f-d073c042076e",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "",
-      "selectedText": "",
-      "currency": "EUR",
-      "price": null,
-      "capturedAt": "2026-10-31T08:54:07.956Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "HTTP 403 when loading https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "tor",
-        "ip": "185.129.61.1",
-        "isTor": true,
-        "checkedAt": "2026-10-31T08:53:54.359Z",
         "error": null
       }
     },
@@ -588,66 +478,6 @@
       }
     },
     {
-      "id": "da64408f-baec-43d3-8e0a-dae49fc1e6dd",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 € 65 €",
-      "selectedText": "71 € 65 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-10-31T08:58:05.274Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261031_085805.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "40.65.58.129",
-        "isTor": false,
-        "checkedAt": "2026-10-31T08:57:41.531Z",
-        "error": null
-      }
-    },
-    {
-      "id": "ecc54e12-69b7-4426-9915-83399c28ef0f",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 € 65 €",
-      "selectedText": "71 € 65 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-10-31T11:57:33.957Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261031_115733.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "104.209.7.216",
-        "isTor": false,
-        "checkedAt": "2026-10-31T11:57:28.516Z",
-        "error": null
-      }
-    },
-    {
       "id": "b2984ad6-419c-4a1c-980d-1b70cd3a823f",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -704,66 +534,6 @@
         "ip": "20.161.69.35",
         "isTor": false,
         "checkedAt": "2026-10-31T17:04:21.597Z",
-        "error": null
-      }
-    },
-    {
-      "id": "a73d4c3e-fbdf-42c0-867b-bf2537b53c3e",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 € 65 €",
-      "selectedText": "71 € 65 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-10-31T17:04:39.711Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261031_170439.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.161.69.35",
-        "isTor": false,
-        "checkedAt": "2026-10-31T17:04:21.597Z",
-        "error": null
-      }
-    },
-    {
-      "id": "814cd226-91db-4717-a2dd-ae43d1fae817",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 € 65 €",
-      "selectedText": "71 € 65 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-10-31T21:15:11.970Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261031_211511.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.161.70.176",
-        "isTor": false,
-        "checkedAt": "2026-10-31T21:15:06.987Z",
         "error": null
       }
     },
@@ -828,36 +598,6 @@
       }
     },
     {
-      "id": "526c9560-89eb-4854-b69d-9b0d832c9b8c",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 € 65 €",
-      "selectedText": "71 € 65 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-01T00:51:50.751Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261101_005150.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.215.147.160",
-        "isTor": false,
-        "checkedAt": "2026-11-01T00:51:33.257Z",
-        "error": null
-      }
-    },
-    {
       "id": "d221e9aa-18ec-4e30-a66c-dcc15f6c8036",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -879,33 +619,6 @@
       "errorMessage": null,
       "changeType": "baseline",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.127.214.166",
-        "isTor": false,
-        "checkedAt": "2026-11-01T07:13:31.495Z",
-        "error": null
-      }
-    },
-    {
-      "id": "db047379-2448-4e6a-858b-ef468cad482c",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "",
-      "selectedText": "",
-      "currency": "EUR",
-      "price": null,
-      "capturedAt": "2026-11-01T07:15:53.887Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://bazar.bg/obiava-56701174/test-prodavam-22\", waiting until \"domcontentloaded\"\n",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "20.127.214.166",
@@ -966,36 +679,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.174.191.49",
-        "isTor": false,
-        "checkedAt": "2026-11-01T08:56:15.308Z",
-        "error": null
-      }
-    },
-    {
-      "id": "5423a521-e163-4e30-93de-6164dad68250",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-01T08:56:35.441Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261101_085635.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "172.174.191.49",
@@ -1095,36 +778,6 @@
       }
     },
     {
-      "id": "a7ec84bc-0f85-4dd1-b3a3-30519519b8a0",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-01T11:23:20.910Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261101_112320.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "130.131.239.67",
-        "isTor": false,
-        "checkedAt": "2026-11-01T11:22:43.157Z",
-        "error": null
-      }
-    },
-    {
       "id": "f144d4e6-88c9-4547-800e-0469f307a1d6",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -1206,36 +859,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.203.213.83",
-        "isTor": false,
-        "checkedAt": "2026-11-01T13:52:35.306Z",
-        "error": null
-      }
-    },
-    {
-      "id": "5c7626a5-f942-4681-bb0f-25f0edc81c4a",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-01T13:53:18.087Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261101_135318.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "172.203.213.83",
@@ -1395,36 +1018,6 @@
       }
     },
     {
-      "id": "ad97c367-85bb-42c4-8204-323142c27604",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-01T14:00:49.547Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261101_140049.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.109.95.169",
-        "isTor": false,
-        "checkedAt": "2026-11-01T13:59:40.516Z",
-        "error": null
-      }
-    },
-    {
       "id": "d0318141-5861-4132-8785-2f695e15caa6",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -1566,36 +1159,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "40.124.100.246",
-        "isTor": false,
-        "checkedAt": "2026-11-01T15:21:23.790Z",
-        "error": null
-      }
-    },
-    {
-      "id": "160d3889-743a-416c-a534-48128005809d",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-01T15:22:22.165Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261101_152222.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "40.124.100.246",
@@ -1785,36 +1348,6 @@
       }
     },
     {
-      "id": "50e0f3af-1f31-4a79-a94c-6af0b74ef649",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-01T16:42:10.995Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261101_164210.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.159.244.176",
-        "isTor": false,
-        "checkedAt": "2026-11-01T16:41:31.363Z",
-        "error": null
-      }
-    },
-    {
       "id": "4c9b35b8-fb7b-4bde-a549-ee8c8cd119ed",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -1986,36 +1519,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.171.23.180",
-        "isTor": false,
-        "checkedAt": "2026-11-01T21:52:17.856Z",
-        "error": null
-      }
-    },
-    {
-      "id": "b268caaa-2631-46f4-869d-a1273cce86fd",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-01T21:53:18.156Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261101_215318.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "20.171.23.180",
@@ -2205,36 +1708,6 @@
       }
     },
     {
-      "id": "0f9ec2f6-8e57-4a5c-be8d-ac0f91d54b37",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-02T01:23:37.716Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261102_012337.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.168.125.99",
-        "isTor": false,
-        "checkedAt": "2026-11-02T01:22:58.761Z",
-        "error": null
-      }
-    },
-    {
       "id": "a4aff062-d15f-460a-bfe4-bc61b74e457e",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -2406,36 +1879,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.172.37.224",
-        "isTor": false,
-        "checkedAt": "2026-11-02T09:07:22.875Z",
-        "error": null
-      }
-    },
-    {
-      "id": "d6c50f1c-ee5b-4987-9374-466a1b08cb23",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-02T09:08:34.422Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261102_090834.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "20.172.37.224",
@@ -2625,36 +2068,6 @@
       }
     },
     {
-      "id": "ddb84020-ae7a-4e48-981b-bc7724fd9a0c",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-02T11:09:08.138Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261102_110908.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "13.87.231.99",
-        "isTor": false,
-        "checkedAt": "2026-11-02T11:07:41.867Z",
-        "error": null
-      }
-    },
-    {
       "id": "5602cabf-280a-4e4f-90d2-5304020ae874",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -2826,36 +2239,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.29.31.247",
-        "isTor": false,
-        "checkedAt": "2026-11-02T20:07:00.636Z",
-        "error": null
-      }
-    },
-    {
-      "id": "d9dde549-9e14-4133-a2ab-ae96ae65a873",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-02T20:07:51.254Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261102_200751.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "20.29.31.247",
@@ -3045,36 +2428,6 @@
       }
     },
     {
-      "id": "30c23f99-dd0a-4ad4-af19-cf87b279af89",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-03T03:25:16.735Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261103_032516.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.215.146.227",
-        "isTor": false,
-        "checkedAt": "2026-11-03T03:24:08.993Z",
-        "error": null
-      }
-    },
-    {
       "id": "909e366a-6712-4dc8-b852-79b713a51779",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -3246,36 +2599,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "57.154.172.161",
-        "isTor": false,
-        "checkedAt": "2026-11-03T11:45:11.264Z",
-        "error": null
-      }
-    },
-    {
-      "id": "1207a23e-b084-4050-9bbb-20f73c870c90",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-03T11:46:27.929Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261103_114627.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "57.154.172.161",
@@ -3465,36 +2788,6 @@
       }
     },
     {
-      "id": "62d3f236-eccf-41d0-a95a-277c1aca6a13",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-03T19:20:19.703Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261103_192019.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.215.147.162",
-        "isTor": false,
-        "checkedAt": "2026-11-03T19:19:31.162Z",
-        "error": null
-      }
-    },
-    {
       "id": "30bf8314-138b-4282-a6f1-fbf4b6c83697",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -3666,36 +2959,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "132.196.36.86",
-        "isTor": false,
-        "checkedAt": "2026-11-04T00:30:53.184Z",
-        "error": null
-      }
-    },
-    {
-      "id": "76372553-0711-4c2f-a0ef-d62bdd1935ad",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-04T00:31:32.121Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261104_003132.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "132.196.36.86",
@@ -3885,36 +3148,6 @@
       }
     },
     {
-      "id": "f8c1bd83-3949-4a84-8547-a251762dc267",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-04T08:51:13.799Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261104_085113.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "48.217.140.225",
-        "isTor": false,
-        "checkedAt": "2026-11-04T08:50:02.070Z",
-        "error": null
-      }
-    },
-    {
       "id": "67b6769a-32c0-4913-9256-f0de971cb06f",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -4086,36 +3319,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.161.55.203",
-        "isTor": false,
-        "checkedAt": "2026-11-04T17:52:22.430Z",
-        "error": null
-      }
-    },
-    {
-      "id": "b679e844-6351-4644-ab10-b0290811fa23",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-04T17:53:35.345Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261104_175335.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "52.161.55.203",
@@ -4305,36 +3508,6 @@
       }
     },
     {
-      "id": "d5c80c8a-1fb3-4839-90b2-ac888a13c18b",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-04T23:30:09.747Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261104_233009.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "40.116.93.50",
-        "isTor": false,
-        "checkedAt": "2026-11-04T23:26:45.630Z",
-        "error": null
-      }
-    },
-    {
       "id": "cb8e791e-febc-4a5b-8e11-4c8e7328afb2",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -4512,36 +3685,6 @@
       }
     },
     {
-      "id": "4b3402ef-f7aa-47e2-9ee3-396d27a41e6a",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-05T05:58:26.302Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261105_055826.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.55.117.94",
-        "isTor": false,
-        "checkedAt": "2026-11-05T05:55:49.231Z",
-        "error": null
-      }
-    },
-    {
       "id": "c4c789a1-8ba4-4117-80e1-952711b5aeee",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -4710,36 +3853,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "98.89.53.239",
-        "isTor": false,
-        "checkedAt": "2026-11-05T14:25:04.165Z",
-        "error": null
-      }
-    },
-    {
-      "id": "e6226c2d-4ed5-4c58-9dc6-c6f279450a70",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-05T14:25:57.384Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261105_142557.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "98.89.53.239",
@@ -4929,36 +4042,6 @@
       }
     },
     {
-      "id": "cc7c868b-2b59-45b0-998f-611bc8789adb",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-05T21:51:54.306Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261105_215154.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.98.142.50",
-        "isTor": false,
-        "checkedAt": "2026-11-05T21:50:59.113Z",
-        "error": null
-      }
-    },
-    {
       "id": "0a7e6b5b-d8a5-4dfd-9cfc-6f72efca85d6",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -5130,36 +4213,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.214.97.233",
-        "isTor": false,
-        "checkedAt": "2026-11-06T02:07:06.656Z",
-        "error": null
-      }
-    },
-    {
-      "id": "e36a439d-ec20-4c19-86fc-8439570c4a76",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-06T02:08:13.845Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261106_020813.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "172.214.97.233",
@@ -5379,36 +4432,6 @@
       }
     },
     {
-      "id": "98fb7a48-09a4-4866-be49-fcea4bd2ddc6",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-06T08:38:18.183Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261106_083818.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.168.103.3",
-        "isTor": false,
-        "checkedAt": "2026-11-06T08:36:59.298Z",
-        "error": null
-      }
-    },
-    {
       "id": "1bc4e821-e5bc-440c-bd34-31139c2401bc",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -5580,36 +4603,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.119.87.97",
-        "isTor": false,
-        "checkedAt": "2026-11-06T11:56:55.740Z",
-        "error": null
-      }
-    },
-    {
-      "id": "c6f9c8e3-bec4-4b8e-8148-7dee88a82008",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-06T11:58:15.690Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261106_115815.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "20.119.87.97",
@@ -5859,36 +4852,6 @@
       }
     },
     {
-      "id": "de963f84-0aa5-4ceb-b9a0-6af8e458fc31",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-06T19:08:12.347Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261106_190812.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.168.125.113",
-        "isTor": false,
-        "checkedAt": "2026-11-06T19:07:23.412Z",
-        "error": null
-      }
-    },
-    {
       "id": "e3753c77-dc09-4c19-b7f5-af85d12e051c",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -6057,36 +5020,6 @@
       "errorMessage": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol\", waiting until \"domcontentloaded\"\n",
       "changeType": "error",
       "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "172.169.254.192",
-        "isTor": false,
-        "checkedAt": "2026-11-07T00:00:38.121Z",
-        "error": null
-      }
-    },
-    {
-      "id": "b81a5eee-6f50-4028-83e4-12a530690d0c",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-07T00:03:30.803Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261107_000330.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "172.169.254.192",
@@ -6333,36 +5266,6 @@
       }
     },
     {
-      "id": "5becc51d-fa0b-4082-937f-cc20edf4efdf",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-07T05:48:20.459Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261107_054820.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.184.210.52",
-        "isTor": false,
-        "checkedAt": "2026-11-07T05:47:01.370Z",
-        "error": null
-      }
-    },
-    {
       "id": "0010981b-0634-4770-9018-733e91ecd8dd",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -6534,36 +5437,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "48.217.155.23",
-        "isTor": false,
-        "checkedAt": "2026-11-07T12:43:39.663Z",
-        "error": null
-      }
-    },
-    {
-      "id": "237ac7a2-f6ed-47bc-bf5e-55cbb43c2631",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-07T12:44:40.360Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261107_124440.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "48.217.155.23",
@@ -6810,36 +5683,6 @@
       }
     },
     {
-      "id": "c94ae4ab-43fa-4d58-8a4e-144e8fc00ce6",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-07T18:36:42.062Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261107_183642.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.178.118.192",
-        "isTor": false,
-        "checkedAt": "2026-11-07T18:33:46.363Z",
-        "error": null
-      }
-    },
-    {
       "id": "20619aef-dd23-4008-bcab-f69708f96931",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -7011,36 +5854,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "13.86.110.214",
-        "isTor": false,
-        "checkedAt": "2026-11-07T23:32:17.528Z",
-        "error": null
-      }
-    },
-    {
-      "id": "ed7c44af-ccdb-4c73-ae4d-110327d7d117",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-07T23:33:11.164Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261107_233311.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "13.86.110.214",
@@ -7287,33 +6100,6 @@
       }
     },
     {
-      "id": "7a33e3cd-0486-4ec2-b2e4-07d523c1f2eb",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "",
-      "selectedText": "",
-      "currency": "EUR",
-      "price": null,
-      "capturedAt": "2026-11-08T05:24:19.828Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "HTTP 502 when loading https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "13.71.226.20",
-        "isTor": false,
-        "checkedAt": "2026-11-08T05:22:33.461Z",
-        "error": null
-      }
-    },
-    {
       "id": "4cd7bc66-4ba1-4833-9be3-047ba8b401a7",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -7482,36 +6268,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.118.31.201",
-        "isTor": false,
-        "checkedAt": "2026-11-08T13:01:09.728Z",
-        "error": null
-      }
-    },
-    {
-      "id": "b34afd5b-b584-4499-b086-eaa340acb8ec",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-08T13:02:02.184Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261108_130202.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "20.118.31.201",
@@ -7761,36 +6517,6 @@
       }
     },
     {
-      "id": "1d9749dc-3b80-4db3-8d75-534d791c1cb9",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-08T18:44:52.488Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261108_184452.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "40.75.131.20",
-        "isTor": false,
-        "checkedAt": "2026-11-08T18:43:36.030Z",
-        "error": null
-      }
-    },
-    {
       "id": "cf7c4aee-9307-47f2-a779-3916ba65a2b0",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -7962,36 +6688,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "135.119.109.144",
-        "isTor": false,
-        "checkedAt": "2026-11-08T23:30:55.678Z",
-        "error": null
-      }
-    },
-    {
-      "id": "c2a00e16-110c-4d58-b11e-2379c445c2d2",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-08T23:31:38.407Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261108_233138.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "135.119.109.144",
@@ -8238,36 +6934,6 @@
       }
     },
     {
-      "id": "95ef4dd9-d10c-48e2-a98a-ba605ce972fc",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-09T08:14:00.885Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261109_081400.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.159.247.72",
-        "isTor": false,
-        "checkedAt": "2026-11-09T08:10:43.733Z",
-        "error": null
-      }
-    },
-    {
       "id": "5b9bec61-3ff8-4767-8acb-2d65b4a64cf3",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -8439,36 +7105,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.98.135.196",
-        "isTor": false,
-        "checkedAt": "2026-11-09T15:43:09.963Z",
-        "error": null
-      }
-    },
-    {
-      "id": "51cebe95-05f0-43d8-b5c9-a10adc74629e",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-09T15:44:20.437Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261109_154420.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "20.98.135.196",
@@ -8718,36 +7354,6 @@
       }
     },
     {
-      "id": "ee4fc737-a259-4ed8-9ff8-d014d4413490",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-10T00:04:50.236Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261110_000450.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.99.244.145",
-        "isTor": false,
-        "checkedAt": "2026-11-10T00:03:09.473Z",
-        "error": null
-      }
-    },
-    {
       "id": "d6fff254-3710-430b-88a3-f204452b36e8",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -8919,36 +7525,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.203.206.160",
-        "isTor": false,
-        "checkedAt": "2026-11-10T07:06:26.842Z",
-        "error": null
-      }
-    },
-    {
-      "id": "309a4278-dd68-472b-836f-adae2026ab5b",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-10T07:07:15.177Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261110_070715.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "172.203.206.160",
@@ -9195,36 +7771,6 @@
       }
     },
     {
-      "id": "1f3423a3-6e53-4a3f-a212-9debc5a5b860",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-10T16:18:49.938Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261110_161849.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.106.53.53",
-        "isTor": false,
-        "checkedAt": "2026-11-10T16:17:44.455Z",
-        "error": null
-      }
-    },
-    {
       "id": "59795a82-cef5-49af-b451-f702a386341a",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -9396,36 +7942,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "74.235.142.23",
-        "isTor": false,
-        "checkedAt": "2026-11-10T23:01:00.746Z",
-        "error": null
-      }
-    },
-    {
-      "id": "fac1a9ac-9c9b-4379-bf6d-e7238ca0b756",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-10T23:02:05.421Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261110_230205.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "74.235.142.23",
@@ -9675,36 +8191,6 @@
       }
     },
     {
-      "id": "b70be6a8-ebf7-40d2-9064-aa09a35b07b0",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-11T05:31:15.762Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261111_053115.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "57.151.108.183",
-        "isTor": false,
-        "checkedAt": "2026-11-11T05:30:04.016Z",
-        "error": null
-      }
-    },
-    {
       "id": "68a6fe6a-33b9-482f-abcb-edc9e451409f",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -9876,36 +8362,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "4.249.22.90",
-        "isTor": false,
-        "checkedAt": "2026-11-11T21:09:15.083Z",
-        "error": null
-      }
-    },
-    {
-      "id": "aa8944b9-911d-4d27-8a55-a6d7d5ff20c9",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-11T21:10:18.130Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261111_211018.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "4.249.22.90",
@@ -10155,36 +8611,6 @@
       }
     },
     {
-      "id": "f6f981b3-0a9a-4d88-b4b4-e5340fa673fe",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-12T02:47:22.585Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261112_024722.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "74.249.7.4",
-        "isTor": false,
-        "checkedAt": "2026-11-12T02:46:17.143Z",
-        "error": null
-      }
-    },
-    {
       "id": "5d98e91b-f093-4f8e-810d-9836fa0370de",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -10356,36 +8782,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "130.131.215.86",
-        "isTor": false,
-        "checkedAt": "2026-11-12T12:24:21.249Z",
-        "error": null
-      }
-    },
-    {
-      "id": "c5e81313-ee93-4bea-9602-bd59c9a7297a",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-12T12:25:16.610Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261112_122516.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "130.131.215.86",
@@ -10635,36 +9031,6 @@
       }
     },
     {
-      "id": "5871fe89-ea53-4d67-b9da-1001c11a79ef",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-12T21:24:27.958Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261112_212427.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "74.235.126.80",
-        "isTor": false,
-        "checkedAt": "2026-11-12T21:23:38.261Z",
-        "error": null
-      }
-    },
-    {
       "id": "5ae75556-ba69-4e8c-85af-7ea5224b6c2b",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -10836,36 +9202,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.206.103.30",
-        "isTor": false,
-        "checkedAt": "2026-11-13T02:29:35.210Z",
-        "error": null
-      }
-    },
-    {
-      "id": "7c18988e-c81c-4119-aeb2-637cd64ac13e",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-13T02:30:32.920Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261113_023032.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "172.206.103.30",
@@ -11115,36 +9451,6 @@
       }
     },
     {
-      "id": "3fc4b350-fff0-42ef-87e0-3b412df99e0b",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-13T08:52:34.468Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261113_085234.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.221.60.146",
-        "isTor": false,
-        "checkedAt": "2026-11-13T08:51:32.739Z",
-        "error": null
-      }
-    },
-    {
       "id": "64eed79a-9ddf-4a5e-a380-d90c318635a9",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -11316,36 +9622,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "4.236.94.118",
-        "isTor": false,
-        "checkedAt": "2026-11-13T11:59:29.426Z",
-        "error": null
-      }
-    },
-    {
-      "id": "ebaeca2f-fdc6-4714-bc63-e8cca2a9ed91",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-13T12:00:13.025Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261113_120013.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "4.236.94.118",
@@ -11595,36 +9871,6 @@
       }
     },
     {
-      "id": "775cab49-78b2-4f00-8c24-5a96f8750004",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-13T19:31:10.209Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261113_193110.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.233.87.95",
-        "isTor": false,
-        "checkedAt": "2026-11-13T19:29:14.225Z",
-        "error": null
-      }
-    },
-    {
       "id": "d8eb46cd-996c-433e-8db5-6533b9d8cbf1",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -11796,36 +10042,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "48.217.148.86",
-        "isTor": false,
-        "checkedAt": "2026-11-14T00:48:38.943Z",
-        "error": null
-      }
-    },
-    {
-      "id": "4f8564e7-2eab-43ea-b759-336c95c44d4c",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-14T00:49:29.012Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261114_004929.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "48.217.148.86",
@@ -12072,36 +10288,6 @@
       }
     },
     {
-      "id": "22cba291-034c-4e01-9466-6920b843c016",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-14T08:50:59.059Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261114_085059.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "13.88.143.241",
-        "isTor": false,
-        "checkedAt": "2026-11-14T08:47:41.210Z",
-        "error": null
-      }
-    },
-    {
       "id": "5a456d93-f9ac-46da-939b-f3f159a557b2",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -12303,36 +10489,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "3.42.157.168",
-        "isTor": false,
-        "checkedAt": "2026-11-14T09:07:03.137Z",
-        "error": null
-      }
-    },
-    {
-      "id": "a1db0cdd-0616-4895-98da-6f1dbaf56677",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-14T09:07:59.125Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261114_090759.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "3.42.157.168",
@@ -12582,36 +10738,6 @@
       }
     },
     {
-      "id": "f1af0816-8a95-4575-a1b3-71aa77a65c18",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-14T16:29:23.370Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261114_162923.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.230.181.235",
-        "isTor": false,
-        "checkedAt": "2026-11-14T16:28:03.465Z",
-        "error": null
-      }
-    },
-    {
       "id": "19a861c4-d886-4a6d-ab07-4624e50f4690",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -12843,36 +10969,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.215.231.158",
-        "isTor": false,
-        "checkedAt": "2026-11-14T22:10:35.246Z",
-        "error": null
-      }
-    },
-    {
-      "id": "d414eb7d-9e7d-407d-8312-8fdf8ea269cb",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-14T22:13:09.598Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261114_221309.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "172.215.231.158",
@@ -13122,36 +11218,6 @@
       }
     },
     {
-      "id": "d007818e-d737-47c9-96df-f8c49a3bb01c",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-15T05:43:49.777Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261115_054349.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.234.1.97",
-        "isTor": false,
-        "checkedAt": "2026-11-15T05:42:26.655Z",
-        "error": null
-      }
-    },
-    {
       "id": "6eb4302c-a95e-49ae-b564-f6488f385c7e",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -13392,36 +11458,6 @@
       }
     },
     {
-      "id": "9a74ff7a-b754-436a-84a4-3fe987f0d177",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-15T13:45:28.777Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261115_134528.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.206.179.214",
-        "isTor": false,
-        "checkedAt": "2026-11-15T13:43:23.042Z",
-        "error": null
-      }
-    },
-    {
       "id": "ff6d54c9-8843-4c97-b222-044e819f2b1e",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -13650,36 +11686,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.159.137.32",
-        "isTor": false,
-        "checkedAt": "2026-11-15T19:39:39.752Z",
-        "error": null
-      }
-    },
-    {
-      "id": "fbf9d3bc-a8e2-445b-b64c-600a235a8632",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-15T19:42:36.275Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261115_194236.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "52.159.137.32",
@@ -13929,36 +11935,6 @@
       }
     },
     {
-      "id": "6ff053ee-3267-4f5b-b8d8-f46aae98e826",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-15T23:54:46.321Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261115_235446.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.202.119.162",
-        "isTor": false,
-        "checkedAt": "2026-11-15T23:52:32.897Z",
-        "error": null
-      }
-    },
-    {
       "id": "8dd50a7b-ceeb-465a-8375-ab3c3224d8ff",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -14190,36 +12166,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "40.80.212.164",
-        "isTor": false,
-        "checkedAt": "2026-11-16T05:42:35.980Z",
-        "error": null
-      }
-    },
-    {
-      "id": "552518e7-e48f-4b50-8f47-827420dc6916",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-16T05:43:54.060Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261116_054354.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "40.80.212.164",
@@ -14469,36 +12415,6 @@
       }
     },
     {
-      "id": "dcafa36a-ad5d-4533-ba8f-39d2c1259b0f",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-16T15:20:24.486Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261116_152024.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "128.203.199.209",
-        "isTor": false,
-        "checkedAt": "2026-11-16T15:18:17.344Z",
-        "error": null
-      }
-    },
-    {
       "id": "02217425-6386-4bee-ad1f-50475e6551a6",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -14730,36 +12646,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.3.155.170",
-        "isTor": false,
-        "checkedAt": "2026-11-17T00:05:20.747Z",
-        "error": null
-      }
-    },
-    {
-      "id": "00d8472c-b68a-4961-9d1d-8e9a86cab833",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-17T00:06:33.316Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261117_000633.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "20.3.155.170",
@@ -15009,36 +12895,6 @@
       }
     },
     {
-      "id": "86720f66-38ee-427d-b290-d89e47d8a80e",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-17T10:28:05.128Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261117_102805.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.83.158.249",
-        "isTor": false,
-        "checkedAt": "2026-11-17T10:25:47.022Z",
-        "error": null
-      }
-    },
-    {
       "id": "921236aa-c821-4217-a151-75ce18c08213",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -15270,36 +13126,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "40.84.171.232",
-        "isTor": false,
-        "checkedAt": "2026-11-17T20:40:30.923Z",
-        "error": null
-      }
-    },
-    {
-      "id": "460f25da-c9bf-46cc-b2cf-a92234431073",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-17T20:42:46.058Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261117_204246.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "40.84.171.232",
@@ -15549,36 +13375,6 @@
       }
     },
     {
-      "id": "fb2dd976-0ec0-486a-a941-ee4b6a84753f",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-18T03:32:26.138Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261118_033226.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "3.42.157.92",
-        "isTor": false,
-        "checkedAt": "2026-11-18T03:30:19.331Z",
-        "error": null
-      }
-    },
-    {
       "id": "9a73e94e-1d66-4432-bd44-ac693434f9f5",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -15810,36 +13606,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.62.207.14",
-        "isTor": false,
-        "checkedAt": "2026-11-18T12:50:01.688Z",
-        "error": null
-      }
-    },
-    {
-      "id": "af8df50e-6eb3-40df-ac00-8f30ce3011a3",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-18T12:51:08.225Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261118_125108.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "20.62.207.14",
@@ -16089,36 +13855,6 @@
       }
     },
     {
-      "id": "c0d164e1-8de2-4ec2-95f4-70dca61668eb",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-18T21:47:56.300Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261118_214756.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.55.127.137",
-        "isTor": false,
-        "checkedAt": "2026-11-18T21:45:30.111Z",
-        "error": null
-      }
-    },
-    {
       "id": "5cc49d3b-98f4-46b3-9783-07b578ac2f0e",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -16350,36 +14086,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.64.183.84",
-        "isTor": false,
-        "checkedAt": "2026-11-19T03:01:03.265Z",
-        "error": null
-      }
-    },
-    {
-      "id": "0b89046b-fdab-4bef-b4d7-0d8ce392e9e9",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-19T03:03:19.930Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261119_030319.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "20.64.183.84",
@@ -16629,36 +14335,6 @@
       }
     },
     {
-      "id": "a2ce7796-9c07-48bf-89f5-aafa9394e7be",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-19T22:04:56.500Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261119_220456.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "64.236.177.101",
-        "isTor": false,
-        "checkedAt": "2026-11-19T22:02:22.836Z",
-        "error": null
-      }
-    },
-    {
       "id": "8cdcf51c-bebd-460c-acbc-6300b3d5097e",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -16887,36 +14563,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.182.225.83",
-        "isTor": false,
-        "checkedAt": "2026-11-20T03:00:31.242Z",
-        "error": null
-      }
-    },
-    {
-      "id": "6ff4a0b0-7c06-40f3-9d5a-44be68f3a30a",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-20T03:03:46.628Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261120_030346.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "172.182.225.83",
@@ -17166,36 +14812,6 @@
       }
     },
     {
-      "id": "40dd19ce-f72d-41ad-9e34-6887020b2124",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-20T12:42:38.287Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261120_124238.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "128.24.161.24",
-        "isTor": false,
-        "checkedAt": "2026-11-20T12:40:04.501Z",
-        "error": null
-      }
-    },
-    {
       "id": "60836ea8-da9a-4cce-a2ae-97e0aa9d3483",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -17427,36 +15043,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.64.247.121",
-        "isTor": false,
-        "checkedAt": "2026-11-20T21:44:13.076Z",
-        "error": null
-      }
-    },
-    {
-      "id": "0a4b2bab-faf8-47cc-b105-d7c2f3b91813",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-20T21:46:19.553Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261120_214619.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "20.64.247.121",
@@ -17706,36 +15292,6 @@
       }
     },
     {
-      "id": "bcc6ab55-8ec8-41b4-a6c5-96a835b7c0da",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-21T03:05:39.871Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261121_030539.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.115.229.49",
-        "isTor": false,
-        "checkedAt": "2026-11-21T03:03:17.087Z",
-        "error": null
-      }
-    },
-    {
       "id": "e9c6b9d2-a798-48f3-bac7-26504289a3ab",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -17967,36 +15523,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "51.57.85.163",
-        "isTor": false,
-        "checkedAt": "2026-11-21T12:20:30.727Z",
-        "error": null
-      }
-    },
-    {
-      "id": "09d0bfc1-d09b-4f4d-9696-1e9fbd590083",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-21T12:22:11.888Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261121_122211.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "51.57.85.163",
@@ -18246,36 +15772,6 @@
       }
     },
     {
-      "id": "8b97eec6-c48b-424e-8f1c-a1d209b746f5",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-21T20:27:43.092Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261121_202743.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.174.199.249",
-        "isTor": false,
-        "checkedAt": "2026-11-21T20:25:26.120Z",
-        "error": null
-      }
-    },
-    {
       "id": "b2aa3288-bf48-430e-a4b0-5bc2089c3842",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -18507,36 +16003,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.182.226.112",
-        "isTor": false,
-        "checkedAt": "2026-11-22T01:59:16.327Z",
-        "error": null
-      }
-    },
-    {
-      "id": "daa5fa8c-6f06-42e3-8768-a6eb2cbc1431",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-22T02:01:12.076Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261122_020112.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "172.182.226.112",
@@ -18786,36 +16252,6 @@
       }
     },
     {
-      "id": "ad27fdb3-f196-42e1-8e42-d454a1cb4f58",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-22T09:36:16.001Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261122_093616.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "145.132.99.131",
-        "isTor": false,
-        "checkedAt": "2026-11-22T09:34:13.841Z",
-        "error": null
-      }
-    },
-    {
       "id": "f6d2a31a-fcc7-4b28-ae97-2b5bf1ec0c1d",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -19044,36 +16480,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.221.61.230",
-        "isTor": false,
-        "checkedAt": "2026-11-22T17:42:20.603Z",
-        "error": null
-      }
-    },
-    {
-      "id": "f390ce06-f6b8-416e-bcd3-99c06aea7d2e",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-22T17:43:11.934Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261122_174311.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "20.221.61.230",
@@ -19323,36 +16729,6 @@
       }
     },
     {
-      "id": "72213f94-5f87-4f8e-8c7a-c7dab6c15ce3",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-22T23:29:28.120Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261122_232928.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.230.251.201",
-        "isTor": false,
-        "checkedAt": "2026-11-22T23:27:04.082Z",
-        "error": null
-      }
-    },
-    {
       "id": "4c65d50d-a9f1-412d-b7f6-0cf9fb1625f5",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -19584,36 +16960,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "104.209.7.230",
-        "isTor": false,
-        "checkedAt": "2026-11-23T06:46:07.416Z",
-        "error": null
-      }
-    },
-    {
-      "id": "a7c8cd9b-1805-4b11-8ec3-1a574a71217b",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-23T06:47:45.121Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261123_064745.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "104.209.7.230",
@@ -19863,36 +17209,6 @@
       }
     },
     {
-      "id": "8a35ce0b-ec37-4509-9f54-f80daaf53549",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-24T17:19:22.172Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261124_171922.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.203.253.174",
-        "isTor": false,
-        "checkedAt": "2026-11-24T17:16:57.070Z",
-        "error": null
-      }
-    },
-    {
       "id": "2be8cd9f-2451-41ec-8699-37be7aabbca1",
       "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
       "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
@@ -20133,36 +17449,6 @@
       }
     },
     {
-      "id": "74a6da81-58a3-4526-b98d-a4292483a253",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-25T02:05:48.684Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261125_020548.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "4.249.22.93",
-        "isTor": false,
-        "checkedAt": "2026-11-25T02:04:45.113Z",
-        "error": null
-      }
-    },
-    {
       "id": "41fb545e-57cf-4c52-842c-6e9b689e0910",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -20388,36 +17674,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "57.154.172.162",
-        "isTor": false,
-        "checkedAt": "2026-11-25T14:02:30.984Z",
-        "error": null
-      }
-    },
-    {
-      "id": "52c25cf2-d200-4a99-bf03-f8136cf4cf6f",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-25T14:04:48.331Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261125_140448.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "57.154.172.162",
@@ -20667,36 +17923,6 @@
       }
     },
     {
-      "id": "3e1b0259-18ee-48b2-b6a3-f98124762eae",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-25T23:04:01.049Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261125_230401.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "40.124.234.69",
-        "isTor": false,
-        "checkedAt": "2026-11-25T23:02:39.420Z",
-        "error": null
-      }
-    },
-    {
       "id": "74a7593a-cf90-4528-a206-a3f4b1953915",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -20919,36 +18145,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.83.55.20",
-        "isTor": false,
-        "checkedAt": "2026-11-26T07:45:42.853Z",
-        "error": null
-      }
-    },
-    {
-      "id": "3b8046c4-6c37-448f-a686-b73accaa9034",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-26T07:47:48.132Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261126_074748.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "20.83.55.20",
@@ -21228,36 +18424,6 @@
       }
     },
     {
-      "id": "98df225a-56e3-4351-97ce-f69b539fa3d1",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-26T08:47:24.303Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261126_084724.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.169.93.126",
-        "isTor": false,
-        "checkedAt": "2026-11-26T08:45:58.125Z",
-        "error": null
-      }
-    },
-    {
       "id": "6e9f7234-1dce-4eb7-a1bc-5a7d4d0cad6b",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -21480,36 +18646,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "3.41.210.133",
-        "isTor": false,
-        "checkedAt": "2026-11-26T18:16:54.617Z",
-        "error": null
-      }
-    },
-    {
-      "id": "73c4307a-3452-4362-a40c-70c8824a8155",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-26T18:18:55.376Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261126_181855.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "3.41.210.133",
@@ -21816,36 +18952,6 @@
       }
     },
     {
-      "id": "a3aebcbe-9bd3-4fc2-b17d-8d58460fde05",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-27T02:44:40.022Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261127_024440.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.169.114.177",
-        "isTor": false,
-        "checkedAt": "2026-11-27T02:43:30.995Z",
-        "error": null
-      }
-    },
-    {
       "id": "af4d52e9-f54f-49a3-a599-5fe2b7970693",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -22101,36 +19207,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.184.220.144",
-        "isTor": false,
-        "checkedAt": "2026-11-27T11:44:26.821Z",
-        "error": null
-      }
-    },
-    {
-      "id": "8f04c83e-309d-4e0d-9ed9-452910701b5a",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "71 €",
-      "selectedText": "71 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 71,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-27T11:47:00.370Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/22c65478-20261127_114700.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "71.00|EUR",
       "network": {
         "route": "direct",
         "ip": "172.184.220.144",
@@ -22440,33 +19516,6 @@
       }
     },
     {
-      "id": "2e1908e9-2e5c-4f6d-98f4-d9681956ca86",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "",
-      "selectedText": "",
-      "currency": "EUR",
-      "price": null,
-      "capturedAt": "2026-11-27T13:41:50.176Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "20.168.124.219",
-        "isTor": false,
-        "checkedAt": "2026-11-27T13:38:39.220Z",
-        "error": null
-      }
-    },
-    {
       "id": "09313a36-7ed6-466d-ab1e-57182ba2810b",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -22752,33 +19801,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.170.190.128",
-        "isTor": false,
-        "checkedAt": "2026-11-27T22:35:16.042Z",
-        "error": null
-      }
-    },
-    {
-      "id": "6c52cf3a-9bf9-4613-8294-f41786d78ab5",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "",
-      "selectedText": "",
-      "currency": "EUR",
-      "price": null,
-      "capturedAt": "2026-11-27T22:38:46.630Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "172.170.190.128",
@@ -23088,33 +20110,6 @@
       }
     },
     {
-      "id": "99dddd13-5544-4638-9eba-abbae5e3058b",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "",
-      "selectedText": "",
-      "currency": "EUR",
-      "price": null,
-      "capturedAt": "2026-11-28T07:08:04.849Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "20.125.184.101",
-        "isTor": false,
-        "checkedAt": "2026-11-28T07:05:35.135Z",
-        "error": null
-      }
-    },
-    {
       "id": "520f5e58-2547-41d4-b684-7122460c7993",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -23400,33 +20395,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "68.220.157.198",
-        "isTor": false,
-        "checkedAt": "2026-11-28T16:44:51.648Z",
-        "error": null
-      }
-    },
-    {
-      "id": "8c24aa90-52de-4f86-88f4-ead7a4089956",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "",
-      "selectedText": "",
-      "currency": "EUR",
-      "price": null,
-      "capturedAt": "2026-11-28T16:49:00.968Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "68.220.157.198",
@@ -23733,33 +20701,6 @@
       }
     },
     {
-      "id": "934ed367-960b-461e-ac0d-0a818548bdad",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "",
-      "selectedText": "",
-      "currency": "EUR",
-      "price": null,
-      "capturedAt": "2026-11-28T23:34:33.266Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "20.169.65.224",
-        "isTor": false,
-        "checkedAt": "2026-11-28T23:30:01.665Z",
-        "error": null
-      }
-    },
-    {
       "id": "f7cac447-3727-42af-962f-6bb40053641d",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -24045,33 +20986,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.176.36.249",
-        "isTor": false,
-        "checkedAt": "2026-11-29T16:51:13.163Z",
-        "error": null
-      }
-    },
-    {
-      "id": "c7dcefe2-baeb-4ee6-9fab-daa726ad2671",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "",
-      "selectedText": "",
-      "currency": "EUR",
-      "price": null,
-      "capturedAt": "2026-11-29T16:55:02.075Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "52.176.36.249",
@@ -24381,33 +21295,6 @@
       }
     },
     {
-      "id": "8235aeb1-a82e-4569-be6f-b1a9aecae55c",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "",
-      "selectedText": "",
-      "currency": "EUR",
-      "price": null,
-      "capturedAt": "2026-11-29T23:54:32.803Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "134.138.45.135",
-        "isTor": false,
-        "checkedAt": "2026-11-29T23:51:33.751Z",
-        "error": null
-      }
-    },
-    {
       "id": "bda08df7-d5e9-462b-93bb-2aa7a64c5243",
       "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
       "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
@@ -24690,33 +21577,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "65000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.241.30.67",
-        "isTor": false,
-        "checkedAt": "2026-11-30T07:18:43.763Z",
-        "error": null
-      }
-    },
-    {
-      "id": "623a71af-1f25-4bed-a132-83c2c9afd7c1",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "",
-      "selectedText": "",
-      "currency": "EUR",
-      "price": null,
-      "capturedAt": "2026-11-30T07:24:14.032Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "52.241.30.67",
@@ -25017,33 +21877,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "58.07|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.240.183.74",
-        "isTor": false,
-        "checkedAt": "2026-11-30T21:00:04.105Z",
-        "error": null
-      }
-    },
-    {
-      "id": "c6f8f8e1-861d-4837-9aac-3d6f2c536baf",
-      "watchTargetId": "22c65478-4641-485b-89f1-21ef75df17ed",
-      "productUrl": "https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "hostname": "bazar.bg",
-      "pageTitle": "test prodavam 22 в Акита в гр. Габрово - ID56701174 | Bazar.bg",
-      "productName": "bazar test selectorsHub / no await",
-      "selector": "div.current-price",
-      "priceText": "",
-      "selectedText": "",
-      "currency": "EUR",
-      "price": null,
-      "capturedAt": "2026-11-30T21:03:57.139Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "Could not extract a price from https://bazar.bg/obiava-56701174/test-prodavam-22",
-      "changeType": "error",
-      "priceKey": null,
       "network": {
         "route": "direct",
         "ip": "52.240.183.74",
