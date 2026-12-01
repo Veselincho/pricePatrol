@@ -245,10 +245,31 @@ export async function getRepositoryState() {
   }
 
   const file = await response.json();
-  const content = Array.isArray(file.content) ? file.content.join("") : file.content;
-  const json = fromBase64(String(content ?? "").replace(/\n/g, ""));
+  let decoded = "";
+
+  if (typeof file.content === "string" && file.content.trim()) {
+    decoded = fromBase64(file.content.replace(/\n/g, ""));
+  } else if (file.download_url) {
+    const rawResponse = await fetch(file.download_url);
+    if (!rawResponse.ok) {
+      throw new Error(`Failed to load ${PRICES_PATH} from download URL: ${rawResponse.status} ${await rawResponse.text()}`);
+    }
+    decoded = await rawResponse.text();
+  }
+
+  if (!decoded.trim()) {
+    throw new Error(`GitHub data file ${PRICES_PATH} is empty or unreadable on branch ${repo.branch}`);
+  }
+
+  let parsed;
+  try {
+    parsed = JSON.parse(decoded);
+  } catch (error) {
+    throw new Error(`Failed to parse ${PRICES_PATH} from GitHub: ${error?.message || String(error)}`);
+  }
+
   return {
-    state: normalizeState(JSON.parse(json)),
+    state: normalizeState(parsed),
     sha: file.sha,
     settings,
   };
@@ -347,7 +368,7 @@ export async function saveRepositoryState(nextState, sha, commitMessage) {
   );
 
   if (!response.ok) {
-    throw new Error(`Failed to save data/prices.json: ${response.status} ${await response.text()}`);
+    throw new Error(`Failed to save ${PRICES_PATH}: ${response.status} ${await response.text()}`);
   }
 
   return response.json();
