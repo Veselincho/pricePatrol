@@ -140,29 +140,6 @@
       "updatedAt": "2026-12-09T03:34:03.068Z"
     },
     {
-      "id": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "fallbackSelectors": [],
-      "currency": "EUR",
-      "active": true,
-      "checkIntervalMinutes": 5,
-      "lastKnownPriceText": "36,59 €",
-      "lastKnownPriceKey": "36.59|EUR",
-      "lastKnownPriceAmount": 36.59,
-      "lastKnownCurrency": "EUR",
-      "lastKnownScreenshotUrl": "/data/screenshots/c6be8768-20261209_033403.png",
-      "lastCheckedAt": "2026-12-09T03:34:03.144Z",
-      "lastChangedAt": "2026-12-08T17:56:42.287Z",
-      "lastStatus": "unchanged",
-      "baselineRequested": false,
-      "createdAt": "2026-11-06T08:36:10.618Z",
-      "updatedAt": "2026-12-09T03:34:31.942Z"
-    },
-    {
       "id": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
       "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
       "hostname": "www.imot.bg",
@@ -4312,36 +4289,6 @@
       }
     },
     {
-      "id": "ff506db6-ffeb-4b1f-8653-901188ae6d42",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-06T08:37:06.073Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261106_083706.png",
-      "status": "baseline",
-      "errorMessage": null,
-      "changeType": "baseline",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.168.103.3",
-        "isTor": false,
-        "checkedAt": "2026-11-06T08:36:59.298Z",
-        "error": null
-      }
-    },
-    {
       "id": "2a243875-89c9-462d-b64b-9bffc0952f58",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -4702,66 +4649,6 @@
       }
     },
     {
-      "id": "c952e1f9-61c0-4f7b-bfa6-0307e233e82b",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-06T11:59:04.068Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261106_115904.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.119.87.97",
-        "isTor": false,
-        "checkedAt": "2026-11-06T11:56:55.740Z",
-        "error": null
-      }
-    },
-    {
-      "id": "5f717cd0-d49d-4324-a1e4-34e2b1e14e1f",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-06T19:07:28.517Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261106_190728.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.168.125.113",
-        "isTor": false,
-        "checkedAt": "2026-11-06T19:07:23.412Z",
-        "error": null
-      }
-    },
-    {
       "id": "347aead5-86bd-46f3-9790-a540de7b2afe",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -5112,66 +4999,6 @@
         "ip": "172.169.254.192",
         "isTor": false,
         "checkedAt": "2026-11-07T00:00:38.121Z",
-        "error": null
-      }
-    },
-    {
-      "id": "355f4acf-30bd-4286-921b-0ddcd0da5381",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-07T00:06:18.884Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261107_000618.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.169.254.192",
-        "isTor": false,
-        "checkedAt": "2026-11-07T00:00:38.121Z",
-        "error": null
-      }
-    },
-    {
-      "id": "b91201b3-d98e-40ca-a7b5-addb2ef2ba79",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-07T05:47:07.329Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261107_054707.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.184.210.52",
-        "isTor": false,
-        "checkedAt": "2026-11-07T05:47:01.370Z",
         "error": null
       }
     },
@@ -5536,66 +5363,6 @@
       }
     },
     {
-      "id": "b99e10f9-22e9-484f-827a-fd9b4986e679",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-07T12:45:43.232Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261107_124543.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "48.217.155.23",
-        "isTor": false,
-        "checkedAt": "2026-11-07T12:43:39.663Z",
-        "error": null
-      }
-    },
-    {
-      "id": "1922b2aa-2676-4333-b670-2b2a3a4aae64",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-07T18:33:51.205Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261107_183351.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.178.118.192",
-        "isTor": false,
-        "checkedAt": "2026-11-07T18:33:46.363Z",
-        "error": null
-      }
-    },
-    {
       "id": "2767a5a9-3377-4371-b4c6-d45e812c8412",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -5953,66 +5720,6 @@
       }
     },
     {
-      "id": "fe3381d3-9751-4107-b0a5-10d61d15a796",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-07T23:34:01.320Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261107_233401.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "13.86.110.214",
-        "isTor": false,
-        "checkedAt": "2026-11-07T23:32:17.528Z",
-        "error": null
-      }
-    },
-    {
-      "id": "009d1999-24e4-4b38-a93f-d948c6e10659",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-08T05:22:38.274Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261108_052238.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "13.71.226.20",
-        "isTor": false,
-        "checkedAt": "2026-11-08T05:22:33.461Z",
-        "error": null
-      }
-    },
-    {
       "id": "39d7be01-335a-4974-a00d-498790af8917",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -6363,66 +6070,6 @@
         "ip": "20.118.31.201",
         "isTor": false,
         "checkedAt": "2026-11-08T13:01:09.728Z",
-        "error": null
-      }
-    },
-    {
-      "id": "acd8854c-cf94-40ac-8d3d-8e48788406ce",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-08T13:02:53.138Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261108_130253.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.118.31.201",
-        "isTor": false,
-        "checkedAt": "2026-11-08T13:01:09.728Z",
-        "error": null
-      }
-    },
-    {
-      "id": "84e7f03a-e680-4dd1-a78d-c9e33b909316",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-08T18:43:41.089Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261108_184341.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "40.75.131.20",
-        "isTor": false,
-        "checkedAt": "2026-11-08T18:43:36.030Z",
         "error": null
       }
     },
@@ -6787,66 +6434,6 @@
       }
     },
     {
-      "id": "d1350f53-947f-4b89-8717-f25b75800fb4",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-08T23:32:31.943Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261108_233231.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "135.119.109.144",
-        "isTor": false,
-        "checkedAt": "2026-11-08T23:30:55.678Z",
-        "error": null
-      }
-    },
-    {
-      "id": "e69ae284-c55d-44b8-9fa1-cc578d860e15",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-09T08:10:51.802Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261109_081051.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.159.247.72",
-        "isTor": false,
-        "checkedAt": "2026-11-09T08:10:43.733Z",
-        "error": null
-      }
-    },
-    {
       "id": "a0538f1b-7f6a-44f3-824d-dff123556cc2",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -7204,66 +6791,6 @@
       }
     },
     {
-      "id": "a56a913e-32b7-40a6-ad3d-9dd53bb6edc9",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-09T15:45:20.865Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261109_154520.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.98.135.196",
-        "isTor": false,
-        "checkedAt": "2026-11-09T15:43:09.963Z",
-        "error": null
-      }
-    },
-    {
-      "id": "ccd0e414-c7db-4acf-bb07-42296f18cc29",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-10T00:03:17.147Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261110_000317.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.99.244.145",
-        "isTor": false,
-        "checkedAt": "2026-11-10T00:03:09.473Z",
-        "error": null
-      }
-    },
-    {
       "id": "01db3e79-062a-4aa2-aede-1b9d27b4b95f",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -7617,66 +7144,6 @@
         "ip": "172.203.206.160",
         "isTor": false,
         "checkedAt": "2026-11-10T07:06:26.842Z",
-        "error": null
-      }
-    },
-    {
-      "id": "49db9d74-b1e9-4479-8d65-717bb63c5a54",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-10T07:09:55.701Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261110_070955.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.203.206.160",
-        "isTor": false,
-        "checkedAt": "2026-11-10T07:06:26.842Z",
-        "error": null
-      }
-    },
-    {
-      "id": "58ce0ac8-b860-4bc4-b651-1ee8446a52e7",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-10T16:17:54.785Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261110_161754.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.106.53.53",
-        "isTor": false,
-        "checkedAt": "2026-11-10T16:17:44.455Z",
         "error": null
       }
     },
@@ -8041,66 +7508,6 @@
       }
     },
     {
-      "id": "5d3c217e-aa21-477d-8526-e47224fc4b17",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-10T23:03:38.416Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261110_230338.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "74.235.142.23",
-        "isTor": false,
-        "checkedAt": "2026-11-10T23:01:00.746Z",
-        "error": null
-      }
-    },
-    {
-      "id": "ecfcda17-ffbb-4ce1-b66e-35420cd99dc9",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-11T05:30:08.642Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261111_053008.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "57.151.108.183",
-        "isTor": false,
-        "checkedAt": "2026-11-11T05:30:04.016Z",
-        "error": null
-      }
-    },
-    {
       "id": "54e16971-58d0-426b-be0c-5b82b580c0eb",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -8457,66 +7864,6 @@
         "ip": "4.249.22.90",
         "isTor": false,
         "checkedAt": "2026-11-11T21:09:15.083Z",
-        "error": null
-      }
-    },
-    {
-      "id": "19ee2525-5c1e-4272-94cb-3884bd3015b1",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-11T21:11:14.776Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261111_211114.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "4.249.22.90",
-        "isTor": false,
-        "checkedAt": "2026-11-11T21:09:15.083Z",
-        "error": null
-      }
-    },
-    {
-      "id": "80995765-a2bc-4ee4-814e-716a6f022565",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-12T02:46:26.088Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261112_024626.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "74.249.7.4",
-        "isTor": false,
-        "checkedAt": "2026-11-12T02:46:17.143Z",
         "error": null
       }
     },
@@ -8881,66 +8228,6 @@
       }
     },
     {
-      "id": "cfdddb2d-174d-47d2-a9e6-b14909398706",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-12T12:26:17.292Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261112_122617.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "130.131.215.86",
-        "isTor": false,
-        "checkedAt": "2026-11-12T12:24:21.249Z",
-        "error": null
-      }
-    },
-    {
-      "id": "3d03c48b-b441-4fd3-8b7a-d1b58fc0968f",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-12T21:23:44.642Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261112_212344.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "74.235.126.80",
-        "isTor": false,
-        "checkedAt": "2026-11-12T21:23:38.261Z",
-        "error": null
-      }
-    },
-    {
       "id": "03353c01-c372-4f1d-90d0-1a0bed40fc9d",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -9297,66 +8584,6 @@
         "ip": "172.206.103.30",
         "isTor": false,
         "checkedAt": "2026-11-13T02:29:35.210Z",
-        "error": null
-      }
-    },
-    {
-      "id": "b8d9854c-bfdf-457e-b2cc-c9cf80f10b33",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-13T02:31:22.542Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261113_023122.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.206.103.30",
-        "isTor": false,
-        "checkedAt": "2026-11-13T02:29:35.210Z",
-        "error": null
-      }
-    },
-    {
-      "id": "9719e8ff-8ffb-41be-8af7-ee9d2dc39b6c",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-13T08:51:51.246Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261113_085151.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.221.60.146",
-        "isTor": false,
-        "checkedAt": "2026-11-13T08:51:32.739Z",
         "error": null
       }
     },
@@ -9721,66 +8948,6 @@
       }
     },
     {
-      "id": "4290a56b-bbc7-4d00-913b-3dae1d51e125",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-13T12:01:01.864Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261113_120101.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "4.236.94.118",
-        "isTor": false,
-        "checkedAt": "2026-11-13T11:59:29.426Z",
-        "error": null
-      }
-    },
-    {
-      "id": "2527e47e-45a8-4332-b3e9-a998f0d62eb9",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-13T19:29:35.164Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261113_192935.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.233.87.95",
-        "isTor": false,
-        "checkedAt": "2026-11-13T19:29:14.225Z",
-        "error": null
-      }
-    },
-    {
       "id": "3c289163-2a28-42ff-8dd1-afa1cd8decae",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -10137,66 +9304,6 @@
         "ip": "48.217.148.86",
         "isTor": false,
         "checkedAt": "2026-11-14T00:48:38.943Z",
-        "error": null
-      }
-    },
-    {
-      "id": "17420ee6-7f9f-46ef-b81d-c29c7c3da7eb",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-14T00:50:42.547Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261114_005042.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "48.217.148.86",
-        "isTor": false,
-        "checkedAt": "2026-11-14T00:48:38.943Z",
-        "error": null
-      }
-    },
-    {
-      "id": "3ecf8dd7-6781-4f76-a1d9-da3e4813670e",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-14T08:47:59.019Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261114_084759.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "13.88.143.241",
-        "isTor": false,
-        "checkedAt": "2026-11-14T08:47:41.210Z",
         "error": null
       }
     },
@@ -10584,66 +9691,6 @@
         "ip": "3.42.157.168",
         "isTor": false,
         "checkedAt": "2026-11-14T09:07:03.137Z",
-        "error": null
-      }
-    },
-    {
-      "id": "b44cb091-ee6c-414a-a0b0-55c25aff5633",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-14T09:09:09.877Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261114_090909.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "3.42.157.168",
-        "isTor": false,
-        "checkedAt": "2026-11-14T09:07:03.137Z",
-        "error": null
-      }
-    },
-    {
-      "id": "c1ea8724-1444-48a9-9d23-492cbfdffa7c",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-14T16:28:16.435Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261114_162816.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.230.181.235",
-        "isTor": false,
-        "checkedAt": "2026-11-14T16:28:03.465Z",
         "error": null
       }
     },
@@ -11068,66 +10115,6 @@
       }
     },
     {
-      "id": "5ab860fc-4e92-4b12-8e36-a3ce7b23d388",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-14T22:14:09.296Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261114_221409.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.215.231.158",
-        "isTor": false,
-        "checkedAt": "2026-11-14T22:10:35.246Z",
-        "error": null
-      }
-    },
-    {
-      "id": "2b12a779-a0ac-4a05-9695-fa1371bfacd5",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-15T05:42:43.025Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261115_054243.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.234.1.97",
-        "isTor": false,
-        "checkedAt": "2026-11-15T05:42:26.655Z",
-        "error": null
-      }
-    },
-    {
       "id": "fb175473-609b-46a4-810c-9eeaf95daa2d",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -11548,66 +10535,6 @@
       }
     },
     {
-      "id": "5f64df1d-4e25-4294-b981-bec6f657ebcd",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-15T13:46:31.340Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261115_134631.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.206.179.214",
-        "isTor": false,
-        "checkedAt": "2026-11-15T13:43:23.042Z",
-        "error": null
-      }
-    },
-    {
-      "id": "6730896d-40b0-4311-86fa-0e44275f33e1",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-15T19:39:57.965Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261115_193957.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.159.137.32",
-        "isTor": false,
-        "checkedAt": "2026-11-15T19:39:39.752Z",
-        "error": null
-      }
-    },
-    {
       "id": "bc59f818-f7dc-4697-9cb8-8d50e585b907",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -12021,66 +10948,6 @@
         "ip": "172.202.119.162",
         "isTor": false,
         "checkedAt": "2026-11-15T23:52:32.897Z",
-        "error": null
-      }
-    },
-    {
-      "id": "8c1dd996-2dee-43a1-be06-4d68c6cf1f0c",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-15T23:55:39.883Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261115_235539.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.202.119.162",
-        "isTor": false,
-        "checkedAt": "2026-11-15T23:52:32.897Z",
-        "error": null
-      }
-    },
-    {
-      "id": "a9cbad09-d1a9-436d-a6f8-8918d0dda524",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-16T05:42:48.398Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261116_054248.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "40.80.212.164",
-        "isTor": false,
-        "checkedAt": "2026-11-16T05:42:35.980Z",
         "error": null
       }
     },
@@ -12505,66 +11372,6 @@
       }
     },
     {
-      "id": "c173a354-13f9-4ac5-8074-26f12370e4ab",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-16T15:21:26.136Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261116_152126.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "128.203.199.209",
-        "isTor": false,
-        "checkedAt": "2026-11-16T15:18:17.344Z",
-        "error": null
-      }
-    },
-    {
-      "id": "859ebcd5-6d4e-4559-b212-717ef7277a95",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-17T00:05:38.631Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261117_000538.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.3.155.170",
-        "isTor": false,
-        "checkedAt": "2026-11-17T00:05:20.747Z",
-        "error": null
-      }
-    },
-    {
       "id": "47232168-0162-4786-b4d4-7f1243945a3b",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -12981,66 +11788,6 @@
         "ip": "20.83.158.249",
         "isTor": false,
         "checkedAt": "2026-11-17T10:25:47.022Z",
-        "error": null
-      }
-    },
-    {
-      "id": "288520cd-41eb-475d-9ba0-fb3cde59286f",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-17T10:29:19.876Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261117_102919.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.83.158.249",
-        "isTor": false,
-        "checkedAt": "2026-11-17T10:25:47.022Z",
-        "error": null
-      }
-    },
-    {
-      "id": "3cf6f288-8a94-460b-9a75-654a3343e83b",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-17T20:40:44.314Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261117_204044.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "40.84.171.232",
-        "isTor": false,
-        "checkedAt": "2026-11-17T20:40:30.923Z",
         "error": null
       }
     },
@@ -13465,66 +12212,6 @@
       }
     },
     {
-      "id": "ca603755-dc76-443e-926d-3a3efb6f6b1b",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-18T03:33:24.371Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261118_033324.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "3.42.157.92",
-        "isTor": false,
-        "checkedAt": "2026-11-18T03:30:19.331Z",
-        "error": null
-      }
-    },
-    {
-      "id": "778585a3-327f-4b7d-9ecd-0c275f1fd21f",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-18T12:50:15.475Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261118_125015.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.62.207.14",
-        "isTor": false,
-        "checkedAt": "2026-11-18T12:50:01.688Z",
-        "error": null
-      }
-    },
-    {
       "id": "495f0b6f-1ff4-4e0a-839b-793b0ed04185",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -13941,66 +12628,6 @@
         "ip": "20.55.127.137",
         "isTor": false,
         "checkedAt": "2026-11-18T21:45:30.111Z",
-        "error": null
-      }
-    },
-    {
-      "id": "39ab65bb-2380-4c17-8934-ff7da82d923d",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-18T21:49:15.062Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261118_214915.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.55.127.137",
-        "isTor": false,
-        "checkedAt": "2026-11-18T21:45:30.111Z",
-        "error": null
-      }
-    },
-    {
-      "id": "00d7fb96-fd26-41f6-a56f-23e6a8453933",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-19T03:01:17.415Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261119_030117.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.64.183.84",
-        "isTor": false,
-        "checkedAt": "2026-11-19T03:01:03.265Z",
         "error": null
       }
     },
@@ -14425,66 +13052,6 @@
       }
     },
     {
-      "id": "e6397fd5-96c2-42ad-a438-790dd9169d83",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-19T22:06:15.846Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261119_220615.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "64.236.177.101",
-        "isTor": false,
-        "checkedAt": "2026-11-19T22:02:22.836Z",
-        "error": null
-      }
-    },
-    {
-      "id": "0e53c983-75ac-4b50-9d01-bbb9b700098e",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-20T03:00:46.619Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261120_030046.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.182.225.83",
-        "isTor": false,
-        "checkedAt": "2026-11-20T03:00:31.242Z",
-        "error": null
-      }
-    },
-    {
       "id": "0e5fb7cc-8ae1-4967-8fbe-d7b58bf48444",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -14898,66 +13465,6 @@
         "ip": "128.24.161.24",
         "isTor": false,
         "checkedAt": "2026-11-20T12:40:04.501Z",
-        "error": null
-      }
-    },
-    {
-      "id": "39dce83d-4d0d-436d-a81e-abf5d3baed42",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-20T12:44:18.753Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261120_124418.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "128.24.161.24",
-        "isTor": false,
-        "checkedAt": "2026-11-20T12:40:04.501Z",
-        "error": null
-      }
-    },
-    {
-      "id": "61597611-4ba1-428f-aaee-651226a1e669",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-20T21:44:23.792Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261120_214423.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.64.247.121",
-        "isTor": false,
-        "checkedAt": "2026-11-20T21:44:13.076Z",
         "error": null
       }
     },
@@ -15382,66 +13889,6 @@
       }
     },
     {
-      "id": "994c8c26-66c1-4d1a-b1eb-0547e98fac0d",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-21T03:06:43.972Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261121_030643.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.115.229.49",
-        "isTor": false,
-        "checkedAt": "2026-11-21T03:03:17.087Z",
-        "error": null
-      }
-    },
-    {
-      "id": "3ca78d31-bcad-41f5-945d-a908d4ea3d27",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-21T12:20:47.307Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261121_122047.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "51.57.85.163",
-        "isTor": false,
-        "checkedAt": "2026-11-21T12:20:30.727Z",
-        "error": null
-      }
-    },
-    {
       "id": "8bb7e74c-e03d-4d01-ba3c-1d83cd6bbb92",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -15858,66 +14305,6 @@
         "ip": "172.174.199.249",
         "isTor": false,
         "checkedAt": "2026-11-21T20:25:26.120Z",
-        "error": null
-      }
-    },
-    {
-      "id": "3fc3f677-04de-430f-ad33-3f31ea87bf72",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-21T20:28:46.043Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261121_202846.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.174.199.249",
-        "isTor": false,
-        "checkedAt": "2026-11-21T20:25:26.120Z",
-        "error": null
-      }
-    },
-    {
-      "id": "3f447c48-9081-4ed1-90d2-be71f4c701c8",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-22T01:59:30.761Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261122_015930.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.182.226.112",
-        "isTor": false,
-        "checkedAt": "2026-11-22T01:59:16.327Z",
         "error": null
       }
     },
@@ -16342,66 +14729,6 @@
       }
     },
     {
-      "id": "7b2c2d1a-7e6d-4fda-a9c3-95f6137ef14c",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-22T09:37:13.607Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261122_093713.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "145.132.99.131",
-        "isTor": false,
-        "checkedAt": "2026-11-22T09:34:13.841Z",
-        "error": null
-      }
-    },
-    {
-      "id": "747bd0e9-0aae-4359-923b-c4f4da8e50e3",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-22T17:42:31.107Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261122_174231.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.221.61.230",
-        "isTor": false,
-        "checkedAt": "2026-11-22T17:42:20.603Z",
-        "error": null
-      }
-    },
-    {
       "id": "d02f709f-3f10-423d-9967-be107355a8e9",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -16815,66 +15142,6 @@
         "ip": "52.230.251.201",
         "isTor": false,
         "checkedAt": "2026-11-22T23:27:04.082Z",
-        "error": null
-      }
-    },
-    {
-      "id": "75c7b82e-7619-40f9-9af2-2d1e584dcd01",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-22T23:30:39.778Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261122_233039.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.230.251.201",
-        "isTor": false,
-        "checkedAt": "2026-11-22T23:27:04.082Z",
-        "error": null
-      }
-    },
-    {
-      "id": "c1beb152-af81-49c4-baa4-83a4a211f8aa",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-23T06:46:20.315Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261123_064620.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "104.209.7.230",
-        "isTor": false,
-        "checkedAt": "2026-11-23T06:46:07.416Z",
         "error": null
       }
     },
@@ -17299,66 +15566,6 @@
       }
     },
     {
-      "id": "e493034a-1305-4b05-bdd5-e95f501758ee",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-24T17:20:38.450Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261124_172038.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.203.253.174",
-        "isTor": false,
-        "checkedAt": "2026-11-24T17:16:57.070Z",
-        "error": null
-      }
-    },
-    {
-      "id": "e9e16b60-3603-45b6-9aaf-32db81e311da",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-25T02:04:56.502Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261125_020456.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "4.249.22.93",
-        "isTor": false,
-        "checkedAt": "2026-11-25T02:04:45.113Z",
-        "error": null
-      }
-    },
-    {
       "id": "73cc3be9-bfe6-409e-97f6-862a0d034426",
       "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
       "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
@@ -17769,66 +15976,6 @@
         "ip": "57.154.172.162",
         "isTor": false,
         "checkedAt": "2026-11-25T14:02:30.984Z",
-        "error": null
-      }
-    },
-    {
-      "id": "7ec91a43-8545-44fb-be9c-7854a8c32b0f",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-25T14:05:57.412Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261125_140557.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "57.154.172.162",
-        "isTor": false,
-        "checkedAt": "2026-11-25T14:02:30.984Z",
-        "error": null
-      }
-    },
-    {
-      "id": "2ceb5810-4165-445e-9118-8033e7ac6c25",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-25T23:02:52.692Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261125_230252.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "40.124.234.69",
-        "isTor": false,
-        "checkedAt": "2026-11-25T23:02:39.420Z",
         "error": null
       }
     },
@@ -18244,36 +16391,6 @@
       }
     },
     {
-      "id": "8d9b6207-9b6e-44ac-a105-94bad2e768bb",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-26T07:48:43.306Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261126_074843.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.83.55.20",
-        "isTor": false,
-        "checkedAt": "2026-11-26T07:45:42.853Z",
-        "error": null
-      }
-    },
-    {
       "id": "9bab9dfa-2012-46e2-971b-4c6c57c6eaa6",
       "watchTargetId": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
       "productUrl": "https://www.imot.bg/obiava-1a178583428593096-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -18295,36 +16412,6 @@
       "errorMessage": null,
       "changeType": "baseline",
       "priceKey": "50000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.169.93.126",
-        "isTor": false,
-        "checkedAt": "2026-11-26T08:45:58.125Z",
-        "error": null
-      }
-    },
-    {
-      "id": "a23a5ca9-2499-4abb-9938-75ebdf924d60",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-26T08:46:23.977Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261126_084623.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
       "network": {
         "route": "direct",
         "ip": "20.169.93.126",
@@ -18745,33 +16832,6 @@
       }
     },
     {
-      "id": "035ea97a-1581-4802-9c21-8de46e8237c3",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "",
-      "selectedText": "",
-      "currency": "EUR",
-      "price": null,
-      "capturedAt": "2026-11-26T18:19:50.410Z",
-      "viewport": null,
-      "screenshotUrl": null,
-      "status": "error",
-      "errorMessage": "HTTP 403 when loading https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "changeType": "error",
-      "priceKey": null,
-      "network": {
-        "route": "direct",
-        "ip": "3.41.210.133",
-        "isTor": false,
-        "checkedAt": "2026-11-26T18:16:54.617Z",
-        "error": null
-      }
-    },
-    {
       "id": "41215b2b-7cb1-49a1-bf1d-c81422ea0394",
       "watchTargetId": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
       "productUrl": "https://www.imot.bg/obiava-1a178583428593096-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -18823,36 +16883,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "50000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.169.114.177",
-        "isTor": false,
-        "checkedAt": "2026-11-27T02:43:30.995Z",
-        "error": null
-      }
-    },
-    {
-      "id": "6d089de1-85e0-4f5b-a43c-add86549645d",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-27T02:43:51.026Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261127_024351.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
       "network": {
         "route": "direct",
         "ip": "20.169.114.177",
@@ -19306,36 +17336,6 @@
       }
     },
     {
-      "id": "9ed27b5b-39c6-4263-a6c2-52a6e368b28f",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-27T11:48:32.075Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261127_114832.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.184.220.144",
-        "isTor": false,
-        "checkedAt": "2026-11-27T11:44:26.821Z",
-        "error": null
-      }
-    },
-    {
       "id": "9ef5222f-15cd-4cbf-9a6a-7a7bc3664f08",
       "watchTargetId": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
       "productUrl": "https://www.imot.bg/obiava-1a178583428593096-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -19387,36 +17387,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "50000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.168.124.219",
-        "isTor": false,
-        "checkedAt": "2026-11-27T13:38:39.220Z",
-        "error": null
-      }
-    },
-    {
-      "id": "eb2e2add-8648-44b9-8cca-2d6fa8f6fefc",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-27T13:39:15.926Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261127_133915.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
       "network": {
         "route": "direct",
         "ip": "20.168.124.219",
@@ -19900,36 +17870,6 @@
       }
     },
     {
-      "id": "e243e99b-1211-4f0e-b780-0eabb085595d",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-27T22:39:32.799Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261127_223932.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "172.170.190.128",
-        "isTor": false,
-        "checkedAt": "2026-11-27T22:35:16.042Z",
-        "error": null
-      }
-    },
-    {
       "id": "15d3fc3c-c0f7-4653-a707-0937d23b45b5",
       "watchTargetId": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
       "productUrl": "https://www.imot.bg/obiava-1a178583428593096-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -19981,36 +17921,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "50000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.125.184.101",
-        "isTor": false,
-        "checkedAt": "2026-11-28T07:05:35.135Z",
-        "error": null
-      }
-    },
-    {
-      "id": "48eb34cf-42f1-4d13-897d-55e71af8d744",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-28T07:06:07.066Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261128_070607.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
       "network": {
         "route": "direct",
         "ip": "20.125.184.101",
@@ -20494,36 +18404,6 @@
       }
     },
     {
-      "id": "41ddf3b0-9d45-4e62-9b2c-7afafaff1b23",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-28T16:49:58.069Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261128_164958.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "68.220.157.198",
-        "isTor": false,
-        "checkedAt": "2026-11-28T16:44:51.648Z",
-        "error": null
-      }
-    },
-    {
       "id": "8f124375-9b06-47c0-9ee3-76dc54e98b2c",
       "watchTargetId": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
       "productUrl": "https://www.imot.bg/obiava-1a178583428593096-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -20575,36 +18455,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "50000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.169.65.224",
-        "isTor": false,
-        "checkedAt": "2026-11-28T23:30:01.665Z",
-        "error": null
-      }
-    },
-    {
-      "id": "2365a6af-ded2-4cfc-ad63-589a756d6ac2",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-28T23:30:23.894Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261128_233023.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
       "network": {
         "route": "direct",
         "ip": "20.169.65.224",
@@ -21085,36 +18935,6 @@
       }
     },
     {
-      "id": "9014383a-7ed8-4454-8a2f-5ef6d41dd3f4",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-29T16:56:01.776Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261129_165601.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.176.36.249",
-        "isTor": false,
-        "checkedAt": "2026-11-29T16:51:13.163Z",
-        "error": null
-      }
-    },
-    {
       "id": "5d4a31ad-7789-4d78-9ce7-24d623553c86",
       "watchTargetId": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
       "productUrl": "https://www.imot.bg/obiava-1a178583428593096-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -21166,36 +18986,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "50000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "134.138.45.135",
-        "isTor": false,
-        "checkedAt": "2026-11-29T23:51:33.751Z",
-        "error": null
-      }
-    },
-    {
-      "id": "b5f5425e-65c5-48c7-9ccc-41c78727bbd0",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-29T23:51:55.304Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261129_235155.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
       "network": {
         "route": "direct",
         "ip": "134.138.45.135",
@@ -21676,36 +19466,6 @@
       }
     },
     {
-      "id": "6c3f1d5f-b412-403d-be87-68596dc39cd5",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-30T07:24:57.962Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261130_072457.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.241.30.67",
-        "isTor": false,
-        "checkedAt": "2026-11-30T07:18:43.763Z",
-        "error": null
-      }
-    },
-    {
       "id": "4b3d3814-ae74-4dc8-93c4-5aafe9535a5d",
       "watchTargetId": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
       "productUrl": "https://www.imot.bg/obiava-1a178583428593096-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -21757,36 +19517,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "50000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.240.183.74",
-        "isTor": false,
-        "checkedAt": "2026-11-30T21:00:04.105Z",
-        "error": null
-      }
-    },
-    {
-      "id": "0b6b0325-5e2f-4b2c-a07d-e342f7538716",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-11-30T21:00:29.256Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261130_210029.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
       "network": {
         "route": "direct",
         "ip": "52.240.183.74",
@@ -22270,36 +20000,6 @@
       }
     },
     {
-      "id": "7f73241b-ba6a-4b6c-9b51-7867f60721f0",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-12-01T10:33:16.461Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261201_103316.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.57.23.178",
-        "isTor": false,
-        "checkedAt": "2026-12-01T10:31:28.339Z",
-        "error": null
-      }
-    },
-    {
       "id": "3fd93a55-7c2b-4afa-a78e-faddc4dd5b42",
       "watchTargetId": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
       "productUrl": "https://www.imot.bg/obiava-1a178583428593096-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -22351,36 +20051,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "50000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.148.6.210",
-        "isTor": false,
-        "checkedAt": "2026-12-01T10:41:26.393Z",
-        "error": null
-      }
-    },
-    {
-      "id": "1ff2162b-b35d-4917-87d2-1f42c924773c",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-12-01T10:41:48.036Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261201_104148.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
       "network": {
         "route": "direct",
         "ip": "52.148.6.210",
@@ -22864,36 +20534,6 @@
       }
     },
     {
-      "id": "22394d99-cdbf-4a2b-a1a8-6e6c943899e8",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-12-02T10:32:01.996Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261202_103201.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.106.22.177",
-        "isTor": false,
-        "checkedAt": "2026-12-02T10:29:40.557Z",
-        "error": null
-      }
-    },
-    {
       "id": "da4460f0-d2aa-4373-b7fa-4811d5eb3138",
       "watchTargetId": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
       "productUrl": "https://www.imot.bg/obiava-1a178583428593096-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -22945,36 +20585,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "50000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.115.102.156",
-        "isTor": false,
-        "checkedAt": "2026-12-03T14:49:31.744Z",
-        "error": null
-      }
-    },
-    {
-      "id": "44b3e44c-c4cb-4ac0-8393-37f37a6c16c9",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-12-03T14:49:49.079Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261203_144949.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
       "network": {
         "route": "direct",
         "ip": "20.115.102.156",
@@ -23455,36 +21065,6 @@
       }
     },
     {
-      "id": "171815a3-d52e-4050-8a5b-445058f096c7",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-12-04T08:57:42.538Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261204_085742.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.40.23.199",
-        "isTor": false,
-        "checkedAt": "2026-12-04T08:55:28.197Z",
-        "error": null
-      }
-    },
-    {
       "id": "c44bd3e7-7d83-4f2e-bd70-b35a22a35c29",
       "watchTargetId": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
       "productUrl": "https://www.imot.bg/obiava-1a178583428593096-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -23536,36 +21116,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "50000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "52.152.180.194",
-        "isTor": false,
-        "checkedAt": "2026-12-04T18:51:30.075Z",
-        "error": null
-      }
-    },
-    {
-      "id": "907384a2-566c-4853-a2d9-d867a39b399c",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-12-04T18:51:45.593Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261204_185145.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
       "network": {
         "route": "direct",
         "ip": "52.152.180.194",
@@ -24049,36 +21599,6 @@
       }
     },
     {
-      "id": "cef2446e-f16c-4a02-9088-19e6900eb24e",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-12-05T02:23:55.925Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261205_022355.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.72.87.87",
-        "isTor": false,
-        "checkedAt": "2026-12-05T02:21:52.095Z",
-        "error": null
-      }
-    },
-    {
       "id": "7954596d-d563-4d70-9336-54798d5d8bf1",
       "watchTargetId": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
       "productUrl": "https://www.imot.bg/obiava-1a178583428593096-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -24130,36 +21650,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "50000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "128.85.38.146",
-        "isTor": false,
-        "checkedAt": "2026-12-05T13:07:07.819Z",
-        "error": null
-      }
-    },
-    {
-      "id": "6a017560-8a9f-4ac5-b5de-ecf680057c99",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-12-05T13:07:23.281Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261205_130723.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
       "network": {
         "route": "direct",
         "ip": "128.85.38.146",
@@ -24643,36 +22133,6 @@
       }
     },
     {
-      "id": "2f777610-c07d-4341-b4eb-237d70be6394",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-12-05T21:50:54.399Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261205_215054.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "40.124.78.244",
-        "isTor": false,
-        "checkedAt": "2026-12-05T21:48:58.097Z",
-        "error": null
-      }
-    },
-    {
       "id": "1b4acd32-b870-4b7b-b3e4-8df9d7a4b61b",
       "watchTargetId": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
       "productUrl": "https://www.imot.bg/obiava-1a178583428593096-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -24724,36 +22184,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "50000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "3.42.157.107",
-        "isTor": false,
-        "checkedAt": "2026-12-06T03:06:48.216Z",
-        "error": null
-      }
-    },
-    {
-      "id": "b7340006-81cc-40b6-a88b-a573debe664d",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-12-06T03:07:04.703Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261206_030704.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
       "network": {
         "route": "direct",
         "ip": "3.42.157.107",
@@ -25237,36 +22667,6 @@
       }
     },
     {
-      "id": "c9f1b839-1415-416a-9886-cd2bfe2ec251",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-12-06T21:44:55.087Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261206_214455.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.64.255.245",
-        "isTor": false,
-        "checkedAt": "2026-12-06T21:42:07.507Z",
-        "error": null
-      }
-    },
-    {
       "id": "fed49137-ae60-4ee5-abf4-ce81fbb09ce3",
       "watchTargetId": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
       "productUrl": "https://www.imot.bg/obiava-1a178583428593096-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -25318,36 +22718,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "50000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.171.125.212",
-        "isTor": false,
-        "checkedAt": "2026-12-07T03:09:40.172Z",
-        "error": null
-      }
-    },
-    {
-      "id": "afba926d-6f1e-496f-b3c1-49f0cc6f3863",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-12-07T03:10:02.986Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261207_031002.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
       "network": {
         "route": "direct",
         "ip": "20.171.125.212",
@@ -25831,36 +23201,6 @@
       }
     },
     {
-      "id": "f48e13d5-e368-4771-8861-c2266ba1b6df",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "34,90 €",
-      "selectedText": "34,90 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 34.9,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-12-07T14:57:47.739Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261207_145747.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "34.90|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "57.151.128.216",
-        "isTor": false,
-        "checkedAt": "2026-12-07T14:55:07.107Z",
-        "error": null
-      }
-    },
-    {
       "id": "8be1ecce-7fbe-4d32-9c24-c51f5affe35e",
       "watchTargetId": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
       "productUrl": "https://www.imot.bg/obiava-1a178583428593096-prodava-ednostaen-apartament-grad-vratsa-dabnika",
@@ -25912,36 +23252,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "50000.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "20.80.95.185",
-        "isTor": false,
-        "checkedAt": "2026-12-08T17:56:27.496Z",
-        "error": null
-      }
-    },
-    {
-      "id": "3f4b85ce-3c15-4d0d-a095-55d37ec8dc62",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "36,59 €",
-      "selectedText": "36,59 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 36.59,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-12-08T17:56:42.287Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261208_175642.png",
-      "status": "changed",
-      "errorMessage": null,
-      "changeType": "changed",
-      "priceKey": "36.59|EUR",
       "network": {
         "route": "direct",
         "ip": "20.80.95.185",
@@ -26416,36 +23726,6 @@
       "errorMessage": null,
       "changeType": "unchanged",
       "priceKey": "25.00|EUR",
-      "network": {
-        "route": "direct",
-        "ip": "130.131.207.32",
-        "isTor": false,
-        "checkedAt": "2026-12-09T03:31:39.748Z",
-        "error": null
-      }
-    },
-    {
-      "id": "c3cb244b-30d8-47fa-ab7a-8ce71dfe79cc",
-      "watchTargetId": "c6be8768-6ccd-4803-b3ed-a773a82a8811",
-      "productUrl": "https://www.ozone.bg/product/radioupravlyaem-tank-lexibook-crosslander-sas-strelba-svetlina-i-zvuk/",
-      "hostname": "www.ozone.bg",
-      "pageTitle": "Радиоуправляем танк Lexibook Crosslander - Със стрелба, светлина и звук | Отлична цена | Ozone.bgowl-arrow-prev",
-      "productName": "Радиоуправляем танк",
-      "selector": "#product-price-983802",
-      "priceText": "36,59 €",
-      "selectedText": "36,59 €",
-      "currency": "EUR",
-      "price": {
-        "amount": 36.59,
-        "currency": "EUR"
-      },
-      "capturedAt": "2026-12-09T03:34:03.144Z",
-      "viewport": null,
-      "screenshotUrl": "/data/screenshots/c6be8768-20261209_033403.png",
-      "status": "unchanged",
-      "errorMessage": null,
-      "changeType": "unchanged",
-      "priceKey": "36.59|EUR",
       "network": {
         "route": "direct",
         "ip": "130.131.207.32",
