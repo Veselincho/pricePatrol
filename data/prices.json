@@ -16,12 +16,12 @@
       "lastKnownPriceAmount": 58.07,
       "lastKnownCurrency": "EUR",
       "lastKnownScreenshotUrl": "/data/screenshots/a010b326-20261218_122009.png",
-      "lastCheckedAt": "2026-12-18T12:20:09.593Z",
+      "lastCheckedAt": "2026-12-18T18:46:24.835Z",
       "lastChangedAt": "2026-10-30T19:43:14.174Z",
-      "lastStatus": "unchanged",
+      "lastStatus": "error",
       "baselineRequested": false,
       "createdAt": "2026-10-30T19:42:26.686Z",
-      "updatedAt": "2026-12-18T12:20:45.049Z",
+      "updatedAt": "2026-12-18T18:46:24.841Z",
       "selectorBackup": null
     },
     {
@@ -39,13 +39,13 @@
       "lastKnownPriceKey": "65000.00|EUR",
       "lastKnownPriceAmount": 65000,
       "lastKnownCurrency": "EUR",
-      "lastKnownScreenshotUrl": "/data/screenshots/1a7fb438-20261218_122045.png",
-      "lastCheckedAt": "2026-12-18T12:20:45.061Z",
+      "lastKnownScreenshotUrl": "/data/screenshots/1a7fb438-20261218_184335.png",
+      "lastCheckedAt": "2026-12-18T18:43:35.415Z",
       "lastChangedAt": "2026-11-01T07:13:35.709Z",
       "lastStatus": "unchanged",
       "baselineRequested": false,
       "createdAt": "2026-11-01T07:02:37.238Z",
-      "updatedAt": "2026-12-18T12:21:19.356Z"
+      "updatedAt": "2026-12-18T18:44:17.656Z"
     },
     {
       "id": "e8d5361c-38bb-44fe-a3eb-96283b234f82",
@@ -62,13 +62,13 @@
       "lastKnownPriceKey": "12.00|EUR",
       "lastKnownPriceAmount": 12,
       "lastKnownCurrency": "EUR",
-      "lastKnownScreenshotUrl": "/data/screenshots/e8d5361c-20261218_122119.png",
-      "lastCheckedAt": "2026-12-18T12:21:19.364Z",
+      "lastKnownScreenshotUrl": "/data/screenshots/e8d5361c-20261218_184323.png",
+      "lastCheckedAt": "2026-12-18T18:43:23.632Z",
       "lastChangedAt": "2026-12-01T10:31:56.600Z",
       "lastStatus": "unchanged",
       "baselineRequested": false,
       "createdAt": "2026-11-01T11:22:07.417Z",
-      "updatedAt": "2026-12-18T12:22:06.040Z"
+      "updatedAt": "2026-12-18T18:43:35.399Z"
     },
     {
       "id": "9a2cd049-2916-4a3c-b863-248d827956b8",
@@ -86,12 +86,12 @@
       "lastKnownPriceAmount": 60000,
       "lastKnownCurrency": "EUR",
       "lastKnownScreenshotUrl": "/data/screenshots/9a2cd049-20261214_061505.png",
-      "lastCheckedAt": "2026-12-18T12:20:09.564Z",
+      "lastCheckedAt": "2026-12-18T18:47:53.067Z",
       "lastChangedAt": "2026-11-01T13:52:39.481Z",
       "lastStatus": "error",
       "baselineRequested": false,
       "createdAt": "2026-11-01T13:51:54.536Z",
-      "updatedAt": "2026-12-18T12:20:09.584Z"
+      "updatedAt": "2026-12-18T18:47:53.089Z"
     },
     {
       "id": "5d5ea20f-20e6-4fd7-831d-d02e8d823df8",
@@ -108,13 +108,13 @@
       "lastKnownPriceKey": "53000.00|EUR",
       "lastKnownPriceAmount": 53000,
       "lastKnownCurrency": "EUR",
-      "lastKnownScreenshotUrl": "/data/screenshots/5d5ea20f-20261218_122206.png",
-      "lastCheckedAt": "2026-12-18T12:22:06.049Z",
+      "lastKnownScreenshotUrl": "/data/screenshots/5d5ea20f-20261218_184315.png",
+      "lastCheckedAt": "2026-12-18T18:43:15.490Z",
       "lastChangedAt": "2026-11-01T13:59:44.873Z",
       "lastStatus": "unchanged",
       "baselineRequested": false,
       "createdAt": "2026-11-01T13:59:01.949Z",
-      "updatedAt": "2026-12-18T12:22:27.238Z"
+      "updatedAt": "2026-12-18T18:43:23.626Z"
     },
     {
       "id": "224ec384-3fbf-4c93-a9f7-61f00cead975",
@@ -131,13 +131,13 @@
       "lastKnownPriceKey": "25.00|EUR",
       "lastKnownPriceAmount": 25,
       "lastKnownCurrency": "EUR",
-      "lastKnownScreenshotUrl": "/data/screenshots/224ec384-20261218_121832.png",
-      "lastCheckedAt": "2026-12-18T12:18:32.565Z",
+      "lastKnownScreenshotUrl": "/data/screenshots/224ec384-20261218_184753.png",
+      "lastCheckedAt": "2026-12-18T18:47:53.095Z",
       "lastChangedAt": "2026-11-01T15:21:29.117Z",
       "lastStatus": "unchanged",
       "baselineRequested": false,
       "createdAt": "2026-11-01T15:20:37.582Z",
-      "updatedAt": "2026-12-18T12:18:43.199Z"
+      "updatedAt": "2026-12-18T18:48:19.639Z"
     },
     {
       "id": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
@@ -154,13 +154,13 @@
       "lastKnownPriceKey": "62000.00|EUR",
       "lastKnownPriceAmount": 62000,
       "lastKnownCurrency": "EUR",
-      "lastKnownScreenshotUrl": "/data/screenshots/78d8cc7b-20261218_122227.png",
-      "lastCheckedAt": "2026-12-18T12:22:27.244Z",
+      "lastKnownScreenshotUrl": "/data/screenshots/78d8cc7b-20261218_184307.png",
+      "lastCheckedAt": "2026-12-18T18:43:07.480Z",
       "lastChangedAt": "2026-11-14T09:07:15.518Z",
       "lastStatus": "unchanged",
       "baselineRequested": false,
       "createdAt": "2026-11-14T09:05:38.758Z",
-      "updatedAt": "2026-12-18T12:23:00.772Z"
+      "updatedAt": "2026-12-18T18:43:15.485Z"
     },
     {
       "id": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
@@ -177,13 +177,13 @@
       "lastKnownPriceKey": "50000.00|EUR",
       "lastKnownPriceAmount": 50000,
       "lastKnownCurrency": "EUR",
-      "lastKnownScreenshotUrl": "/data/screenshots/c448b1c4-20261218_121822.png",
-      "lastCheckedAt": "2026-12-18T12:18:22.622Z",
+      "lastKnownScreenshotUrl": "/data/screenshots/c448b1c4-20261218_184819.png",
+      "lastCheckedAt": "2026-12-18T18:48:19.645Z",
       "lastChangedAt": "2026-11-26T08:46:05.255Z",
       "lastStatus": "unchanged",
       "baselineRequested": false,
       "createdAt": "2026-11-26T08:44:47.464Z",
-      "updatedAt": "2026-12-18T12:18:32.559Z"
+      "updatedAt": "2026-12-18T18:48:44.225Z"
     },
     {
       "id": "4daa54fc-5a04-44ee-adc0-d31c04496a61",
@@ -200,13 +200,13 @@
       "lastKnownPriceKey": "49800.00|EUR",
       "lastKnownPriceAmount": 49800,
       "lastKnownCurrency": "EUR",
-      "lastKnownScreenshotUrl": "/data/screenshots/4daa54fc-20261218_122300.png",
-      "lastCheckedAt": "2026-12-18T12:23:00.780Z",
+      "lastKnownScreenshotUrl": "/data/screenshots/4daa54fc-20261218_184259.png",
+      "lastCheckedAt": "2026-12-18T18:42:59.356Z",
       "lastChangedAt": "2026-11-27T11:44:32.851Z",
       "lastStatus": "unchanged",
       "baselineRequested": false,
       "createdAt": "2026-11-27T11:43:10.430Z",
-      "updatedAt": "2026-12-18T12:23:33.505Z"
+      "updatedAt": "2026-12-18T18:43:07.467Z"
     }
   ],
   "snapshots": [
@@ -27229,6 +27229,270 @@
         "ip": "64.236.143.213",
         "isTor": false,
         "checkedAt": "2026-12-18T12:18:12.261Z",
+        "error": null
+      }
+    },
+    {
+      "id": "1aab38f5-5030-42c6-8e4b-2d9d964dd260",
+      "watchTargetId": "4daa54fc-5a04-44ee-adc0-d31c04496a61",
+      "productUrl": "https://www.imot.bg/obiava-1a177445310801109-prodava-ednostaen-apartament-grad-vratsa-dabnika",
+      "hostname": "www.imot.bg",
+      "pageTitle": "Продава 1-СТАЕН в град Враца, Дъбника - 40 кв.м / 49 800 €, ИМОТИ ЦВЕТКОВ :: imot.bg Обява 801109",
+      "productName": "orbita 8etaj",
+      "selector": "div.Price",
+      "priceText": "49 800 € (1 245 €/m2)",
+      "selectedText": "49 800 € (1 245 €/m2)",
+      "currency": "EUR",
+      "price": {
+        "amount": 49800,
+        "currency": "EUR"
+      },
+      "capturedAt": "2026-12-18T18:42:59.356Z",
+      "viewport": null,
+      "screenshotUrl": "/data/screenshots/4daa54fc-20261218_184259.png",
+      "status": "unchanged",
+      "errorMessage": null,
+      "changeType": "unchanged",
+      "priceKey": "49800.00|EUR",
+      "network": {
+        "route": "direct",
+        "ip": "9.234.220.193",
+        "isTor": false,
+        "checkedAt": "2026-12-18T18:42:55.620Z",
+        "error": null
+      }
+    },
+    {
+      "id": "7662117d-05b3-428c-8b35-e2094f91e493",
+      "watchTargetId": "78d8cc7b-f960-4d61-9e2e-02d9c7a98a2e",
+      "productUrl": "https://www.imot.bg/obiava-1a178679688737498-prodava-ednostaen-apartament-grad-vratsa-dabnika",
+      "hostname": "www.imot.bg",
+      "pageTitle": "Продава 1-СТАЕН в град Враца, Дъбника - 40 кв.м / 62 000 €, КАТЛЕЯ ДОМ ЕООД :: imot.bg Обява 737498",
+      "productName": "ОРБИТА",
+      "selector": "div.Price",
+      "priceText": "62 000 € История на цената (1 550 €/m2)",
+      "selectedText": "62 000 € История на цената (1 550 €/m2)",
+      "currency": "EUR",
+      "price": {
+        "amount": 62000,
+        "currency": "EUR"
+      },
+      "capturedAt": "2026-12-18T18:43:07.480Z",
+      "viewport": null,
+      "screenshotUrl": "/data/screenshots/78d8cc7b-20261218_184307.png",
+      "status": "unchanged",
+      "errorMessage": null,
+      "changeType": "unchanged",
+      "priceKey": "62000.00|EUR",
+      "network": {
+        "route": "direct",
+        "ip": "9.234.220.193",
+        "isTor": false,
+        "checkedAt": "2026-12-18T18:42:55.620Z",
+        "error": null
+      }
+    },
+    {
+      "id": "14cdfb7f-0961-40dd-acc7-a58dde70f794",
+      "watchTargetId": "5d5ea20f-20e6-4fd7-831d-d02e8d823df8",
+      "productUrl": "https://www.imot.bg/obiava-1a179312194157346-prodava-ednostaen-apartament-grad-vratsa-dabnika",
+      "hostname": "www.imot.bg",
+      "pageTitle": "Продава 1-СТАЕН в град Враца, Дъбника - 40 кв.м / 53 000 € :: imot.bg Обява 157346",
+      "productName": "ТЕЦ",
+      "selector": "div.Price",
+      "priceText": "53 000 € История на цената (1 325 €/m2)",
+      "selectedText": "53 000 € История на цената (1 325 €/m2)",
+      "currency": "EUR",
+      "price": {
+        "amount": 53000,
+        "currency": "EUR"
+      },
+      "capturedAt": "2026-12-18T18:43:15.490Z",
+      "viewport": null,
+      "screenshotUrl": "/data/screenshots/5d5ea20f-20261218_184315.png",
+      "status": "unchanged",
+      "errorMessage": null,
+      "changeType": "unchanged",
+      "priceKey": "53000.00|EUR",
+      "network": {
+        "route": "direct",
+        "ip": "9.234.220.193",
+        "isTor": false,
+        "checkedAt": "2026-12-18T18:42:55.620Z",
+        "error": null
+      }
+    },
+    {
+      "id": "8563951f-f84e-46ce-9164-d092e411874b",
+      "watchTargetId": "e8d5361c-38bb-44fe-a3eb-96283b234f82",
+      "productUrl": "https://www.ozone.bg/product/kana-elektricheska-termomax-tk2066d-1500w-1-8-l/",
+      "hostname": "www.ozone.bg",
+      "pageTitle": "Електрическа кана Termomax - TK2066D, 1500W, 1.8 l, сребриста | Ozone.bgowl-arrow-prev",
+      "productName": "kanaZaVoda",
+      "selector": "#product-price-810805",
+      "priceText": "12,00 €",
+      "selectedText": "12,00 €",
+      "currency": "EUR",
+      "price": {
+        "amount": 12,
+        "currency": "EUR"
+      },
+      "capturedAt": "2026-12-18T18:43:23.632Z",
+      "viewport": null,
+      "screenshotUrl": "/data/screenshots/e8d5361c-20261218_184323.png",
+      "status": "unchanged",
+      "errorMessage": null,
+      "changeType": "unchanged",
+      "priceKey": "12.00|EUR",
+      "network": {
+        "route": "direct",
+        "ip": "9.234.220.193",
+        "isTor": false,
+        "checkedAt": "2026-12-18T18:42:55.620Z",
+        "error": null
+      }
+    },
+    {
+      "id": "608ee3e5-7e61-46e8-93e6-99b27f0c915a",
+      "watchTargetId": "1a7fb438-d245-41bc-89b5-838442a34fdd",
+      "productUrl": "https://bazar.bg/obiava-56243033/vila-v-mestnostta-machkin-dol",
+      "hostname": "bazar.bg",
+      "pageTitle": "Вила в местността мачкин дол в Вили в гр. Враца - ID56243033 | Bazar.bg",
+      "productName": "machkin dol",
+      "selector": "div.current-price",
+      "priceText": "65 000 €",
+      "selectedText": "65 000 €",
+      "currency": "EUR",
+      "price": {
+        "amount": 65000,
+        "currency": "EUR"
+      },
+      "capturedAt": "2026-12-18T18:43:35.415Z",
+      "viewport": null,
+      "screenshotUrl": "/data/screenshots/1a7fb438-20261218_184335.png",
+      "status": "unchanged",
+      "errorMessage": null,
+      "changeType": "unchanged",
+      "priceKey": "65000.00|EUR",
+      "network": {
+        "route": "direct",
+        "ip": "9.234.220.193",
+        "isTor": false,
+        "checkedAt": "2026-12-18T18:42:55.620Z",
+        "error": null
+      }
+    },
+    {
+      "id": "f8878d67-c1c7-4a24-9c5b-091af38fe515",
+      "watchTargetId": "a010b326-594d-4d09-99a9-d9110808618b",
+      "productUrl": "https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo",
+      "hostname": "printernet.bg",
+      "pageTitle": "Printernet.bg - Твърди дискове - SSD ADATA SU650 240 GB, 2.5, SATA III - НОВО",
+      "productName": "Printernet SSD ADATA SU650 240 gb",
+      "selector": "#opu_price",
+      "priceText": "",
+      "selectedText": "",
+      "currency": "EUR",
+      "price": null,
+      "capturedAt": "2026-12-18T18:46:24.835Z",
+      "viewport": null,
+      "screenshotUrl": null,
+      "status": "error",
+      "errorMessage": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://printernet.bg/preoceneni-produkti/ssd-adata-su650-240-gb-2-5-sata-iii-novo\", waiting until \"domcontentloaded\"\n",
+      "changeType": "error",
+      "priceKey": null,
+      "network": {
+        "route": "direct",
+        "ip": "9.234.220.193",
+        "isTor": false,
+        "checkedAt": "2026-12-18T18:42:55.620Z",
+        "error": null
+      }
+    },
+    {
+      "id": "ac6f958c-7b27-48e0-9b7c-013a720192d4",
+      "watchTargetId": "9a2cd049-2916-4a3c-b863-248d827956b8",
+      "productUrl": "https://bazar.bg/obiava-54312868/prodava-kashta-s-gorna-kremena-oblast-vratsa",
+      "hostname": "bazar.bg",
+      "pageTitle": "Продава КЪЩА, с. Горна Кремена, област Враца в Къщи в с. Горна Кремена - ID54312868 | Bazar.bg",
+      "productName": "g kremena",
+      "selector": "div.current-price",
+      "priceText": "",
+      "selectedText": "",
+      "currency": "EUR",
+      "price": null,
+      "capturedAt": "2026-12-18T18:47:53.067Z",
+      "viewport": null,
+      "screenshotUrl": null,
+      "status": "error",
+      "errorMessage": "Could not extract a price from https://bazar.bg/obiava-54312868/prodava-kashta-s-gorna-kremena-oblast-vratsa",
+      "changeType": "error",
+      "priceKey": null,
+      "network": {
+        "route": "direct",
+        "ip": "9.234.220.193",
+        "isTor": false,
+        "checkedAt": "2026-12-18T18:42:55.620Z",
+        "error": null
+      }
+    },
+    {
+      "id": "0861a4bc-3dc5-49aa-8155-fe3612b6331a",
+      "watchTargetId": "224ec384-3fbf-4c93-a9f7-61f00cead975",
+      "productUrl": "https://www.olx.bg/d/ad/prodavam-novi-ssd-128gb-sata-3-CID632-IDa0rKn.html?isPreviewActive=0&search_reason=search%7Corganic&sliderIndex=6",
+      "hostname": "www.olx.bg",
+      "pageTitle": "Продавам нови SSD 128GB Sata 3 гр. Враца Дъбника • OLX.bg",
+      "productName": "OLX ssd",
+      "selector": "h3.css-yauxmy",
+      "priceText": "25 €",
+      "selectedText": "25 €",
+      "currency": "EUR",
+      "price": {
+        "amount": 25,
+        "currency": "EUR"
+      },
+      "capturedAt": "2026-12-18T18:47:53.095Z",
+      "viewport": null,
+      "screenshotUrl": "/data/screenshots/224ec384-20261218_184753.png",
+      "status": "unchanged",
+      "errorMessage": null,
+      "changeType": "unchanged",
+      "priceKey": "25.00|EUR",
+      "network": {
+        "route": "direct",
+        "ip": "9.234.220.193",
+        "isTor": false,
+        "checkedAt": "2026-12-18T18:42:55.620Z",
+        "error": null
+      }
+    },
+    {
+      "id": "f43a6ff7-acc8-4c4c-bbb8-b13df3d37c4c",
+      "watchTargetId": "c448b1c4-f00f-47a5-84ab-e6a826a4fba2",
+      "productUrl": "https://www.imot.bg/obiava-1a178583428593096-prodava-ednostaen-apartament-grad-vratsa-dabnika",
+      "hostname": "www.imot.bg",
+      "pageTitle": "Продава 1-СТАЕН в град Враца, Дъбника - 35 кв.м / 50 000 €, ЦВЕТИ М КОМЕРС :: imot.bg Обява 593096",
+      "productName": "tec tavan",
+      "selector": "div.Price",
+      "priceText": "50 000 € История на цената (1 429 €/m2)",
+      "selectedText": "50 000 € История на цената (1 429 €/m2)",
+      "currency": "EUR",
+      "price": {
+        "amount": 50000,
+        "currency": "EUR"
+      },
+      "capturedAt": "2026-12-18T18:48:19.645Z",
+      "viewport": null,
+      "screenshotUrl": "/data/screenshots/c448b1c4-20261218_184819.png",
+      "status": "unchanged",
+      "errorMessage": null,
+      "changeType": "unchanged",
+      "priceKey": "50000.00|EUR",
+      "network": {
+        "route": "direct",
+        "ip": "9.234.220.193",
+        "isTor": false,
+        "checkedAt": "2026-12-18T18:42:55.620Z",
         "error": null
       }
     }
