@@ -1,5 +1,8 @@
 node_modules/
 
+# Local-only owner notes (personal paths/products) - never publish
+OWNER-LOCAL.md
+
 # Local environment / secrets (e.g. PROXY_URL)
 .env
 .env.*
