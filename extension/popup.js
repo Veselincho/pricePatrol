@@ -1,5 +1,5 @@
 import { getExtensionUrl, openOptionsPage } from "./api.js";
-import { deleteWatchTargetById, listProducts, getSettings } from "./github.js";
+import { deleteWatchTargetById, dispatchWorkflow, listProducts, setScreenshotOnEveryCheck, getSettings } from "./github.js";
 
 const api = globalThis.browser ?? globalThis.chrome;
 const saveBtn = document.getElementById("save");
@@ -118,6 +118,20 @@ function renderItem(item) {
     actions.append(open);
   }
 
+  const screenshotOn = item.screenshotOnEveryCheck === true;
+  const shot = document.createElement("button");
+  shot.type = "button";
+  shot.className = "screenshot-btn";
+  shot.dataset.screenshotId = item.id;
+  shot.dataset.enabled = String(screenshotOn);
+  shot.textContent = "📷";
+  shot.title = screenshotOn
+    ? "Screenshot on every check: ON — click to turn off"
+    : "Screenshot on every check: OFF — click to turn on";
+  shot.setAttribute("aria-pressed", String(screenshotOn));
+  shot.setAttribute("aria-label", `Screenshot on every check ${screenshotOn ? "on" : "off"} for ${item.productName || item.pageTitle || "this product"}`);
+  actions.append(shot);
+
   const del = document.createElement("button");
   del.type = "button";
   del.className = "delete-btn";
@@ -219,6 +233,36 @@ refreshBtn.addEventListener("click", async () => {
 });
 
 listEl.addEventListener("click", async (e) => {
+  const shotBtn = e.target.closest("button[data-screenshot-id]");
+  if (shotBtn) {
+    const item = renderedItems.find((entry) => entry.id === shotBtn.dataset.screenshotId);
+    if (!item) return;
+    const nextValue = !(item.screenshotOnEveryCheck === true);
+    const name = item.productName || item.pageTitle || "Product";
+    listEl.querySelectorAll("button[data-screenshot-id]").forEach((button) => { button.disabled = true; });
+    try {
+      await setScreenshotOnEveryCheck(item.id, nextValue);
+      item.screenshotOnEveryCheck = nextValue;
+      renderList(renderedItems);
+      if (nextValue) {
+        try {
+          await dispatchWorkflow();
+          setStatus(`Screenshot on every check ON for ${name}. Check started.`, "success");
+        } catch {
+          setStatus(`Screenshot on every check ON for ${name}. It applies from the next scheduled check.`, "success");
+        }
+      } else {
+        setStatus(`Screenshot on every check OFF for ${name}.`, "success");
+      }
+    } catch (error) {
+      renderList(renderedItems);
+      setStatus(`Could not change screenshot setting: ${error?.message || String(error)}`, "error");
+    } finally {
+      listEl.querySelectorAll("button[data-screenshot-id]").forEach((button) => { button.disabled = false; });
+    }
+    return;
+  }
+
   const delBtn = e.target.closest("button[data-delete-id]");
   if (!delBtn) return;
 

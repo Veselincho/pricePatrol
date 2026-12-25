@@ -495,6 +495,23 @@ export async function deleteWatchTargetById(targetId) {
   });
 }
 
+export async function setScreenshotOnEveryCheck(targetId, enabled) {
+  return mutateRepositoryState((state) => {
+    const nextState = normalizeState(state);
+    const target = nextState.watchTargets.find((item) => item.id === targetId);
+    if (!target) {
+      throw new Error("Product not found in repository data");
+    }
+    target.screenshotOnEveryCheck = Boolean(enabled);
+    target.updatedAt = nowIso();
+    return {
+      nextState,
+      commitMessage: `${enabled ? "Enable" : "Disable"} screenshot on every check for ${target.productName || target.pageTitle || target.hostname || target.productUrl}`,
+      result: target,
+    };
+  });
+}
+
 export async function listProducts() {
   const { state } = await getRepositoryState();
   return summarizeState(state);

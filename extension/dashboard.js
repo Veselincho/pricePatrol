@@ -1,4 +1,4 @@
-import { buildRawScreenshotUrl, getProductDetailByUrl, getSettings } from "./github.js";
+import { buildRawScreenshotUrl, dispatchWorkflow, getProductDetailByUrl, getSettings, setScreenshotOnEveryCheck } from "./github.js";
 
 const titleEl = document.getElementById("title");
 const subtitleEl = document.getElementById("subtitle");
@@ -6,6 +6,8 @@ const errorEl = document.getElementById("error");
 const statsEl = document.getElementById("stats");
 const linksEl = document.getElementById("links");
 const networkLogEl = document.getElementById("network-log");
+const screenshotToggleEl = document.getElementById("screenshot-toggle");
+const screenshotStateEl = document.getElementById("screenshot-state");
 const timelineWrapEl = document.getElementById("timeline-wrap");
 const timelineLoadingEl = document.getElementById("timeline-loading");
 const timelineChartHostEl = document.getElementById("timeline-chart-host");
@@ -235,6 +237,19 @@ function renderLinks(target, settings) {
     ${screenshotLink ? `<a href="${escapeHtml(screenshotLink)}" target="_blank" rel="noreferrer">Open latest screenshot</a>` : ""}
     <a href="popup.html" rel="noreferrer">Back to popup</a>
   `;
+}
+
+function renderScreenshotToggle(target) {
+  if (!screenshotToggleEl || !screenshotStateEl) return;
+  const enabled = target?.screenshotOnEveryCheck === true;
+  screenshotToggleEl.setAttribute("aria-pressed", String(enabled));
+  screenshotToggleEl.textContent = enabled ? "On" : "Off";
+  screenshotToggleEl.title = enabled
+    ? "Screenshot on every check is ON — click to turn off"
+    : "Screenshot on every check is OFF — click to turn on";
+  screenshotStateEl.textContent = enabled
+    ? "A screenshot is captured on every check, even if the price is unchanged (uses more storage)."
+    : "Screenshots only on first baseline or price change.";
 }
 
 function drawChart(rows) {
@@ -640,6 +655,7 @@ async function main() {
 
     renderStats(currentProduct, records);
     renderLinks(currentProduct, settings);
+    renderScreenshotToggle(currentProduct);
     networkLogEl.textContent = formatNetworkInfo(records.at(-1)?.network);
 
     if (!records.length) {
@@ -661,6 +677,32 @@ async function main() {
     timelineLoadingEl.classList.add("hidden");
   }
 }
+
+screenshotToggleEl?.addEventListener("click", async () => {
+  if (!currentProduct) return;
+  const nextValue = !(currentProduct.screenshotOnEveryCheck === true);
+  screenshotToggleEl.disabled = true;
+  try {
+    const saved = await setScreenshotOnEveryCheck(currentProduct.id, nextValue);
+    currentProduct = saved && typeof saved === "object"
+      ? saved
+      : { ...currentProduct, screenshotOnEveryCheck: nextValue };
+    renderScreenshotToggle(currentProduct);
+    clearError();
+    if (nextValue) {
+      try {
+        await dispatchWorkflow();
+        screenshotStateEl.textContent = "On — a check was started and will capture a screenshot.";
+      } catch {
+        screenshotStateEl.textContent = "On — will apply from the next scheduled check.";
+      }
+    }
+  } catch (error) {
+    setError(error?.message || String(error));
+  } finally {
+    screenshotToggleEl.disabled = false;
+  }
+});
 
 modalCloseEl.addEventListener("click", closeModal);
 modalBackdropEl.addEventListener("click", (event) => {

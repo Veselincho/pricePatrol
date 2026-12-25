@@ -433,6 +433,33 @@
 
     .open-btn:hover { color: var(--primary-text); }
 
+    .screenshot-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      padding: 0;
+      border-radius: var(--radius-sm);
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      line-height: 1;
+      opacity: 0.55;
+    }
+
+    .screenshot-btn[data-enabled="true"] {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      opacity: 1;
+    }
+
+    .screenshot-btn:disabled {
+      opacity: 0.5;
+      cursor: default;
+      transform: none;
+    }
+
     .delete-btn {
       min-height: 26px;
       padding: 4px 8px;

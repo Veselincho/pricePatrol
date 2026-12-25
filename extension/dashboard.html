@@ -219,6 +219,40 @@
 
     .link-row a:hover { border-color: var(--border-strong); }
 
+    .screenshot-setting {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+
+    .toggle-btn {
+      min-width: 64px;
+      min-height: 36px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      flex: 0 0 auto;
+    }
+
+    .toggle-btn[aria-pressed="true"] {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .toggle-btn:disabled {
+      opacity: 0.6;
+      cursor: default;
+    }
+
     .section { margin-top: 16px; }
     .section h2 {
       margin: 0 0 10px;
@@ -665,6 +699,13 @@
         <div class="section-note" style="margin: 0;">Quick actions</div>
         <div class="link-row" id="links"></div>
         <div class="section-note">Open the product page, repository, or the latest screenshot from the repository.</div>
+        <div class="screenshot-setting">
+          <div>
+            <div class="section-note" style="margin: 0;">Screenshot on every check</div>
+            <div id="screenshot-state" class="section-note" role="status" style="margin: 4px 0 0;">Screenshots only on first baseline or price change.</div>
+          </div>
+          <button id="screenshot-toggle" class="toggle-btn" type="button" aria-pressed="false">Off</button>
+        </div>
       </section>
     </div>
 

@@ -104,6 +104,9 @@ commit tokens, `.env` files or proxy credentials to the repository.
 - In the extension popup, click a product row.
 - The dashboard opens with price history, reference days, and screenshot
   links.
+- To change "Screenshot on every check" after saving, use the 📷 button
+  on the product row in the popup or the toggle on the dashboard.
+  Turning it on starts a check immediately.
 
 ## What gets stored
 
