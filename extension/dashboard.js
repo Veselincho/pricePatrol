@@ -1,4 +1,4 @@
-import { buildRawScreenshotUrl, dispatchWorkflow, getProductDetailByUrl, getSettings, setScreenshotOnEveryCheck } from "./github.js";
+import { buildRawScreenshotUrl, deleteWatchTargetById, dispatchWorkflow, getProductDetailByUrl, getSettings, listLatestCheckRuns, setScreenshotOnEveryCheck, setWatchTargetSelector } from "./github.js";
 
 const titleEl = document.getElementById("title");
 const subtitleEl = document.getElementById("subtitle");
@@ -8,6 +8,16 @@ const linksEl = document.getElementById("links");
 const networkLogEl = document.getElementById("network-log");
 const screenshotToggleEl = document.getElementById("screenshot-toggle");
 const screenshotStateEl = document.getElementById("screenshot-state");
+const runCheckEl = document.getElementById("run-check");
+const deleteProductEl = document.getElementById("delete-product");
+const productActionStatusEl = document.getElementById("product-action-status");
+const selectorCurrentEl = document.getElementById("selector-current");
+const selectorPreviousWrapEl = document.getElementById("selector-previous-wrap");
+const selectorPreviousEl = document.getElementById("selector-previous");
+const selectorInputEl = document.getElementById("selector-input");
+const selectorSaveEl = document.getElementById("selector-save");
+const selectorRestoreEl = document.getElementById("selector-restore");
+const selectorStatusEl = document.getElementById("selector-status");
 const timelineWrapEl = document.getElementById("timeline-wrap");
 const timelineLoadingEl = document.getElementById("timeline-loading");
 const timelineChartHostEl = document.getElementById("timeline-chart-host");
@@ -41,6 +51,7 @@ let currentProduct = null;
 let currentSettings = null;
 let records = [];
 let currentModalIndex = -1;
+let checkPollTimer = null;
 let lastFocusBeforeModal = null;
 let modalKeydownHandler = null;
 
@@ -214,15 +225,38 @@ function renderStats(target, rows) {
   const currentCurrency = target.lastKnownCurrency ?? latest?.price?.currency ?? target.currency ?? latest?.currency ?? "";
   const lastReference = latest?.capturedAt || target.lastChangedAt || target.updatedAt;
 
+  const numericRows = rows.filter((row) => Number.isFinite(row.amount));
+  const firstNumeric = numericRows[0] || null;
+  const latestNumeric = numericRows[numericRows.length - 1] || null;
+  let lowest = null;
+  let highest = null;
+  for (const row of numericRows) {
+    if (lowest === null || row.amount < lowest) lowest = row.amount;
+    if (highest === null || row.amount > highest) highest = row.amount;
+  }
+  const overallDelta = firstNumeric && latestNumeric ? latestNumeric.amount - firstNumeric.amount : null;
+  const overallPercent = overallDelta !== null && firstNumeric.amount !== 0
+    ? (overallDelta / firstNumeric.amount) * 100
+    : null;
+  const changeClass = !overallDelta ? "" : overallDelta < 0 ? "value-down" : "value-up";
+  const lastStatusRaw = latest?.kind || target.lastStatus || null;
+  const lastStatus = lastStatusRaw
+    ? `${lastStatusRaw.charAt(0).toUpperCase()}${lastStatusRaw.slice(1)}`
+    : "—";
+
   statsEl.innerHTML = [
     { label: "Current price", value: formatPriceValue(currentAmount, currentCurrency) },
+    { label: "Change", value: formatDelta(overallDelta, overallPercent), className: changeClass },
+    { label: "Lowest", value: formatPriceValue(lowest, currentCurrency) },
+    { label: "Highest", value: formatPriceValue(highest, currentCurrency) },
     { label: "Tracked since", value: first ? formatDateTime(first.capturedAt) : "—" },
     { label: "Last reference", value: lastReference ? formatDateTime(lastReference) : "—" },
     { label: "Snapshots", value: String(rows.length) },
+    { label: "Last status", value: lastStatus },
   ].map((stat) => `
     <div class="stat">
       <span class="label">${escapeHtml(stat.label)}</span>
-      <strong>${escapeHtml(stat.value)}</strong>
+      <strong${stat.className ? ` class="${escapeHtml(stat.className)}"` : ""}>${escapeHtml(stat.value)}</strong>
     </div>
   `).join("");
 }
@@ -250,6 +284,55 @@ function renderScreenshotToggle(target) {
   screenshotStateEl.textContent = enabled
     ? "A screenshot is captured on every check, even if the price is unchanged (uses more storage)."
     : "Screenshots only on first baseline or price change.";
+}
+
+function parseSelectorInput(raw) {
+  let text = String(raw ?? "").trim();
+  if (text.endsWith(";")) text = text.slice(0, -1).trimEnd();
+  if (text.startsWith("await ")) text = text.slice(6).trimStart();
+  if (!text) throw new Error("Paste a selector first.");
+  if (text.startsWith("page.locator(")) {
+    let index = "page.locator(".length;
+    while (index < text.length && /\s/.test(text[index])) index += 1;
+    const quote = text[index];
+    if (quote !== "'" && quote !== '"') {
+      throw new Error("Paste a plain page.locator('...') with a quoted CSS or XPath selector.");
+    }
+    let value = "";
+    let closed = false;
+    for (let i = index + 1; i < text.length; i += 1) {
+      const char = text[i];
+      if (char === "\\" && i + 1 < text.length) {
+        value += text[i + 1];
+        i += 1;
+      } else if (char === quote) {
+        closed = true;
+        break;
+      } else {
+        value += char;
+      }
+    }
+    if (!closed || !value.trim()) {
+      throw new Error("Paste a plain page.locator('...') with a quoted CSS or XPath selector.");
+    }
+    text = value.trim();
+  }
+  if (!text) throw new Error("Paste a selector first.");
+  if (text.startsWith("xpath=")) return text;
+  if (text.startsWith("/")) return `xpath=${text}`;
+  return text;
+}
+
+function setSelectorStatus(message) {
+  if (selectorStatusEl) selectorStatusEl.textContent = message || "";
+}
+
+function renderSelectorSetting(target) {
+  if (!selectorCurrentEl) return;
+  selectorCurrentEl.textContent = target?.selector || "— (falling back to page meta tags)";
+  const backup = target?.selectorBackup || "";
+  if (selectorPreviousWrapEl) selectorPreviousWrapEl.classList.toggle("hidden", !backup);
+  if (selectorPreviousEl) selectorPreviousEl.textContent = backup;
 }
 
 function drawChart(rows) {
@@ -656,6 +739,8 @@ async function main() {
     renderStats(currentProduct, records);
     renderLinks(currentProduct, settings);
     renderScreenshotToggle(currentProduct);
+    renderSelectorSetting(currentProduct);
+    void resumeActiveCheck();
     networkLogEl.textContent = formatNetworkInfo(records.at(-1)?.network);
 
     if (!records.length) {
@@ -668,6 +753,7 @@ async function main() {
     drawChart(records);
     renderTimelineList(records);
   } catch (error) {
+    setProductActionsBusy(true);
     setError(error?.message || String(error));
     titleEl.textContent = "Dashboard unavailable";
     subtitleEl.textContent = productUrl;
@@ -701,6 +787,216 @@ screenshotToggleEl?.addEventListener("click", async () => {
     setError(error?.message || String(error));
   } finally {
     screenshotToggleEl.disabled = false;
+  }
+});
+
+function setProductActionStatus(message) {
+  if (productActionStatusEl) productActionStatusEl.textContent = message || "";
+}
+
+const RUN_CHECK_POLL_MS = 10000;
+const RUN_CHECK_TIMEOUT_MS = 10 * 60 * 1000;
+
+function formatElapsed(ms) {
+  const totalSeconds = Math.max(0, Math.floor(ms / 1000));
+  const minutes = Math.floor(totalSeconds / 60);
+  const seconds = totalSeconds % 60;
+  return `${minutes}:${String(seconds).padStart(2, "0")}`;
+}
+
+function setProductActionsBusy(busy) {
+  [runCheckEl, deleteProductEl, screenshotToggleEl, selectorSaveEl, selectorRestoreEl, selectorInputEl].forEach((el) => { if (el) el.disabled = busy; });
+}
+
+function stopCheckPolling() {
+  if (checkPollTimer) {
+    clearInterval(checkPollTimer);
+    checkPollTimer = null;
+  }
+}
+
+function finishCheckPolling(message) {
+  stopCheckPolling();
+  setProductActionsBusy(false);
+  if (runCheckEl) runCheckEl.textContent = "Run check now";
+  setProductActionStatus(message);
+}
+
+function pollCheckRun({ afterId = null, onlyId = null, startedAt = Date.now() } = {}) {
+  stopCheckPolling();
+  setProductActionsBusy(true);
+  if (runCheckEl) runCheckEl.textContent = "Starting…";
+  setProductActionStatus("Starting check for all tracked products…");
+  let tickRunning = false;
+  const tick = async () => {
+    if (tickRunning) return;
+    tickRunning = true;
+    try {
+      const elapsed = Date.now() - startedAt;
+      if (elapsed > RUN_CHECK_TIMEOUT_MS) {
+        finishCheckPolling("This is taking longer than 10 minutes. Follow the run in the repository's Actions tab — the buttons are enabled again.");
+        return;
+      }
+      let runs;
+      try {
+        runs = await listLatestCheckRuns(5);
+      } catch {
+        if (runCheckEl) runCheckEl.textContent = `Checking… ${formatElapsed(elapsed)}`;
+        setProductActionStatus(`Waiting for check status… ${formatElapsed(elapsed)} elapsed. Retrying automatically.`);
+        return;
+      }
+      const run = onlyId != null
+        ? runs.find((entry) => entry.id === onlyId)
+        : runs.find((entry) => afterId != null
+            ? entry.id > afterId
+            : entry.createdAt && new Date(entry.createdAt).getTime() >= startedAt - 5000);
+      if (!run) {
+        if (runCheckEl) runCheckEl.textContent = `Starting… ${formatElapsed(elapsed)}`;
+        setProductActionStatus(`Starting check for all tracked products… ${formatElapsed(elapsed)}`);
+        return;
+      }
+      if (run.status === "queued" || run.status === "in_progress" || !run.status) {
+        if (runCheckEl) runCheckEl.textContent = `Checking… ${formatElapsed(elapsed)}`;
+        setProductActionStatus(`Check ${run.status === "queued" ? "queued" : "running"} for all tracked products — ${formatElapsed(elapsed)} elapsed. This page refreshes the status every 10 seconds.`);
+        return;
+      }
+      if (run.conclusion === "success") {
+        finishCheckPolling(`Check finished successfully in ${formatElapsed(elapsed)}. Refresh this page (F5) to see the new snapshot.`);
+      } else if (run.conclusion) {
+        finishCheckPolling(`Check finished with status "${run.conclusion}" after ${formatElapsed(elapsed)}. Refresh (F5) — per-product errors are recorded as snapshots.`);
+      } else {
+        finishCheckPolling(`Check finished (${run.status || "completed"}). Refresh this page (F5) to see the new snapshot.`);
+      }
+    } finally {
+      tickRunning = false;
+    }
+  };
+  tick();
+  checkPollTimer = setInterval(tick, RUN_CHECK_POLL_MS);
+}
+
+window.addEventListener("pagehide", stopCheckPolling);
+
+async function resumeActiveCheck() {
+  try {
+    const runs = await listLatestCheckRuns(5);
+    const active = runs.find((run) => run.status === "queued" || run.status === "in_progress");
+    if (!active) return;
+    pollCheckRun({
+      onlyId: active.id,
+      startedAt: active.createdAt ? new Date(active.createdAt).getTime() : Date.now(),
+    });
+  } catch {
+    // Dashboard stays usable; status polling is best-effort.
+  }
+}
+
+runCheckEl?.addEventListener("click", async () => {
+  if (!currentProduct || runCheckEl.disabled) return;
+  let afterId = null;
+  try {
+    const runs = await listLatestCheckRuns(1);
+    afterId = runs[0]?.id ?? null;
+  } catch {
+    afterId = null;
+  }
+  const startedAt = Date.now();
+  setProductActionsBusy(true);
+  runCheckEl.textContent = "Starting…";
+  setProductActionStatus("Starting check for all tracked products…");
+  try {
+    await dispatchWorkflow();
+    clearError();
+    pollCheckRun({ afterId, startedAt });
+  } catch (error) {
+    setProductActionsBusy(false);
+    runCheckEl.textContent = "Run check now";
+    setProductActionStatus("");
+    setError(error?.message || String(error));
+  }
+});
+
+deleteProductEl?.addEventListener("click", async () => {
+  if (!currentProduct) return;
+  const name = currentProduct.productName || currentProduct.pageTitle || currentProduct.hostname || "this product";
+  if (!confirm(`Delete ${name} and all its history? This cannot be undone.`)) return;
+  const originalText = deleteProductEl.textContent;
+  deleteProductEl.disabled = true;
+  deleteProductEl.textContent = "Deleting…";
+  try {
+    await deleteWatchTargetById(currentProduct.id);
+    location.href = "popup.html";
+  } catch (error) {
+    deleteProductEl.disabled = false;
+    deleteProductEl.textContent = originalText;
+    setError(error?.message || String(error));
+  }
+});
+
+async function applySelector(newSelector) {
+  if (!currentProduct) return;
+  setProductActionsBusy(true);
+  setSelectorStatus("Saving selector…");
+  try {
+    const saved = await setWatchTargetSelector(currentProduct.id, newSelector);
+    currentProduct = saved && typeof saved === "object"
+      ? saved
+      : { ...currentProduct, selector: newSelector };
+    renderSelectorSetting(currentProduct);
+    if (selectorInputEl) selectorInputEl.value = "";
+    clearError();
+    let afterId = null;
+    try {
+      const runs = await listLatestCheckRuns(1);
+      afterId = runs[0]?.id ?? null;
+    } catch {
+      afterId = null;
+    }
+    try {
+      await dispatchWorkflow();
+      setSelectorStatus("Selector saved. A check was started to verify it — watch the status in Quick actions above.");
+      pollCheckRun({ afterId, startedAt: Date.now() });
+    } catch {
+      setSelectorStatus("Selector saved. Starting the verification check failed — it will be verified on the next scheduled check.");
+    }
+  } finally {
+    if (!checkPollTimer) setProductActionsBusy(false);
+  }
+}
+
+selectorSaveEl?.addEventListener("click", async () => {
+  if (!currentProduct || selectorSaveEl.disabled) return;
+  let parsed;
+  try {
+    parsed = parseSelectorInput(selectorInputEl?.value || "");
+  } catch (error) {
+    setSelectorStatus(error?.message || String(error));
+    return;
+  }
+  if (parsed === currentProduct.selector) {
+    setSelectorStatus("That is already the current selector.");
+    return;
+  }
+  try {
+    await applySelector(parsed);
+  } catch (error) {
+    setSelectorStatus(error?.message || String(error));
+  }
+});
+
+selectorInputEl?.addEventListener("keydown", (event) => {
+  if (event.key === "Enter") {
+    event.preventDefault();
+    selectorSaveEl?.click();
+  }
+});
+
+selectorRestoreEl?.addEventListener("click", async () => {
+  if (!currentProduct || !currentProduct.selectorBackup || selectorRestoreEl.disabled) return;
+  try {
+    await applySelector(currentProduct.selectorBackup);
+  } catch (error) {
+    setSelectorStatus(error?.message || String(error));
   }
 });
 

@@ -90,6 +90,22 @@ function renderItem(item) {
   const parts = [{ text: date, className: "" }];
   const value = formatMoney(item);
   if (value) parts.push({ text: value, className: "item-value" });
+  const change = item.lastPriceChange;
+  if (change && Number.isFinite(change.amount) && change.amount !== 0) {
+    const arrow = change.amount < 0 ? "↓" : "↑";
+    const absolute = formatMoney({
+      lastKnownPriceAmount: Math.abs(change.amount),
+      lastKnownCurrency: change.currency || "",
+    });
+    const percent = Number.isFinite(change.percent)
+      ? `${Math.abs(change.percent).toFixed(1).replace(".", ",")}%`
+      : absolute;
+    parts.push({
+      text: `${arrow} ${percent}`,
+      className: change.amount < 0 ? "item-price-down" : "item-price-up",
+      title: `${change.fromAmount} → ${change.toAmount}${change.currency ? ` ${change.currency}` : ""}`,
+    });
+  }
   const source = item.hostname || item.productUrl || "";
   if (source) parts.push({ text: source, className: "" });
   if (item.baselineRequested) parts.push({ text: "baseline queued", className: "item-baseline" });
@@ -97,6 +113,7 @@ function renderItem(item) {
     if (index > 0) meta.append(document.createTextNode(" · "));
     const span = document.createElement("span");
     if (part.className) span.className = part.className;
+    if (part.title) span.title = part.title;
     span.textContent = part.text;
     meta.append(span);
   });
@@ -117,6 +134,18 @@ function renderItem(item) {
     open.setAttribute("aria-label", `Open ${item.productName || item.pageTitle || "product"} page`);
     actions.append(open);
   }
+
+  const selectorUrl = new URL(dashboardUrl.toString());
+  selectorUrl.hash = "selector-setting";
+  const selectorLink = document.createElement("a");
+  selectorLink.className = "open-btn";
+  selectorLink.href = selectorUrl.toString();
+  selectorLink.target = "_blank";
+  selectorLink.rel = "noreferrer";
+  selectorLink.textContent = "🎯";
+  selectorLink.title = "Change price selector";
+  selectorLink.setAttribute("aria-label", `Change price selector for ${item.productName || item.pageTitle || "this product"}`);
+  actions.append(selectorLink);
 
   const screenshotOn = item.screenshotOnEveryCheck === true;
   const shot = document.createElement("button");

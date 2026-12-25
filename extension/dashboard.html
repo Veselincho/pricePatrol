@@ -25,6 +25,8 @@
       --warning-soft: #fef3c7;
       --danger: #dc2626;
       --danger-soft: #fee2e2;
+      --success: #16a34a;
+      --success-soft: #dcfce7;
       --purple: #7c3aed;
       --purple-soft: #ede9fe;
       --chip-bg: #e2e8f0;
@@ -53,6 +55,8 @@
         --warning-soft: rgba(251, 191, 36, 0.16);
         --danger: #f87171;
         --danger-soft: rgba(248, 113, 113, 0.16);
+        --success: #4ade80;
+        --success-soft: rgba(74, 222, 128, 0.16);
         --purple: #c084fc;
         --purple-soft: rgba(192, 132, 252, 0.16);
         --chip-bg: #172238;
@@ -191,6 +195,9 @@
       word-break: break-word;
     }
 
+    .stat strong.value-down { color: var(--success); }
+    .stat strong.value-up { color: var(--danger); }
+
     .links-card {
       display: grid;
       gap: 10px;
@@ -252,6 +259,63 @@
       opacity: 0.6;
       cursor: default;
     }
+
+    .product-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+
+    .danger-btn {
+      background: var(--danger-soft);
+      border-color: var(--danger);
+      color: var(--danger);
+    }
+
+    #product-action-status:empty { display: none; }
+
+    .selector-current {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      word-break: break-all;
+      margin-bottom: 12px;
+    }
+
+    .selector-form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .selector-input {
+      flex: 1 1 320px;
+      min-height: 36px;
+      padding: 8px 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      background: var(--surface-soft);
+      color: var(--text);
+      font: inherit;
+      font-size: 13px;
+    }
+
+    .selector-input:focus-visible { outline: 2px solid var(--primary); }
+    .selector-input:disabled { opacity: 0.6; }
+
+    .primary-btn {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    #selector-status:empty { display: none; }
 
     .section { margin-top: 16px; }
     .section h2 {
@@ -706,8 +770,30 @@
           </div>
           <button id="screenshot-toggle" class="toggle-btn" type="button" aria-pressed="false">Off</button>
         </div>
+        <div class="product-actions">
+          <button id="run-check" class="toggle-btn" type="button">Run check now</button>
+          <button id="delete-product" class="toggle-btn danger-btn" type="button">Delete product</button>
+        </div>
+        <div id="product-action-status" class="section-note" role="status" style="margin: 0;"></div>
       </section>
     </div>
+
+    <section class="card section" id="selector-setting">
+      <h2>Price selector</h2>
+      <div class="section-note">Selector used to read the price on every check. If the site redesigns, paste a new CSS selector, an <code>xpath=...</code> selector, or a SelectorsHub <code>page.locator('...')</code> here — or open the product page and re-pick the price visually with the extension. Saving starts a check right away to verify the new selector.</div>
+      <div class="section-note" style="margin-bottom: 6px;">Current selector</div>
+      <div id="selector-current" class="selector-current">—</div>
+      <div class="selector-form">
+        <input id="selector-input" class="selector-input" type="text" placeholder="CSS selector, xpath=..., or page.locator('...')" aria-label="New price selector">
+        <button id="selector-save" class="toggle-btn primary-btn" type="button">Save selector</button>
+      </div>
+      <div id="selector-previous-wrap" class="hidden">
+        <div class="section-note" style="margin: 14px 0 6px;">Previous selector</div>
+        <div id="selector-previous" class="selector-current"></div>
+        <button id="selector-restore" class="toggle-btn" type="button">Restore previous selector</button>
+      </div>
+      <div id="selector-status" class="section-note" role="status" style="margin: 12px 0 0;"></div>
+    </section>
 
     <section class="card section">
       <h2>Network log</h2>

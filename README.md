@@ -107,6 +107,13 @@ commit tokens, `.env` files or proxy credentials to the repository.
 - To change "Screenshot on every check" after saving, use the 📷 button
   on the product row in the popup or the toggle on the dashboard.
   Turning it on starts a check immediately.
+- The popup shows the last price change at a glance. Dashboard stats
+  include overall change, lowest/highest price and last status, and its
+  quick actions can run a check now or delete the product.
+- If a site redesign breaks the saved selector, replace it from the
+  dashboard's Price selector section (CSS, `xpath=...` or a SelectorsHub
+  `page.locator('...')`); the previous selector is kept for restore and
+  a verification check starts right away.
 
 ## What gets stored
 

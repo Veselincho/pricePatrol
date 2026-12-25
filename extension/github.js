@@ -280,7 +280,32 @@ export async function getRepositoryState() {
 export function summarizeState(state) {
   const watchTargets = Array.isArray(state?.watchTargets) ? state.watchTargets.slice() : [];
   watchTargets.sort((a, b) => String(b.updatedAt ?? "").localeCompare(String(a.updatedAt ?? "")));
-  return watchTargets;
+  return watchTargets.map((target) => {
+    const snapshots = getProductSnapshots(state, target.productUrl)
+      .filter((snapshot) => Number.isFinite(snapshot.price?.amount));
+    const latest = snapshots.at(-1);
+    if (!latest) return target;
+    const latestCurrency = String(latest.price?.currency || latest.currency || "").toUpperCase();
+    let previous = null;
+    for (let i = snapshots.length - 2; i >= 0; i -= 1) {
+      const currency = String(snapshots[i].price?.currency || snapshots[i].currency || "").toUpperCase();
+      if (latestCurrency && currency && currency !== latestCurrency) continue;
+      if (snapshots[i].price.amount !== latest.price.amount) { previous = snapshots[i]; break; }
+    }
+    if (!previous) return target;
+    const deltaAmount = latest.price.amount - previous.price.amount;
+    return {
+      ...target,
+      lastPriceChange: {
+        amount: deltaAmount,
+        percent: previous.price.amount !== 0 ? (deltaAmount / previous.price.amount) * 100 : null,
+        currency: latestCurrency || null,
+        fromAmount: previous.price.amount,
+        toAmount: latest.price.amount,
+        capturedAt: latest.capturedAt,
+      },
+    };
+  });
 }
 
 export function getProductSnapshots(state, productUrl) {
@@ -398,6 +423,29 @@ export async function dispatchWorkflow() {
   }
 }
 
+export async function listLatestCheckRuns(limit = 5) {
+  const settings = await getSettings();
+  const repo = ensureRepoSettings(settings);
+  const perPage = Math.min(Math.max(Number(limit) || 5, 1), 20);
+  const response = await githubRequest(
+    `/repos/${encodeURIComponent(repo.owner)}/${encodeURIComponent(repo.repo)}/actions/workflows/${encodeURIComponent(WORKFLOW_FILE)}/runs?per_page=${perPage}`,
+    { token: repo.token },
+  );
+  if (!response.ok) {
+    throw new Error(`Failed to list workflow runs: ${response.status}: ${await response.text()}`);
+  }
+  const data = await response.json();
+  if (!Array.isArray(data.workflow_runs)) return [];
+  return data.workflow_runs.map((run) => ({
+    id: run.id,
+    status: run.status || null,
+    conclusion: run.conclusion || null,
+    createdAt: run.created_at || null,
+    updatedAt: run.updated_at || null,
+    htmlUrl: run.html_url || null,
+  }));
+}
+
 const MAX_SAVE_ATTEMPTS = 3;
 
 let mutationQueue = Promise.resolve();
@@ -507,6 +555,28 @@ export async function setScreenshotOnEveryCheck(targetId, enabled) {
     return {
       nextState,
       commitMessage: `${enabled ? "Enable" : "Disable"} screenshot on every check for ${target.productName || target.pageTitle || target.hostname || target.productUrl}`,
+      result: target,
+    };
+  });
+}
+
+export async function setWatchTargetSelector(targetId, selector) {
+  const nextSelector = String(selector ?? "").trim();
+  if (!nextSelector) {
+    throw new Error("Selector must not be empty");
+  }
+  return mutateRepositoryState((state) => {
+    const nextState = normalizeState(state);
+    const target = nextState.watchTargets.find((item) => item.id === targetId);
+    if (!target) {
+      throw new Error("Product not found in repository data");
+    }
+    target.selectorBackup = target.selector || target.selectorBackup || null;
+    target.selector = nextSelector;
+    target.updatedAt = nowIso();
+    return {
+      nextState,
+      commitMessage: `Update price selector for ${target.productName || target.pageTitle || target.hostname || target.productUrl}`,
       result: target,
     };
   });

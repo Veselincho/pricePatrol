@@ -21,6 +21,7 @@
       --primary-text: #1d4ed8;
       --danger: #dc2626;
       --danger-soft: #fee2e2;
+      --success: #16a34a;
       --focus: rgba(59, 130, 246, 0.35);
       --radius-lg: 18px;
       --radius-md: 14px;
@@ -45,6 +46,7 @@
         --primary-text: #93c5fd;
         --danger: #f87171;
         --danger-soft: rgba(248, 113, 113, 0.16);
+        --success: #4ade80;
         --focus: rgba(147, 197, 253, 0.38);
       }
     }
@@ -398,6 +400,16 @@
     }
 
     .item-baseline { color: var(--primary-text); }
+
+    .item-price-down {
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .item-price-up {
+      color: var(--danger);
+      font-weight: 700;
+    }
 
     .item-meta {
       display: block;
