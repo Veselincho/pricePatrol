@@ -1,0 +1,18 @@
+node_modules/
+
+# Local environment / secrets (e.g. PROXY_URL)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Operating system junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
