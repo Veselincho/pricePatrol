@@ -121,6 +121,20 @@
       gap: 4px;
     }
 
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .brand-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      flex: 0 0 auto;
+    }
+
     .title {
       margin: 0;
       font-size: 16px;
@@ -190,7 +204,34 @@
     }
 
     #settings { min-width: 86px; }
-    #refresh { width: 100%; }
+
+    .section-head-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex: 0 0 auto;
+    }
+
+    #refresh.refresh-btn {
+      width: 26px;
+      height: 26px;
+      min-height: 26px;
+      padding: 0;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 15px;
+      line-height: 1;
+      border-radius: 999px;
+    }
+
+    .refresh-btn.is-loading {
+      animation: pp-spin 0.7s linear infinite;
+    }
+
+    @keyframes pp-spin {
+      to { transform: rotate(360deg); }
+    }
 
     #save:disabled,
     #settings:disabled,
@@ -208,13 +249,6 @@
       flex-wrap: wrap;
     }
 
-    .tip {
-      color: var(--text-muted);
-      font-size: 11px;
-      line-height: 1.35;
-      padding-top: 1px;
-    }
-
     #status {
       min-height: 16px;
       color: var(--text-muted);
@@ -224,6 +258,8 @@
       text-align: right;
       flex: 1 1 100%;
     }
+
+    #status:empty { display: none; }
 
     #status[data-kind="error"] { color: var(--danger); }
     #status[data-kind="success"] { color: var(--primary-text); }
@@ -257,6 +293,26 @@
       font-size: 11px;
       font-weight: 700;
       white-space: nowrap;
+    }
+
+    .search-input {
+      width: 100%;
+      min-height: 32px;
+      padding: 6px 12px;
+      margin-bottom: 6px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--text);
+      font: inherit;
+      font-size: 12px;
+    }
+
+    .search-input::placeholder { color: var(--text-muted); }
+
+    .search-input:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 1px;
     }
 
     ul {
@@ -296,6 +352,26 @@
       border-color: var(--border);
     }
 
+    .item-title-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .item-status {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--text-muted);
+      flex: 0 0 auto;
+    }
+
+    .item-status[data-status="baseline"] { background: var(--primary); }
+    .item-status[data-status="changed"] { background: #f59e0b; }
+    .item-status[data-status="unchanged"] { background: #22c55e; }
+    .item-status[data-status="error"] { background: var(--danger); }
+
     .item-title {
       display: block;
       margin: 0;
@@ -303,12 +379,30 @@
       font-weight: 700;
       line-height: 1.2;
       word-break: break-word;
+      flex: 1;
+      min-width: 0;
     }
+
+    .item-chevron {
+      color: var(--text-muted);
+      font-size: 16px;
+      line-height: 1;
+      flex: 0 0 auto;
+    }
+
+    .item-link:hover .item-chevron { color: var(--primary-text); }
+
+    .item-value {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .item-baseline { color: var(--primary-text); }
 
     .item-meta {
       display: block;
       color: var(--text-muted);
-      font-size: 10px;
+      font-size: 11px;
       line-height: 1.25;
       word-break: break-word;
     }
@@ -317,19 +411,40 @@
       display: flex;
       align-items: flex-start;
       justify-content: flex-end;
+      gap: 6px;
       flex: 0 0 auto;
       padding-top: 0;
     }
 
+    .open-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 13px;
+      line-height: 1;
+    }
+
+    .open-btn:hover { color: var(--primary-text); }
+
     .delete-btn {
-      min-height: 32px;
-      padding: 6px 10px;
+      min-height: 26px;
+      padding: 4px 8px;
       background: var(--danger-soft);
       color: var(--danger);
-      font-size: 11px;
+      font-size: 10px;
       font-weight: 700;
       white-space: nowrap;
+      opacity: 0.75;
     }
+
+    .delete-btn:hover:not(:disabled) { opacity: 1; }
 
     .delete-btn:disabled {
       opacity: 0.6;
@@ -343,6 +458,40 @@
       font-size: 12px;
       line-height: 1.35;
     }
+
+    /* Opened as a full tab/page instead of the small action popup:
+       center the shell and lay products out in two columns.
+       The normal popup viewport (~400px) never triggers this. */
+    @media (min-width: 700px) {
+      body {
+        width: auto;
+        max-width: none;
+        min-width: 0;
+        padding: 28px 16px 48px;
+      }
+
+      .shell {
+        max-width: 920px;
+        margin: 3vh auto 0;
+      }
+
+      .products-card ul {
+        max-height: none;
+        overflow: visible;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .products-card li {
+        background: var(--surface-soft);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        padding: 10px 12px;
+      }
+
+      .products-card li:hover { border-color: var(--border-strong); }
+    }
   </style>
 </head>
 <body>
@@ -350,7 +499,10 @@
     <section class="card hero" aria-label="Quick actions">
       <div class="hero-top">
         <div class="brand">
-          <h1 class="title">pricePatrol</h1>
+          <div class="brand-row">
+            <img class="brand-icon" src="icons/icon32.png" alt="" width="28" height="28">
+            <h1 class="title">pricePatrol</h1>
+          </div>
           <div id="repo" aria-live="polite">Repository not configured</div>
         </div>
       </div>
@@ -360,11 +512,9 @@
           <button id="save" type="button">Save current price</button>
           <button id="settings" type="button" title="Open settings">Settings</button>
         </div>
-        <button id="refresh" type="button">Refresh list</button>
       </div>
 
       <div class="helper-row">
-        <div class="tip">Tip: click a product row to open its dashboard.</div>
         <div id="status" role="status" aria-live="polite"></div>
       </div>
     </section>
@@ -372,8 +522,12 @@
     <section class="card products-card" aria-label="Tracked products">
       <div class="section-head">
         <h3>All products</h3>
-        <div id="products-count">0 products</div>
+        <div class="section-head-actions">
+          <div id="products-count">0 products</div>
+          <button id="refresh" class="refresh-btn" type="button" title="Refresh list" aria-label="Refresh list">&#8635;</button>
+        </div>
       </div>
+      <input id="search" class="search-input" type="search" placeholder="Search products…" aria-label="Search products">
       <ul id="list"></ul>
     </section>
   </div>

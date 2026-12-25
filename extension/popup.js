@@ -9,8 +9,10 @@ const repoEl = document.getElementById("repo");
 const settingsBtn = document.getElementById("settings");
 const refreshBtn = document.getElementById("refresh");
 const productsCountEl = document.getElementById("products-count");
+const searchEl = document.getElementById("search");
 
 let renderedItems = [];
+let searchQuery = "";
 
 function setStatus(message = "", kind = "") {
   statusEl.textContent = message;
@@ -37,7 +39,16 @@ function formatMoney(item) {
   if (amount === null || amount === undefined || amount === "") {
     return item.lastKnownPriceText || item.priceText || "";
   }
-  return currency ? `${amount} ${currency}` : String(amount);
+  const numeric = Number(amount);
+  const formatted = Number.isFinite(numeric) ? numeric.toLocaleString("bg-BG") : String(amount);
+  return currency ? `${formatted} ${currency}` : formatted;
+}
+
+function shortRepoName(repo) {
+  return String(repo ?? "").trim()
+    .replace(/^https:\/\/github\.com\//i, "")
+    .replace(/\.git$/i, "")
+    .replace(/\/$/, "");
 }
 
 function renderItem(item) {
@@ -52,28 +63,68 @@ function renderItem(item) {
   link.rel = "noreferrer";
   link.title = "Open product dashboard";
 
+  const titleRow = document.createElement("span");
+  titleRow.className = "item-title-row";
+
+  const statusDot = document.createElement("span");
+  statusDot.className = "item-status";
+  const status = item.lastStatus || "manual";
+  statusDot.dataset.status = status;
+  statusDot.title = `Last check: ${status}`;
+  statusDot.setAttribute("aria-label", `Last check status: ${status}`);
+
   const title = document.createElement("strong");
   title.className = "item-title";
   title.textContent = item.productName || item.pageTitle || item.productUrl || "Untitled";
 
+  const chevron = document.createElement("span");
+  chevron.className = "item-chevron";
+  chevron.setAttribute("aria-hidden", "true");
+  chevron.textContent = "›";
+
+  titleRow.append(statusDot, title, chevron);
+
   const meta = document.createElement("small");
   meta.className = "item-meta";
-  const date = new Date(item.lastChangedAt || item.lastCheckedAt || item.updatedAt || Date.now()).toLocaleString("bg-BG");
+  const date = new Date(item.lastChangedAt || item.lastCheckedAt || item.updatedAt || Date.now()).toLocaleString("bg-BG", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
+  const parts = [{ text: date, className: "" }];
   const value = formatMoney(item);
+  if (value) parts.push({ text: value, className: "item-value" });
   const source = item.hostname || item.productUrl || "";
-  const baseline = item.baselineRequested ? " · baseline queued" : "";
-  meta.textContent = `${date}${value ? ` · ${value}` : ""}${source ? ` · ${source}` : ""}${baseline}`;
+  if (source) parts.push({ text: source, className: "" });
+  if (item.baselineRequested) parts.push({ text: "baseline queued", className: "item-baseline" });
+  parts.forEach((part, index) => {
+    if (index > 0) meta.append(document.createTextNode(" · "));
+    const span = document.createElement("span");
+    if (part.className) span.className = part.className;
+    span.textContent = part.text;
+    meta.append(span);
+  });
 
-  link.append(title, meta);
+  link.append(titleRow, meta);
 
   const actions = document.createElement("div");
   actions.className = "actions";
+
+  if (item.productUrl) {
+    const open = document.createElement("a");
+    open.className = "open-btn";
+    open.href = item.productUrl;
+    open.target = "_blank";
+    open.rel = "noreferrer";
+    open.textContent = "↗";
+    open.title = "Open product page";
+    open.setAttribute("aria-label", `Open ${item.productName || item.pageTitle || "product"} page`);
+    actions.append(open);
+  }
 
   const del = document.createElement("button");
   del.type = "button";
   del.className = "delete-btn";
   del.dataset.deleteId = item.id;
-  del.textContent = "Delete";
+  del.textContent = "🗑 Delete";
+  del.title = "Delete this product";
+  del.setAttribute("aria-label", `Delete ${item.productName || item.pageTitle || "this product"}`);
 
   actions.append(del);
   li.append(link, actions);
@@ -83,21 +134,34 @@ function renderItem(item) {
 async function loadSettingsLine() {
   try {
     const settings = await getSettings();
-    repoEl.textContent = settings.githubRepo ? `Connected to ${settings.githubRepo}` : "Repository not configured";
+    const shortRepo = shortRepoName(settings.githubRepo);
+    repoEl.textContent = shortRepo ? `Connected to ${shortRepo}` : "Repository not configured";
+    repoEl.title = settings.githubRepo || "";
   } catch {
     repoEl.textContent = "Repository not configured";
   }
 }
 
+function applySearch(items) {
+  if (!searchQuery) return items;
+  const query = searchQuery.toLowerCase();
+  return items.filter((item) =>
+    [item.productName, item.pageTitle, item.hostname, item.productUrl]
+      .some((value) => String(value || "").toLowerCase().includes(query)));
+}
+
 function renderList(items) {
-  const shownItems = items.slice(0, 50);
+  const filteredItems = applySearch(items);
+  const shownItems = filteredItems.slice(0, 50);
   listEl.textContent = "";
   setProductsCount(items.length, shownItems.length);
 
   if (!shownItems.length) {
     const empty = document.createElement("li");
     empty.className = "empty";
-    empty.textContent = "No products yet. Open settings first, then save a price from a page.";
+    empty.textContent = searchQuery && items.length
+      ? `No products match “${searchQuery}”.`
+      : "No products yet. Open settings first, then save a price from a page.";
     listEl.append(empty);
     return;
   }
@@ -136,10 +200,22 @@ settingsBtn.addEventListener("click", () => {
   openOptionsPage();
 });
 
+searchEl?.addEventListener("input", (event) => {
+  searchQuery = event.target.value.trim();
+  renderList(renderedItems);
+});
+
 refreshBtn.addEventListener("click", async () => {
   setStatus("");
-  await loadSettingsLine();
-  await loadList();
+  refreshBtn.disabled = true;
+  refreshBtn.classList.add("is-loading");
+  try {
+    await loadSettingsLine();
+    await loadList();
+  } finally {
+    refreshBtn.classList.remove("is-loading");
+    refreshBtn.disabled = false;
+  }
 });
 
 listEl.addEventListener("click", async (e) => {
