@@ -71,6 +71,11 @@ function normalizeSnapshot(doc) {
   return normalized;
 }
 
+function normalizeProxyMode(value) {
+  const mode = String(value ?? "").trim().toLowerCase();
+  return ["auto", "always", "never"].includes(mode) ? mode : "auto";
+}
+
 function normalizeWatchTarget(doc) {
   if (!doc || typeof doc !== "object") return null;
   const normalized = {
@@ -94,6 +99,7 @@ function normalizeWatchTarget(doc) {
     lastStatus: doc.lastStatus ?? null,
     baselineRequested: doc.baselineRequested ?? false,
     screenshotOnEveryCheck: doc.screenshotOnEveryCheck ?? false,
+    proxyMode: normalizeProxyMode(doc.proxyMode),
     createdAt: doc.createdAt ?? new Date().toISOString(),
     updatedAt: doc.updatedAt ?? new Date().toISOString(),
   };

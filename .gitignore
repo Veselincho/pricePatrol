@@ -3,6 +3,11 @@ node_modules/
 # Local-only owner notes (personal paths/products) - never publish
 OWNER-LOCAL.md
 
+# Downloaded proxy lists (contain credentials) - never commit
+residential-proxies*.txt
+proxies-*.txt
+proxy-list*.txt
+
 # Local environment / secrets (e.g. PROXY_URL)
 .env
 .env.*

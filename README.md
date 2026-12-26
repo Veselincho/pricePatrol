@@ -89,19 +89,25 @@ commit tokens, `.env` files or proxy credentials to the repository.
 - Click the extension icon.
 - Press **Save current price**.
 - Click the price element on the page.
-- Confirm or adjust the value, currency and product name in the picker.
-  The picker auto-generates a CSS selector for the clicked element.
+- Confirm or adjust the value, currency and product name in the picker
+  (the product name is required; a suggestion from the page is prefilled).
+  The picker generates several ranked selector candidates for the clicked
+  element (stable attributes, semantic classes, anchored paths and
+  attribute XPath) and preselects the best one. The others can be kept as
+  `fallbackSelectors`, which the checker tries if the main selector stops
+  matching after a site redesign.
   Optionally, paste a `page.locator('...')` copied from SelectorsHub in the
-  advanced field — CSS stays plain, XPath is stored as `xpath=...`, and the
-  selector is validated to match exactly one element. This is the most
-  stable way to target a price.
+  editor's Advanced / Manual section — CSS stays plain, XPath is stored as
+  `xpath=...`, and the selector is validated to match exactly one element.
+  This is the most stable way to target a price.
 - Optionally tick "Screenshot on every check" if you want a capture even
   when the price is unchanged.
 - The item is stored in your repository and the workflow is dispatched.
 
 ### 4) Review the product dashboard
 
-- In the extension popup, click a product row.
+- In the extension popup, use the search box to filter the product
+  list, then click a product row to open its dashboard.
 - The dashboard opens with price history, reference days, and screenshot
   links.
 - To change "Screenshot on every check" after saving, use the 📷 button
@@ -114,6 +120,11 @@ commit tokens, `.env` files or proxy credentials to the repository.
   dashboard's Price selector section (CSS, `xpath=...` or a SelectorsHub
   `page.locator('...')`); the previous selector is kept for restore and
   a verification check starts right away.
+- To route checks for this product through a residential proxy, use the
+  **Residential proxy** dropdown in the dashboard's Quick actions
+  (`Auto` / `Always` / `Never` — see the
+  [Residential proxy](#residential-proxy-optional) section below).
+  Choosing `Always` starts a verification check immediately.
 
 ## What gets stored
 
@@ -138,8 +149,9 @@ Each run:
 - installs the Node.js backend (`backend/`) and a Camoufox browser
   (Playwright Firefox is an alternative via `BROWSER_ENGINE`)
 - loads every active product page, extracts the price with the stored
-  selector (falling back to Open Graph / product meta tags), and appends a
-  snapshot
+  selector and its fallback selectors (then Open Graph / product meta
+  tags; an invalid stored selector is skipped instead of failing the
+  whole check), and appends a snapshot
 - captures a screenshot only for a first baseline or a price change,
   unless the product opted into a screenshot on every check
 - commits `data/` back to the repository; if that commit races a save from
@@ -149,14 +161,77 @@ Each run:
 Notes:
 
 - GitHub Actions runs on Microsoft's servers, which some websites block.
-  Such checks are recorded as `error` snapshots. You can set a
-  `PROXY_URL` repository secret (HTTP/HTTPS proxy) if a site needs a
-  different exit route; Tor support exists in the workflow but is off by
-  default (`USE_TOR`).
+  Such checks are recorded as `error` snapshots. If a site works in your
+  browser but checks keep failing from GitHub, see
+  [Residential proxy](#residential-proxy-optional) below. Tor support
+  exists in the workflow but is off by default (`USE_TOR`) and is
+  mutually exclusive with `PROXY_URL`.
 - Keep the repository write permissions for Actions enabled (see step 1),
   or the automation will not be able to update the data.
 - Extension saves are serialized and retried on GitHub conflict responses,
   so quick consecutive saves or deletes should not fail.
+
+### Residential proxy (optional)
+
+Use this only for sites that block GitHub-hosted runners (repeated
+`HTTP 403` / anti-bot `error` snapshots while the page opens normally
+in your own browser). Products that work direct keep working direct —
+the proxy is a per-check fallback, not a replacement backend.
+
+**1) Get a residential proxy.** Any provider works; choose a
+**sticky-session HTTP** plan (not datacenter, not rotating-per-request)
+with a country close to the shop you track — for Bulgarian stores, for
+example, a Bulgaria exit. A session lifetime of about 10 minutes is
+enough for one check run. This was tested with RoundProxies residential
+proxies; other providers with the same HTTP `USER:PASS@HOST:PORT` format
+work the same way.
+
+**2) Add it as a secret in your fork.** In your fork go to
+**Settings → Secrets and variables → Actions → Repository secrets →
+New repository secret** and create:
+
+- Name: `PROXY_URL`
+- Value: `http://USER:PASS@HOST:PORT` (exactly as generated by your
+  provider, with `http://` in front)
+
+Secrets are per-repository: forking or updating this template's code
+does not copy them, and there is no proxy field in the extension
+settings on purpose. With no `PROXY_URL` secret set, checks simply run
+direct as before.
+
+**3) Pick a mode per product.** Open the product dashboard →
+**Quick actions → Residential proxy**:
+
+- `Auto` (default) — try direct first; if that attempt is blocked or
+  unreachable, retry through the proxy. The failed direct attempt is
+  not recorded as an error snapshot.
+- `Always` — use the proxy first (for sites that always block
+  datacenter IPs); falls back to direct only if the proxy itself is
+  unreachable. Saving this starts a verification check immediately.
+- `Never` — always direct, even if `PROXY_URL` is set.
+
+**Cost note.** Providers bill per GB. One check downloads the product
+page once, plus a second load when a screenshot is captured — so
+"Screenshot on every check" also spends proxy traffic when enabled.
+To verify routing, run a check and look at the dashboard's
+**Network log**: it shows the route (`direct` / `proxy`) and probed
+exit IP of the latest snapshot, while your provider's dashboard shows
+exact usage.
+
+**Security rules.**
+
+- Proxy credentials live **only** in the `PROXY_URL` Actions secret.
+  Never enter them in the extension, and never commit them — not in
+  code, not in `data/prices.json`, not in a downloaded proxy list
+  file. Git history remembers secrets forever.
+- Keep provider downloads outside the repository (a password manager
+  is ideal); treat any proxy list file as a secret.
+- If a credential is committed by mistake, rotate it at the provider
+  and update the secret — deleting the file is not enough.
+- A proxy cannot fix a broken selector: if checks fail after a site
+  redesign, replace the selector in the dashboard instead (step 4).
+- Tor (`USE_TOR`) and `PROXY_URL` are mutually exclusive; leave Tor
+  off when using a residential proxy.
 
 ## Notes and limitations
 

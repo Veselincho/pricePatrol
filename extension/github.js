@@ -117,6 +117,11 @@ function normalizeState(raw) {
   return { watchTargets: [...targetMap.values()], snapshots };
 }
 
+function normalizeProxyMode(value) {
+  const mode = String(value ?? "").trim().toLowerCase();
+  return ["auto", "always", "never"].includes(mode) ? mode : "auto";
+}
+
 function normalizeWatchTarget(doc) {
   if (!doc || typeof doc !== "object") return null;
   const normalized = {
@@ -140,6 +145,7 @@ function normalizeWatchTarget(doc) {
     lastStatus: doc.lastStatus ?? null,
     baselineRequested: doc.baselineRequested ?? false,
     screenshotOnEveryCheck: doc.screenshotOnEveryCheck ?? false,
+    proxyMode: normalizeProxyMode(doc.proxyMode),
     createdAt: doc.createdAt ?? nowIso(),
     updatedAt: doc.updatedAt ?? nowIso(),
   };
@@ -496,7 +502,9 @@ export async function saveWatchTargetFromPayload(payload) {
       pageTitle: payload.pageTitle ?? existing?.pageTitle ?? "",
       productName: payload.productName ?? existing?.productName ?? "",
       selector: payload.selector ?? existing?.selector ?? "",
-      fallbackSelectors: existing?.fallbackSelectors ?? [],
+      fallbackSelectors: Array.isArray(payload.fallbackSelectors)
+        ? payload.fallbackSelectors.filter((value) => typeof value === "string" && value.trim())
+        : existing?.fallbackSelectors ?? [],
       currency: payload.currency ?? existing?.currency ?? null,
       active: true,
       checkIntervalMinutes: existing?.checkIntervalMinutes ?? 5,
@@ -555,6 +563,30 @@ export async function setScreenshotOnEveryCheck(targetId, enabled) {
     return {
       nextState,
       commitMessage: `${enabled ? "Enable" : "Disable"} screenshot on every check for ${target.productName || target.pageTitle || target.hostname || target.productUrl}`,
+      result: target,
+    };
+  });
+}
+
+// Only the routing mode enum is stored in the repository. Proxy
+// credentials themselves live solely in the repo's GitHub Actions secret
+// (PROXY_URL) and are never written here.
+export async function setWatchTargetProxyMode(targetId, mode) {
+  const nextMode = normalizeProxyMode(mode);
+  if (!["auto", "always", "never"].includes(String(mode ?? "").trim().toLowerCase())) {
+    throw new Error("Proxy mode must be auto, always, or never");
+  }
+  return mutateRepositoryState((state) => {
+    const nextState = normalizeState(state);
+    const target = nextState.watchTargets.find((item) => item.id === targetId);
+    if (!target) {
+      throw new Error("Product not found in repository data");
+    }
+    target.proxyMode = nextMode;
+    target.updatedAt = nowIso();
+    return {
+      nextState,
+      commitMessage: `Set proxy mode to ${nextMode} for ${target.productName || target.pageTitle || target.hostname || target.productUrl}`,
       result: target,
     };
   });

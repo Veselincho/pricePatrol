@@ -260,6 +260,12 @@
       cursor: default;
     }
 
+    .proxy-mode-select {
+      min-width: 110px;
+      border-radius: 999px;
+      font: inherit;
+    }
+
     .product-actions {
       display: flex;
       flex-wrap: wrap;
@@ -770,6 +776,18 @@
           </div>
           <button id="screenshot-toggle" class="toggle-btn" type="button" aria-pressed="false">Off</button>
         </div>
+        <div class="screenshot-setting">
+          <div>
+            <div class="section-note" style="margin: 0;">Residential proxy</div>
+            <div id="proxy-state" class="section-note" role="status" style="margin: 4px 0 0;">Direct first; proxy only if the site blocks direct access.</div>
+          </div>
+          <select id="proxy-mode" class="toggle-btn proxy-mode-select" aria-label="Proxy mode for this product">
+            <option value="auto">Auto</option>
+            <option value="always">Always</option>
+            <option value="never">Never</option>
+          </select>
+        </div>
+        <div class="section-note">Proxy credentials are configured once as a GitHub Actions secret in the repository — they are never entered here and never stored in the tracked data.</div>
         <div class="product-actions">
           <button id="run-check" class="toggle-btn" type="button">Run check now</button>
           <button id="delete-product" class="toggle-btn danger-btn" type="button">Delete product</button>

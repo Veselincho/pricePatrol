@@ -2,6 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { isIP } from "node:net";
 import { createBrowser, torEnabled } from "./create-browser.js";
+import { getProxyConfig, resolveRouteProxy } from "./proxy.js";
 
 let browserPromise = null;
 let browserInstance = null;
@@ -149,10 +150,16 @@ export async function closeBrowser() {
   }
 }
 
-export async function getNetworkInfo() {
+const networkInfoCache = new Map();
+
+export async function getNetworkInfo({ route = "direct" } = {}) {
+  const cacheKey = torEnabled() ? "tor" : route;
+  if (networkInfoCache.has(cacheKey)) return networkInfoCache.get(cacheKey);
+
   const network = {
-    route: process.env.BROWSER_ENGINE === "playwright" ? "playwright-http"
-      : torEnabled() ? "tor" : process.env.PROXY_URL ? "proxy" : "direct",
+    route: torEnabled() ? "tor"
+      : route === "proxy" && getProxyConfig().valid ? "proxy"
+      : process.env.BROWSER_ENGINE === "playwright" ? "playwright-http" : "direct",
     ip: null,
     isTor: null,
     checkedAt: new Date().toISOString(),
@@ -160,13 +167,15 @@ export async function getNetworkInfo() {
   };
   if (network.route === "playwright-http") {
     network.error = "Browser IP does not describe the HTTP-fetch rollback path";
+    networkInfoCache.set(cacheKey, network);
     return network;
   }
 
   let context;
   try {
     const browser = await ensureBrowser();
-    context = await browser.newContext({ viewport: normalizeViewport() });
+    const proxy = resolveRouteProxy(route);
+    context = await browser.newContext({ viewport: normalizeViewport(), ...(proxy ? { proxy } : {}) });
     const page = await context.newPage();
     const response = await page.goto("https://check.torproject.org/api/ip", {
       waitUntil: "domcontentloaded",
@@ -188,6 +197,7 @@ export async function getNetworkInfo() {
     if (context) await context.close().catch(() => {});
   }
   console.log("Browser network probe:", JSON.stringify(network));
+  networkInfoCache.set(cacheKey, network);
   return network;
 }
 
@@ -201,14 +211,18 @@ async function maybeAcceptConsent(page) {
   return false;
 }
 
-export async function loadPageHtml({ url, selectors = [], timeoutMs = 60000 }) {
+export async function loadPageHtml({ url, selectors = [], timeoutMs = 60000, route = "direct" }) {
   const browser = await ensureBrowser();
-  const context = await browser.newContext({ viewport: normalizeViewport() });
+  const proxy = resolveRouteProxy(route);
+  const context = await browser.newContext({ viewport: normalizeViewport(), ...(proxy ? { proxy } : {}) });
   try {
     const page = await context.newPage();
     const response = await page.goto(url, { waitUntil: "domcontentloaded", timeout: timeoutMs });
     if (!response || !response.ok()) {
-      throw new Error(`HTTP ${response?.status() ?? "no response"} when loading ${url}`);
+      const error = new Error(`HTTP ${response?.status() ?? "no response"} when loading ${url}`);
+      error.code = "HTTP_ERROR";
+      error.status = response?.status() ?? 0;
+      throw error;
     }
 
     const selectorTimeout = Math.min(timeoutMs, 15000);
@@ -267,10 +281,12 @@ export async function captureScreenshot({
   selector = null,
   timeoutMs = 60000,
   viewport = { width: 1440, height: 1800 },
+  route = "direct",
 }) {
   await ensureDir(screenshotPath);
   const browser = await ensureBrowser();
-  const context = await browser.newContext({ viewport: normalizeViewport(viewport) });
+  const proxy = resolveRouteProxy(route);
+  const context = await browser.newContext({ viewport: normalizeViewport(viewport), ...(proxy ? { proxy } : {}) });
   const page = await context.newPage();
 
   try {

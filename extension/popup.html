@@ -151,6 +151,7 @@
       align-items: center;
       gap: 7px;
       max-width: 100%;
+      min-height: 23px;
       padding: 5px 9px;
       border-radius: 999px;
       background: var(--primary-soft);
@@ -234,6 +235,13 @@
     @keyframes pp-spin {
       to { transform: rotate(360deg); }
     }
+
+    @keyframes pp-pulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+
+    #repo.is-loading { animation: pp-pulse 1.2s ease-in-out infinite; }
 
     #save:disabled,
     #settings:disabled,
@@ -321,6 +329,7 @@
       list-style: none;
       margin: 0;
       padding: 0;
+      min-height: 148px;
       max-height: min(58vh, 360px);
       overflow: auto;
       scrollbar-gutter: stable;
@@ -445,6 +454,13 @@
 
     .open-btn:hover { color: var(--primary-text); }
 
+    .btn-icon {
+      width: 14px;
+      height: 14px;
+      flex: 0 0 auto;
+      display: block;
+    }
+
     .screenshot-btn {
       display: inline-flex;
       align-items: center;
@@ -455,15 +471,14 @@
       border-radius: var(--radius-sm);
       background: var(--surface-muted);
       border: 1px solid var(--border);
-      font-size: 12px;
+      color: var(--text-muted);
       line-height: 1;
-      opacity: 0.55;
     }
 
     .screenshot-btn[data-enabled="true"] {
       background: var(--primary-soft);
       border-color: var(--primary);
-      opacity: 1;
+      color: var(--primary-text);
     }
 
     .screenshot-btn:disabled {
@@ -473,6 +488,9 @@
     }
 
     .delete-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
       min-height: 26px;
       padding: 4px 8px;
       background: var(--danger-soft);
@@ -490,6 +508,26 @@
       cursor: default;
       transform: none;
     }
+
+    .loading-row {
+      display: grid;
+      gap: 7px;
+      padding: 12px 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .loading-row:last-child { border-bottom: 0; }
+
+    .skeleton-bar {
+      display: block;
+      height: 10px;
+      border-radius: 999px;
+      background: var(--surface-muted);
+      animation: pp-pulse 1.2s ease-in-out infinite;
+    }
+
+    .skeleton-bar.title { width: 46%; }
+    .skeleton-bar.meta { width: 68%; animation-delay: 0.15s; }
 
     .empty {
       color: var(--text-muted);
@@ -515,6 +553,7 @@
       }
 
       .products-card ul {
+        min-height: 0;
         max-height: none;
         overflow: visible;
         display: grid;
@@ -542,7 +581,7 @@
             <img class="brand-icon" src="icons/icon32.png" alt="" width="28" height="28">
             <h1 class="title">pricePatrol</h1>
           </div>
-          <div id="repo" aria-live="polite">Repository not configured</div>
+          <div id="repo" class="is-loading" aria-live="polite">Connecting…</div>
         </div>
       </div>
 
@@ -562,12 +601,12 @@
       <div class="section-head">
         <h3>All products</h3>
         <div class="section-head-actions">
-          <div id="products-count">0 products</div>
+          <div id="products-count">Loading…</div>
           <button id="refresh" class="refresh-btn" type="button" title="Refresh list" aria-label="Refresh list">&#8635;</button>
         </div>
       </div>
       <input id="search" class="search-input" type="search" placeholder="Search products…" aria-label="Search products">
-      <ul id="list"></ul>
+      <ul id="list" aria-busy="true"></ul>
     </section>
   </div>
   <script type="module" src="popup.js"></script>

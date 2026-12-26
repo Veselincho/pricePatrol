@@ -8,25 +8,11 @@ export async function createBrowser({ headless = false } = {}) {
     throw new Error("BROWSER_ENGINE must be camoufox or playwright");
   }
 
-  let proxy = torEnabled() ? { server: "http://127.0.0.1:8118" } : undefined;
-  if (!proxy && process.env.PROXY_URL) {
-    try {
-      const url = new URL(process.env.PROXY_URL);
-      if (!["http:", "https:"].includes(url.protocol) || !url.hostname) {
-        throw new Error("Unsupported proxy URL");
-      }
-      proxy = {
-        server: `${url.protocol}//${url.host}`,
-        username: decodeURIComponent(url.username),
-        password: decodeURIComponent(url.password),
-      };
-    } catch {
-      throw new Error("PROXY_URL must be a valid HTTP or HTTPS proxy URL");
-    }
-  }
-
+  // Proxy routing is applied per browser context (see proxy.js /
+  // browser.js), not at launch, so one process can mix direct and proxied
+  // attempts. Credentials come from env secrets only and are never logged.
   const { Camoufox } = await import("camoufox-js");
-  console.log(`Camoufox launch: headless="virtual", route=${torEnabled() ? "tor via Privoxy" : proxy ? "configured proxy" : "direct"}`);
+  console.log(`Camoufox launch: headless="virtual", route=${torEnabled() ? "tor via Privoxy (per context)" : "per-context (direct/proxy)"}`);
   return Camoufox({
     headless: "virtual",
     i_know_what_im_doing: true,
@@ -36,7 +22,6 @@ export async function createBrowser({ headless = false } = {}) {
     config: { timezone: "Europe/Sofia" },
     geoip: false,
     block_images: false,
-    proxy,
   });
 }
 

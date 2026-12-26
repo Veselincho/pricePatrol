@@ -11,8 +11,22 @@ const refreshBtn = document.getElementById("refresh");
 const productsCountEl = document.getElementById("products-count");
 const searchEl = document.getElementById("search");
 
+const ICONS = {
+  open: '<svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>',
+  target: '<svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>',
+  camera: '<svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>',
+  trash: '<svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/></svg>',
+};
+
+function iconSvg(name) {
+  const template = document.createElement("template");
+  template.innerHTML = ICONS[name];
+  return template.content.firstElementChild;
+}
+
 let renderedItems = [];
 let searchQuery = "";
+let initialLoadDone = false;
 
 function setStatus(message = "", kind = "") {
   statusEl.textContent = message;
@@ -129,7 +143,7 @@ function renderItem(item) {
     open.href = item.productUrl;
     open.target = "_blank";
     open.rel = "noreferrer";
-    open.textContent = "↗";
+    open.append(iconSvg("open"));
     open.title = "Open product page";
     open.setAttribute("aria-label", `Open ${item.productName || item.pageTitle || "product"} page`);
     actions.append(open);
@@ -142,7 +156,7 @@ function renderItem(item) {
   selectorLink.href = selectorUrl.toString();
   selectorLink.target = "_blank";
   selectorLink.rel = "noreferrer";
-  selectorLink.textContent = "🎯";
+  selectorLink.append(iconSvg("target"));
   selectorLink.title = "Change price selector";
   selectorLink.setAttribute("aria-label", `Change price selector for ${item.productName || item.pageTitle || "this product"}`);
   actions.append(selectorLink);
@@ -153,7 +167,7 @@ function renderItem(item) {
   shot.className = "screenshot-btn";
   shot.dataset.screenshotId = item.id;
   shot.dataset.enabled = String(screenshotOn);
-  shot.textContent = "📷";
+  shot.append(iconSvg("camera"));
   shot.title = screenshotOn
     ? "Screenshot on every check: ON — click to turn off"
     : "Screenshot on every check: OFF — click to turn on";
@@ -165,7 +179,7 @@ function renderItem(item) {
   del.type = "button";
   del.className = "delete-btn";
   del.dataset.deleteId = item.id;
-  del.textContent = "🗑 Delete";
+  del.append(iconSvg("trash"), document.createTextNode("Delete"));
   del.title = "Delete this product";
   del.setAttribute("aria-label", `Delete ${item.productName || item.pageTitle || "this product"}`);
 
@@ -175,6 +189,7 @@ function renderItem(item) {
 }
 
 async function loadSettingsLine() {
+  repoEl.classList.add("is-loading");
   try {
     const settings = await getSettings();
     const shortRepo = shortRepoName(settings.githubRepo);
@@ -182,6 +197,8 @@ async function loadSettingsLine() {
     repoEl.title = settings.githubRepo || "";
   } catch {
     repoEl.textContent = "Repository not configured";
+  } finally {
+    repoEl.classList.remove("is-loading");
   }
 }
 
@@ -193,7 +210,25 @@ function applySearch(items) {
       .some((value) => String(value || "").toLowerCase().includes(query)));
 }
 
+function renderLoading() {
+  listEl.textContent = "";
+  listEl.setAttribute("aria-busy", "true");
+  for (let i = 0; i < 3; i += 1) {
+    const li = document.createElement("li");
+    li.className = "loading-row";
+    li.setAttribute("aria-hidden", "true");
+    const titleBar = document.createElement("span");
+    titleBar.className = "skeleton-bar title";
+    const metaBar = document.createElement("span");
+    metaBar.className = "skeleton-bar meta";
+    li.append(titleBar, metaBar);
+    listEl.append(li);
+  }
+}
+
 function renderList(items) {
+  initialLoadDone = true;
+  listEl.removeAttribute("aria-busy");
   const filteredItems = applySearch(items);
   const shownItems = filteredItems.slice(0, 50);
   listEl.textContent = "";
@@ -219,7 +254,9 @@ async function loadList() {
     renderedItems = await listProducts();
     renderList(renderedItems);
   } catch (error) {
+    initialLoadDone = true;
     renderedItems = [];
+    listEl.removeAttribute("aria-busy");
     listEl.textContent = "";
     setProductsCount(0);
     const empty = document.createElement("li");
@@ -245,6 +282,7 @@ settingsBtn.addEventListener("click", () => {
 
 searchEl?.addEventListener("input", (event) => {
   searchQuery = event.target.value.trim();
+  if (!initialLoadDone) return;
   renderList(renderedItems);
 });
 
@@ -316,6 +354,6 @@ listEl.addEventListener("click", async (e) => {
   }
 });
 
-setProductsCount(0);
+renderLoading();
 loadSettingsLine();
 loadList();

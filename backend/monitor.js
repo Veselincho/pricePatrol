@@ -3,12 +3,34 @@ import * as cheerio from "cheerio";
 import * as storage from "./storage.js";
 import { captureScreenshot, getNetworkInfo, loadPageHtml } from "./browser.js";
 import { buildPriceKey, normalizePriceText, toAmountObject, toIsoFileStamp } from "./price.js";
+import {
+  classifyError,
+  firstRouteForMode,
+  getProxyConfig,
+  hasUsableProxy,
+  nextRouteAfterFailure,
+  normalizeProxyMode,
+} from "./proxy.js";
 
-function pickFirstText($, selectors) {
+function safeCheerioFind($, selector) {
+  try {
+    return $(selector);
+  } catch (error) {
+    console.warn(JSON.stringify({ type: "invalid-selector-skipped", selector, error: error?.message || String(error) }));
+    return null;
+  }
+}
+
+export function hasAnyMatch($, selector) {
+  return Boolean(safeCheerioFind($, selector)?.length);
+}
+
+export function pickFirstText($, selectors) {
   for (const selector of selectors) {
     if (!selector) continue;
-    const el = $(selector).first();
-    if (!el.length) continue;
+    const found = safeCheerioFind($, selector);
+    const el = found?.first();
+    if (!el?.length) continue;
     const text = normalizePriceText(el.text());
     if (text) return { text, selectorUsed: selector };
 
@@ -57,7 +79,7 @@ function selectorCandidatesForTarget(target) {
   ].filter(Boolean);
 }
 
-async function fetchTargetSnapshot(target) {
+async function fetchTargetSnapshot(target, route = "direct") {
   let html;
   let finalUrl;
   let pageTitle = "";
@@ -71,9 +93,16 @@ async function fetchTargetSnapshot(target) {
     selectorResult = await loadPageHtml({
       url: target.productUrl,
       selectors: selectorCandidates,
+      route,
     });
     ({ html, finalUrl, pageTitle = "", bodyText = "", selectorMatched = false } = selectorResult);
   } else {
+    // The plain-fetch rollback path cannot use the browser proxy; route
+    // labels still describe the intended attempt. Proxy routing is
+    // guaranteed on the Camoufox path (the workflow default).
+    if (route === "proxy") {
+      console.warn(JSON.stringify({ type: "proxy-route-ignored-by-playwright-fetch", targetId: target.id }));
+    }
     const response = await fetch(target.productUrl, {
       headers: {
         "user-agent": "pricePatrol/1.0",
@@ -82,7 +111,10 @@ async function fetchTargetSnapshot(target) {
     });
 
     if (!response.ok) {
-      throw new Error(`HTTP ${response.status} when loading ${target.productUrl}`);
+      const error = new Error(`HTTP ${response.status} when loading ${target.productUrl}`);
+      error.code = "HTTP_ERROR";
+      error.status = response.status;
+      throw error;
     }
 
     finalUrl = response.url || target.productUrl;
@@ -92,12 +124,14 @@ async function fetchTargetSnapshot(target) {
   const $ = cheerio.load(html);
   pageTitle = pageTitle || normalizePriceText($("title").text());
   bodyText = bodyText || normalizePriceText($("body").text()).slice(0, 500);
-  selectorMatched = selectorMatched || Boolean(target.selector && !isXPathSelector(target.selector) && $(target.selector).length);
+  selectorMatched = selectorMatched || Boolean(target.selector && !isXPathSelector(target.selector) && hasAnyMatch($, target.selector));
   const heading = normalizePriceText($("title, h1").text());
   if (/just a moment|access denied|attention required|verify (?:that )?you are human|security check|robot check|captcha|достъпът е отказан/i.test(heading)
     || $("#challenge-running, #cf-challenge-running, #challenge-form, form[action*='/cdn-cgi/challenge-platform/']").length
     || /verify (?:that )?you are (?:a )?human|checking your browser|unusual traffic from your computer network/i.test($("body").clone().find("script, style").remove().end().text())) {
-    throw new Error(`Anti-bot challenge when loading ${target.productUrl}`);
+    const error = new Error(`Anti-bot challenge when loading ${target.productUrl}`);
+    error.code = "ANTI_BOT";
+    throw error;
   }
 
   const extracted = extractPriceFromHtml(html, target);
@@ -147,22 +181,25 @@ function createScreenshotName(targetId, capturedAt) {
   return `${shortId}-${stamp}.png`;
 }
 
-async function writeChangeScreenshot(target, capturedAt, selector) {
+async function writeChangeScreenshot(target, capturedAt, selector, route = "direct") {
   const fileName = createScreenshotName(target.id, capturedAt);
   const screenshotPath = `${storage.screenshotsDir}/${fileName}`;
   await captureScreenshot({
     url: target.productUrl,
     screenshotPath,
     selector,
+    route,
   });
   return fileName;
 }
 
-async function processTarget(target, network) {
+async function processTarget(target, route = "direct") {
   const checkedAt = new Date().toISOString();
-  const current = await fetchTargetSnapshot(target);
+  const current = await fetchTargetSnapshot(target, route);
   if (!current.priceText || !current.price) {
-    throw new Error(`Could not extract a price from ${target.productUrl}`);
+    const error = new Error(`Could not extract a price from ${target.productUrl}`);
+    error.code = "EXTRACT";
+    throw error;
   }
 
   const hasReference = Boolean(target.lastKnownPriceKey || target.lastKnownPriceText);
@@ -177,9 +214,11 @@ async function processTarget(target, network) {
   let snapshot = null;
   let screenshotUrl = null;
   if (shouldCapture) {
-    const screenshotName = await writeChangeScreenshot(target, checkedAt, selectorCandidatesForTarget(target));
+    const screenshotName = await writeChangeScreenshot(target, checkedAt, selectorCandidatesForTarget(target), route);
     screenshotUrl = `/data/screenshots/${screenshotName}`;
   }
+
+  const network = await getNetworkInfo({ route }).catch(() => null);
 
   // Always insert a snapshot row so the dashboard can plot every check.
   snapshot = await storage.insertSnapshot({
@@ -231,49 +270,86 @@ async function processTarget(target, network) {
   };
 }
 
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
 export async function runMonitorOnce() {
   const targets = await storage.listWatchTargets();
   const activeTargets = targets.filter((target) => target.active !== false);
-  const network = activeTargets.length ? await getNetworkInfo() : null;
+  const proxyUsable = hasUsableProxy();
+
+  if (!proxyUsable && getProxyConfig().configured) {
+    // A malformed secret must not take the whole run down: log the fact
+    // (never the value) and continue with direct attempts.
+    console.warn(JSON.stringify({ type: "proxy-config-invalid", note: "PROXY_URL is set but malformed; using direct routing" }));
+  }
 
   const results = [];
   for (const target of activeTargets) {
-    try {
-      try {
-        results.push(await processTarget(target, network));
-      } catch {
-        await new Promise((resolve) => setTimeout(resolve, 2000));
-        results.push(await processTarget(target, network));
-      }
-    } catch (error) {
-      const checkedAt = new Date().toISOString();
-      const message = error?.message || String(error);
-      results.push(await storage.insertSnapshot({
-        id: crypto.randomUUID(),
-        watchTargetId: target.id,
-        productUrl: target.productUrl,
-        hostname: target.hostname,
-        pageTitle: target.pageTitle,
-        productName: target.productName,
-        selector: target.selector,
-        priceText: null,
-        selectedText: null,
-        currency: target.currency ?? null,
-        price: null,
-        capturedAt: checkedAt,
-        viewport: null,
-        screenshotUrl: null,
-        status: "error",
-        errorMessage: message,
-        changeType: "error",
-        priceKey: null,
-        network,
-      }));
+    const proxyMode = normalizeProxyMode(target.proxyMode);
+    let route = firstRouteForMode(proxyMode);
+    if (route === "proxy" && !proxyUsable) {
+      console.warn(JSON.stringify({ type: "proxy-not-configured", targetId: target.id, proxyMode }));
+      route = "direct";
+    }
 
-      await storage.updateWatchTarget(target.id, {
-        lastCheckedAt: checkedAt,
-        lastStatus: "error",
-      });
+    for (;;) {
+      try {
+        results.push(await processTarget(target, route));
+        break;
+      } catch (error) {
+        const errorKind = classifyError(error);
+        const nextRoute = nextRouteAfterFailure({
+          mode: proxyMode,
+          failedRoute: route,
+          errorKind,
+          proxyUsable,
+        });
+        if (!nextRoute) {
+          const checkedAt = new Date().toISOString();
+          const message = error?.message || String(error);
+          const network = await getNetworkInfo({ route }).catch(() => null);
+          results.push(await storage.insertSnapshot({
+            id: crypto.randomUUID(),
+            watchTargetId: target.id,
+            productUrl: target.productUrl,
+            hostname: target.hostname,
+            pageTitle: target.pageTitle,
+            productName: target.productName,
+            selector: target.selector,
+            priceText: null,
+            selectedText: null,
+            currency: target.currency ?? null,
+            price: null,
+            capturedAt: checkedAt,
+            viewport: null,
+            screenshotUrl: null,
+            status: "error",
+            errorMessage: message,
+            changeType: "error",
+            priceKey: null,
+            network,
+          }));
+
+          await storage.updateWatchTarget(target.id, {
+            lastCheckedAt: checkedAt,
+            lastStatus: "error",
+          });
+          break;
+        }
+
+        console.warn(JSON.stringify({
+          type: "route-retry",
+          targetId: target.id,
+          proxyMode,
+          fromRoute: route,
+          toRoute: nextRoute,
+          errorKind,
+        }));
+        route = nextRoute;
+        await sleep(2000);
+      }
     }
   }
 
