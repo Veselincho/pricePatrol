@@ -42,7 +42,9 @@ Set up your own fork in a few steps:
 
 Optional — only if a site returns `HTTP 403` from GitHub: route it
 through a proxy — a custom `PROXY_URL` secret (default), or the free
-VPNGate tunnel via the `PROXY_PROVIDER` variable — and set the
+VPNGate tunnel by setting the repo variable `PROXY_PROVIDER` to
+`vpngate` or `vpngate-then-custom` (Settings → Secrets and
+variables → Variables → New repository variable) — and set the
 product's mode in its dashboard. See
 [Residential proxy](#residential-proxy-optional) for the step-by-step.
 
