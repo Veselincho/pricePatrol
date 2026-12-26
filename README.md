@@ -15,6 +15,41 @@ There is no local backend server or container to run — GitHub Actions runs
 the price checks on a schedule, and the extension talks directly to the
 GitHub API.
 
+## TL;DR
+
+Set up your own fork in a few steps:
+
+- [ ] **Fork this repository** and open the **Actions** tab in your fork
+  once so GitHub enables workflows there.
+- [ ] In your fork go to **Settings → Actions → General → Workflow
+  permissions** and select **Read and write permissions**.
+- [ ] **Load the extension:** Chrome / Edge / Brave —
+  `chrome://extensions`, Developer mode on, **Load unpacked**, select
+  the `extension/` folder. Firefox — `about:debugging`,
+  **Load Temporary Add-on**, select `extension/manifest.json`.
+- [ ] Open the extension **Settings** and enter: your fork as
+  `owner/repo`, branch `main`, and a fine-grained GitHub PAT scoped
+  to **that fork only** with **Contents: Read and write** and
+  **Actions: Read and write** (Metadata: Read-only is added
+  automatically; [create one](https://github.com/settings/personal-access-tokens/new)).
+  The token stays only in your browser storage.
+- [ ] Open a product page, click the extension icon → **Save current
+  price**, click the price element, confirm/edit the value, currency
+  and product name (required), and save.
+- [ ] Wait for the first **Check prices** run in your fork's Actions tab
+  (saving dispatches it automatically), then open the product from the
+  popup dashboard.
+
+Optional — only if a site returns `HTTP 403` from GitHub: add a
+residential proxy as the `PROXY_URL` Actions secret in your fork and
+set the product's mode in its dashboard. See
+[Residential proxy](#residential-proxy-optional) for the step-by-step.
+
+Never commit tokens, `.env` files, proxy credentials or downloaded
+proxy lists — secrets belong in GitHub Actions secrets, nowhere else.
+
+Everything below is the detailed version of these steps.
+
 ## How it works
 
 1. You open a product page in your browser.
