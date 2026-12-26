@@ -124,6 +124,9 @@ jobs:
           # VPNGate local tunnel (when its setup succeeded) wins; otherwise
           # the longstanding PROXY_URL secret (custom provider) is used.
           PROXY_URL: ${{ steps.vpnproxy.outputs.proxy_url || secrets.PROXY_URL }}
+          # Actual provider for snapshot labeling: vpngate only when the
+          # tunnel setup succeeded and supplied the local proxy URL.
+          PROXY_PROVIDER_USED: ${{ steps.vpnproxy.outputs.proxy_url && 'vpngate' || 'custom' }}
           NODE_ENV: production
         run: npm run check:prices
 

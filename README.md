@@ -274,10 +274,10 @@ downloads blocked (falling back to a full load if the price is not
 found), and a needed screenshot reuses the already-loaded page
 instead of loading it again. "Screenshot on every check" still spends
 extra traffic when enabled. To verify routing, run a check and look
-at the dashboard's
-**Network log**: it shows the route (`direct` / `proxy`) and probed
-exit IP of the latest snapshot, while your provider's dashboard shows
-exact usage.
+at the dashboard's **Network log**: for proxy routes it names the
+provider (`VPNGate volunteer` or `Custom secret`), and every snapshot
+shows its probed exit IP plus, when available, exit country/ISP and
+classification flags. Your provider's dashboard shows exact usage.
 
 **Security rules.**
 

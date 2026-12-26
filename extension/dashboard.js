@@ -596,15 +596,29 @@ function renderTimelineList(rows) {
 function formatNetworkInfo(network) {
   if (!network) return "No network probe recorded for this snapshot.";
   const route = network.route === "tor" ? "Camoufox → Privoxy → Tor"
-    : network.route === "proxy" ? "Configured proxy"
+    : network.route === "proxy"
+      ? (network.provider === "vpngate" ? "Proxy: VPNGate volunteer tunnel"
+        : network.provider === "custom" ? "Proxy: Custom secret provider"
+          : "Proxy: Configured proxy")
       : network.route === "playwright-http" ? "Playwright HTTP-fetch rollback" : "Direct";
-  return [
-    route,
-    `Probe IP: ${network.ip || "unverified"}`,
-    `Tor exit: ${network.isTor === true ? "confirmed" : network.isTor === false ? "no" : "unverified"}`,
-    network.checkedAt ? `Checked: ${formatDateTime(network.checkedAt)}` : null,
-    network.error || null,
-  ].filter(Boolean).join(" · ");
+  const parts = [route, `Probe IP: ${network.ip || "unverified"}`];
+  if (network.route === "tor" || network.isTor === true) {
+    parts.push(`Tor exit: ${network.isTor === true ? "confirmed" : "unverified"}`);
+  }
+  const exit = network.exit && typeof network.exit === "object" ? network.exit : null;
+  if (exit) {
+    const place = [exit.countryCode, exit.isp].filter(Boolean).join(" · ");
+    if (place) parts.push(`Exit: ${place}`);
+    const flags = [];
+    if (exit.proxy === true) flags.push("proxy-flagged");
+    if (exit.hosting === true) flags.push("hosting");
+    if (exit.mobile === true) flags.push("mobile");
+    if (flags.length) parts.push(`Class: ${flags.join(" · ")}`);
+    else if (exit.proxy === false && exit.hosting === false) parts.push("Class: residential-looking");
+  }
+  parts.push(network.checkedAt ? `Checked: ${formatDateTime(network.checkedAt)}` : null);
+  parts.push(network.error || null);
+  return parts.filter(Boolean).join(" · ");
 }
 
 function renderModal(record, index) {

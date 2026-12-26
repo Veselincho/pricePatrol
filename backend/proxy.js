@@ -48,6 +48,24 @@ export function getProxyConfig() {
   return cachedProxyConfig;
 }
 
+// The VPNGate setup step publishes this exact local URL as the proxy
+// server; recognizing it lets snapshots label the provider correctly
+// even when PROXY_PROVIDER_USED was not passed through the environment.
+export const LOCAL_VPN_PROXY_SERVER = "http://10.200.0.2:3128";
+
+// Labels which provider actually supplied the proxy route for display in
+// snapshot network metadata. The workflow sets PROXY_PROVIDER_USED from
+// its setup outcome ("vpngate" when the tunnel came up, else "custom"),
+// so a fallback run is labeled custom, not by intent. Credentials are
+// never part of the label.
+export function resolveProxyProvider(route = "proxy", proxyConfig = getProxyConfig(), env = process.env) {
+  if (torEnabled()) return "tor";
+  if (route !== "proxy" || !proxyConfig?.valid) return null;
+  const used = String(env?.PROXY_PROVIDER_USED ?? "").trim().toLowerCase();
+  if (used === "vpngate" || used === "custom") return used;
+  return proxyConfig.proxy?.server === LOCAL_VPN_PROXY_SERVER ? "vpngate" : "custom";
+}
+
 // Resolves the proxy object for one attempt. Tor (when enabled) always wins
 // and applies to every route; otherwise only the "proxy" route is proxied.
 export function resolveRouteProxy(route) {

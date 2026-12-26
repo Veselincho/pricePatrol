@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { isIP } from "node:net";
 import { createBrowser, torEnabled } from "./create-browser.js";
-import { getProxyConfig, resolveRouteProxy } from "./proxy.js";
+import { getProxyConfig, resolveProxyProvider, resolveRouteProxy } from "./proxy.js";
 
 let browserPromise = null;
 let browserInstance = null;
@@ -152,6 +152,33 @@ export async function closeBrowser() {
 
 const networkInfoCache = new Map();
 
+// Best-effort public classification of the probed exit IP (country, ISP,
+// ASN and ip-api proxy/hosting/mobile flags). Display context only: a
+// flag is not proof of anything, and failures simply omit the field.
+export async function classifyExitIp(ip) {
+  if (!ip) return null;
+  try {
+    const fields = "status,country,countryCode,isp,as,mobile,proxy,hosting,query";
+    const response = await fetch(`http://ip-api.com/json/${encodeURIComponent(ip)}?fields=${fields}`, {
+      signal: typeof AbortSignal?.timeout === "function" ? AbortSignal.timeout(5000) : undefined,
+    });
+    if (!response.ok) return null;
+    const j = await response.json();
+    if (j?.status !== "success") return null;
+    const exit = {};
+    if (typeof j.countryCode === "string" && j.countryCode) exit.countryCode = j.countryCode.slice(0, 8);
+    if (typeof j.country === "string" && j.country) exit.country = j.country.slice(0, 48);
+    if (typeof j.isp === "string" && j.isp) exit.isp = j.isp.slice(0, 64);
+    if (typeof j.as === "string" && j.as) exit.as = j.as.slice(0, 64);
+    for (const key of ["mobile", "proxy", "hosting"]) {
+      if (typeof j[key] === "boolean") exit[key] = j[key];
+    }
+    return Object.keys(exit).length ? exit : null;
+  } catch {
+    return null;
+  }
+}
+
 export async function getNetworkInfo({ route = "direct" } = {}) {
   const cacheKey = torEnabled() ? "tor" : route;
   if (networkInfoCache.has(cacheKey)) return networkInfoCache.get(cacheKey);
@@ -165,6 +192,10 @@ export async function getNetworkInfo({ route = "direct" } = {}) {
     checkedAt: new Date().toISOString(),
     error: null,
   };
+  const provider = network.route === "tor" ? "tor"
+    : network.route === "proxy" ? resolveProxyProvider("proxy") : null;
+  if (provider) network.provider = provider;
+
   if (network.route === "playwright-http") {
     network.error = "Browser IP does not describe the HTTP-fetch rollback path";
     networkInfoCache.set(cacheKey, network);
@@ -188,6 +219,8 @@ export async function getNetworkInfo({ route = "direct" } = {}) {
     }
     network.ip = result.IP;
     network.isTor = result.IsTor;
+    const exitInfo = await classifyExitIp(result.IP).catch(() => null);
+    if (exitInfo) network.exit = exitInfo;
     if (network.route === "tor" && !network.isTor) {
       network.error = "Tor proxy configured, but the IP probe did not confirm a Tor exit";
     }
