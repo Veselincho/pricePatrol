@@ -38,7 +38,7 @@
         <label for="token">GitHub Personal Access Token</label>
         <input id="token" type="password" placeholder="ghp_..." autocomplete="new-password" spellcheck="false" />
         <div class="hint">For fine-grained tokens, grant Contents: read/write and Actions: read/write.</div>
-        <div class="hint">Residential proxy credentials are intentionally <strong>not</strong> collected here. If the price checker should route through a proxy, set the proxy address as the <code>PROXY_URL</code> repository secret in GitHub (Settings → Secrets and variables → Actions) of the repository above. Never paste proxy credentials into this extension or into tracked data files.</div>
+        <div class="hint">Residential proxy credentials are intentionally <strong>not</strong> collected here. If the price checker should route through a proxy, set the proxy address as the <code>PROXY_URL</code> repository secret in GitHub (Settings → Secrets and variables → Actions) of the repository above. Never paste proxy credentials into this extension or into tracked data files. Free alternative: set the repository <em>variable</em> <code>PROXY_PROVIDER</code> to <code>vpngate</code> (or <code>vpngate-then-custom</code> to fall back to the secret) and the workflow creates a volunteer VPN tunnel inside the job instead — slower and less reliable, no account needed. See the README's Residential proxy section.</div>
       </div>
     </div>
 

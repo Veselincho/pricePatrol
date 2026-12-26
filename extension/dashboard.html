@@ -261,7 +261,7 @@
     }
 
     .proxy-mode-select {
-      min-width: 110px;
+      min-width: 210px;
       border-radius: 999px;
       font: inherit;
     }
@@ -778,16 +778,16 @@
         </div>
         <div class="screenshot-setting">
           <div>
-            <div class="section-note" style="margin: 0;">Residential proxy</div>
+            <div class="section-note" style="margin: 0;">Proxy routing</div>
             <div id="proxy-state" class="section-note" role="status" style="margin: 4px 0 0;">Direct first; proxy only if the site blocks direct access.</div>
           </div>
           <select id="proxy-mode" class="toggle-btn proxy-mode-select" aria-label="Proxy mode for this product">
-            <option value="auto">Auto</option>
-            <option value="always">Always</option>
-            <option value="never">Never</option>
+            <option value="auto">Auto — direct first</option>
+            <option value="always">Always — proxy first</option>
+            <option value="never">Never — direct only</option>
           </select>
         </div>
-        <div class="section-note">Proxy credentials are configured once as a GitHub Actions secret in the repository — they are never entered here and never stored in the tracked data.</div>
+        <div class="section-note">The configured proxy comes from the repository settings: a custom <code>PROXY_URL</code> secret, or the optional free VPNGate tunnel (volunteer VPN created inside the Actions job — no account or credentials; slower and less reliable). Credentials are never entered here and never stored in the tracked data.</div>
         <div class="product-actions">
           <button id="run-check" class="toggle-btn" type="button">Run check now</button>
           <button id="delete-product" class="toggle-btn danger-btn" type="button">Delete product</button>

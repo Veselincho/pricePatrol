@@ -40,9 +40,10 @@ Set up your own fork in a few steps:
   (saving dispatches it automatically), then open the product from the
   popup dashboard.
 
-Optional — only if a site returns `HTTP 403` from GitHub: add a
-residential proxy as the `PROXY_URL` Actions secret in your fork and
-set the product's mode in its dashboard. See
+Optional — only if a site returns `HTTP 403` from GitHub: route it
+through a proxy — a custom `PROXY_URL` secret (default), or the free
+VPNGate tunnel via the `PROXY_PROVIDER` variable — and set the
+product's mode in its dashboard. See
 [Residential proxy](#residential-proxy-optional) for the step-by-step.
 
 Never commit tokens, `.env` files, proxy credentials or downloaded
@@ -244,6 +245,26 @@ direct as before.
   datacenter IPs); falls back to direct only if the proxy itself is
   unreachable. Saving this starts a verification check immediately.
 - `Never` — always direct, even if `PROXY_URL` is set.
+
+**Provider (whole repository).** The per-product mode above decides
+*when* the proxy route is used; the provider decides *what* it is.
+Set it once in **Settings → Secrets and variables → Variables**:
+
+- unset or `custom` (default) — use the `PROXY_URL` secret above
+  (any HTTP proxy provider, e.g. a paid residential plan).
+- `vpngate` — free volunteer VPN tunnel created inside the Actions
+  job (isolated network namespace + local proxy). No account, secret
+  or per-GB bill, but slower and less reliable: candidates are
+  preflighted (exit IP must change and the smoke homepage must answer
+  in time), exit country/IP vary between runs, and the volunteer
+  operator can see target domains and timing (HTTPS content stays
+  protected by TLS). Use it only for public HTTPS pages like this
+  checker loads — never for logged-in or sensitive traffic.
+- `vpngate-then-custom` — try the VPNGate setup first; if no
+  candidate passes preflight, fall back to the `PROXY_URL` secret.
+
+Optionally set `VPNGATE_SMOKE_URL` to the homepage used for VPNGate
+candidate preflight (default: `https://www.ozone.bg/`).
 
 **Cost note.** Providers bill per GB, so checks are kept lean: when
 no screenshot is expected, the page loads with image, font and media

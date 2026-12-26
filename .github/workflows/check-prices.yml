@@ -108,12 +108,22 @@ jobs:
           echo "Tor bootstrap timed out after 90s; continuing without Tor."
           sudo cat /var/log/tor/pricepatrol.log || true
 
+      - name: Set up VPNGate tunnel (optional)
+        id: vpnproxy
+        if: vars.PROXY_PROVIDER == 'vpngate' || vars.PROXY_PROVIDER == 'vpngate-then-custom'
+        continue-on-error: true
+        env:
+          VPNGATE_SMOKE_URL: ${{ vars.VPNGATE_SMOKE_URL }}
+        run: bash backend/vpngate-setup.sh
+
       - name: Run price monitor
         working-directory: backend
         env:
           PRICEPATROL_HEADLESS: "true"
           BROWSER_ENGINE: camoufox
-          PROXY_URL: ${{ secrets.PROXY_URL }}
+          # VPNGate local tunnel (when its setup succeeded) wins; otherwise
+          # the longstanding PROXY_URL secret (custom provider) is used.
+          PROXY_URL: ${{ steps.vpnproxy.outputs.proxy_url || secrets.PROXY_URL }}
           NODE_ENV: production
         run: npm run check:prices
 

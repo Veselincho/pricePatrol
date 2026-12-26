@@ -298,8 +298,8 @@ function renderProxyMode(target) {
   const mode = normalizeProxyMode(target?.proxyMode);
   proxyModeEl.value = mode;
   proxyStateEl.textContent = {
-    auto: "Direct first; the configured proxy is used only if the site blocks direct access or cannot be reached.",
-    always: "Every check uses the configured proxy first, falling back to direct only if the proxy itself is unreachable.",
+    auto: "Direct first; the configured proxy (repo secret provider, or VPNGate tunnel if enabled there) is used only if direct is blocked or unreachable.",
+    always: "Every check uses the configured proxy first (secret provider or VPNGate), falling back to direct only if the proxy itself is unreachable.",
     never: "Proxy is never used for this product, even if one is configured for the repository.",
   }[mode];
 }
