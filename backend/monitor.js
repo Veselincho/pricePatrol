@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 import * as cheerio from "cheerio";
 import * as storage from "./storage.js";
-import { captureScreenshot, getNetworkInfo, loadPageHtml } from "./browser.js";
+import { captureScreenshot, captureScreenshotFromPage, getNetworkInfo, loadPageHtml } from "./browser.js";
 import { buildPriceKey, normalizePriceText, toAmountObject, toIsoFileStamp } from "./price.js";
 import {
   classifyError,
@@ -79,13 +79,14 @@ function selectorCandidatesForTarget(target) {
   ].filter(Boolean);
 }
 
-async function fetchTargetSnapshot(target, route = "direct") {
+async function fetchTargetSnapshot(target, route = "direct", { blockImages = false, keepPageForScreenshot = false } = {}) {
   let html;
   let finalUrl;
   let pageTitle = "";
   let bodyText = "";
   let selectorMatched = false;
   let selectorResult = null;
+  let pageSession = null;
   const selectorCandidates = selectorCandidatesForTarget(target);
   const shouldUseBrowserForSelector = isXPathSelector(target.selector);
 
@@ -94,7 +95,10 @@ async function fetchTargetSnapshot(target, route = "direct") {
       url: target.productUrl,
       selectors: selectorCandidates,
       route,
+      blockImages,
+      keepPageForScreenshot,
     });
+    pageSession = selectorResult?.pageSession ?? null;
     ({ html, finalUrl, pageTitle = "", bodyText = "", selectorMatched = false } = selectorResult);
   } else {
     // The plain-fetch rollback path cannot use the browser proxy; route
@@ -131,6 +135,7 @@ async function fetchTargetSnapshot(target, route = "direct") {
     || /verify (?:that )?you are (?:a )?human|checking your browser|unusual traffic from your computer network/i.test($("body").clone().find("script, style").remove().end().text())) {
     const error = new Error(`Anti-bot challenge when loading ${target.productUrl}`);
     error.code = "ANTI_BOT";
+    if (pageSession) await pageSession.close().catch(() => {});
     throw error;
   }
 
@@ -168,6 +173,7 @@ async function fetchTargetSnapshot(target, route = "direct") {
     priceKey,
     price,
     selectorUsed,
+    pageSession,
   };
 }
 
@@ -193,35 +199,86 @@ async function writeChangeScreenshot(target, capturedAt, selector, route = "dire
   return fileName;
 }
 
+async function writeScreenshotFromPage(pageSession, target, capturedAt, selector) {
+  const fileName = createScreenshotName(target.id, capturedAt);
+  const screenshotPath = `${storage.screenshotsDir}/${fileName}`;
+  await captureScreenshotFromPage({
+    page: pageSession.page,
+    screenshotPath,
+    selector,
+  });
+  return fileName;
+}
+
 async function processTarget(target, route = "direct") {
   const checkedAt = new Date().toISOString();
-  const current = await fetchTargetSnapshot(target, route);
-  if (!current.priceText || !current.price) {
-    const error = new Error(`Could not extract a price from ${target.productUrl}`);
-    error.code = "EXTRACT";
-    throw error;
-  }
-
   const hasReference = Boolean(target.lastKnownPriceKey || target.lastKnownPriceText);
   const isBaselineRequested = target.baselineRequested === true;
-  const isFirstSnapshot = isBaselineRequested || !hasReference;
-  const isChanged = hasReference && current.priceKey && current.priceKey !== target.lastKnownPriceKey;
-  // Screenshot only when needed: first baseline or a price change, unless
-  // this product opted into a screenshot on every check.
-  const shouldCapture = isFirstSnapshot || isChanged || target.screenshotOnEveryCheck === true;
-  const status = isFirstSnapshot ? "baseline" : isChanged ? "changed" : "unchanged";
+  let pageSession = null;
+  try {
+    // Load profiles: when no screenshot is expected (product has a
+    // reference price and did not opt into screenshot-on-every-check),
+    // extraction runs with image/font/media downloads blocked — the
+    // price is read from the DOM and those bytes are pure proxy cost.
+    // When a screenshot is expected, load at full fidelity and keep the
+    // page alive so the screenshot reuses it instead of a second load.
+    let expectScreenshot = target.screenshotOnEveryCheck === true || isBaselineRequested || !hasReference;
+    let blockedProfile = !expectScreenshot;
+    let current = await fetchTargetSnapshot(target, route, {
+      blockImages: blockedProfile,
+      keepPageForScreenshot: expectScreenshot,
+    });
+    pageSession = current.pageSession ?? null;
 
-  let snapshot = null;
-  let screenshotUrl = null;
-  if (shouldCapture) {
-    const screenshotName = await writeChangeScreenshot(target, checkedAt, selectorCandidatesForTarget(target), route);
-    screenshotUrl = `/data/screenshots/${screenshotName}`;
-  }
+    if ((!current.priceText || !current.price) && blockedProfile) {
+      // Blocked resources may hide the price (e.g. price rendered as an
+      // image or lazy-loaded media). Retry once at full fidelity before
+      // failing; the wasted blocked load is the cheaper profile.
+      if (pageSession) await pageSession.close().catch(() => {});
+      pageSession = null;
+      blockedProfile = false;
+      expectScreenshot = true;
+      current = await fetchTargetSnapshot(target, route, {
+        blockImages: false,
+        keepPageForScreenshot: true,
+      });
+      pageSession = current.pageSession ?? null;
+    }
 
-  const network = await getNetworkInfo({ route }).catch(() => null);
+    if (!current.priceText || !current.price) {
+      const error = new Error(`Could not extract a price from ${target.productUrl}`);
+      error.code = "EXTRACT";
+      throw error;
+    }
 
-  // Always insert a snapshot row so the dashboard can plot every check.
-  snapshot = await storage.insertSnapshot({
+    const isFirstSnapshot = isBaselineRequested || !hasReference;
+    const isChanged = hasReference && current.priceKey && current.priceKey !== target.lastKnownPriceKey;
+    // Screenshot only when needed: first baseline or a price change, unless
+    // this product opted into a screenshot on every check.
+    const shouldCapture = isFirstSnapshot || isChanged || target.screenshotOnEveryCheck === true;
+    const status = isFirstSnapshot ? "baseline" : isChanged ? "changed" : "unchanged";
+    console.log(JSON.stringify({
+      type: "load-profile",
+      targetId: target.id,
+      route,
+      blockImages: blockedProfile,
+      reusedPageForScreenshot: Boolean(pageSession && shouldCapture),
+      status,
+    }));
+
+    let snapshot = null;
+    let screenshotUrl = null;
+    if (shouldCapture) {
+      const screenshotName = pageSession
+        ? await writeScreenshotFromPage(pageSession, target, checkedAt, selectorCandidatesForTarget(target))
+        : await writeChangeScreenshot(target, checkedAt, selectorCandidatesForTarget(target), route);
+      screenshotUrl = `/data/screenshots/${screenshotName}`;
+    }
+
+    const network = await getNetworkInfo({ route }).catch(() => null);
+
+    // Always insert a snapshot row so the dashboard can plot every check.
+    snapshot = await storage.insertSnapshot({
       id: crypto.randomUUID(),
       watchTargetId: target.id,
       productUrl: target.productUrl,
@@ -243,31 +300,34 @@ async function processTarget(target, route = "direct") {
       network,
     });
 
-  // Keep lastChangedAt only when there is an actual change or baseline.
-  const lastChangedAtValue = (isFirstSnapshot || isChanged) ? checkedAt : target.lastChangedAt ?? null;
+    // Keep lastChangedAt only when there is an actual change or baseline.
+    const lastChangedAtValue = (isFirstSnapshot || isChanged) ? checkedAt : target.lastChangedAt ?? null;
 
-  await storage.updateWatchTarget(target.id, {
-    hostname: current.hostname,
-    pageTitle: current.pageTitle,
-    lastKnownPriceText: current.priceText,
-    lastKnownPriceKey: current.priceKey,
-    lastKnownPriceAmount: current.price?.amount ?? null,
-    lastKnownCurrency: current.price?.currency ?? target.currency ?? null,
-    lastKnownScreenshotUrl: screenshotUrl ?? target.lastKnownScreenshotUrl ?? null,
-    lastCheckedAt: checkedAt,
-    lastChangedAt: lastChangedAtValue,
-    lastStatus: status,
-    active: target.active !== false,
-    baselineRequested: isBaselineRequested ? false : target.baselineRequested ?? false,
-  });
+    await storage.updateWatchTarget(target.id, {
+      hostname: current.hostname,
+      pageTitle: current.pageTitle,
+      lastKnownPriceText: current.priceText,
+      lastKnownPriceKey: current.priceKey,
+      lastKnownPriceAmount: current.price?.amount ?? null,
+      lastKnownCurrency: current.price?.currency ?? target.currency ?? null,
+      lastKnownScreenshotUrl: screenshotUrl ?? target.lastKnownScreenshotUrl ?? null,
+      lastCheckedAt: checkedAt,
+      lastChangedAt: lastChangedAtValue,
+      lastStatus: status,
+      active: target.active !== false,
+      baselineRequested: isBaselineRequested ? false : target.baselineRequested ?? false,
+    });
 
-  return {
-    status,
-    targetId: target.id,
-    changed: isChanged,
-    snapshot,
-    error: null,
-  };
+    return {
+      status,
+      targetId: target.id,
+      changed: isChanged,
+      snapshot,
+      error: null,
+    };
+  } finally {
+    if (pageSession) await pageSession.close().catch(() => {});
+  }
 }
 
 function sleep(ms) {

@@ -211,12 +211,33 @@ async function maybeAcceptConsent(page) {
   return false;
 }
 
-export async function loadPageHtml({ url, selectors = [], timeoutMs = 60000, route = "direct" }) {
+export async function loadPageHtml({
+  url,
+  selectors = [],
+  timeoutMs = 60000,
+  route = "direct",
+  blockImages = false,
+  keepPageForScreenshot = false,
+}) {
   const browser = await ensureBrowser();
   const proxy = resolveRouteProxy(route);
   const context = await browser.newContext({ viewport: normalizeViewport(), ...(proxy ? { proxy } : {}) });
+  let pageSession = null;
   try {
     const page = await context.newPage();
+    if (blockImages) {
+      // Extraction-only profile: the price is read from the DOM, so image,
+      // font and media downloads are pure proxy cost. HTML/CSS/JS still
+      // load normally. Screenshot loads never use this profile.
+      await page.route("**/*", async (requestRoute) => {
+        const type = requestRoute.request().resourceType();
+        if (["image", "font", "media"].includes(type)) {
+          await requestRoute.abort().catch(() => {});
+        } else {
+          await requestRoute.continue().catch(() => {});
+        }
+      });
+    }
     const response = await page.goto(url, { waitUntil: "domcontentloaded", timeout: timeoutMs });
     if (!response || !response.ok()) {
       const error = new Error(`HTTP ${response?.status() ?? "no response"} when loading ${url}`);
@@ -229,8 +250,13 @@ export async function loadPageHtml({ url, selectors = [], timeoutMs = 60000, rou
     const selectorCandidates = Array.isArray(selectors) ? selectors : [selectors];
     let selectorMatch = await firstMatchingSelector(page, selectorCandidates, selectorTimeout);
 
-    await maybeAcceptConsent(page);
-    if (!selectorMatch && selectorCandidates.length) {
+    const consentClicked = await maybeAcceptConsent(page);
+    // A reload only helps when a consent click may have unblocked the
+    // page (or in the full-fidelity profile, kept as the legacy retry).
+    // In the blocked-images profile the monitor falls back to a full
+    // load if extraction fails, so a second blocked load is wasted
+    // traffic.
+    if (!selectorMatch && selectorCandidates.length && (consentClicked || !blockImages)) {
       await page.reload({ waitUntil: "domcontentloaded", timeout: timeoutMs }).catch(() => {});
       await maybeAcceptConsent(page);
       selectorMatch = await firstMatchingSelector(page, selectorCandidates, selectorTimeout);
@@ -261,7 +287,7 @@ export async function loadPageHtml({ url, selectors = [], timeoutMs = 60000, rou
       }
     }
 
-    return {
+    const result = {
       html,
       finalUrl,
       pageTitle,
@@ -269,9 +295,23 @@ export async function loadPageHtml({ url, selectors = [], timeoutMs = 60000, rou
       selectorMatched: Boolean(selectorUsed),
       selectedText,
       selectorUsed,
+      pageSession: null,
     };
+    if (keepPageForScreenshot) {
+      // Ownership of the open page/context transfers to the caller, which
+      // must close it (see close() on the session). This lets the monitor
+      // capture the screenshot from the already-loaded page instead of
+      // paying for a second full load in a fresh context.
+      pageSession = {
+        page,
+        context,
+        close: async () => { await context.close().catch(() => {}); },
+      };
+      result.pageSession = pageSession;
+    }
+    return result;
   } finally {
-    await context.close().catch(() => {});
+    if (!pageSession) await context.close().catch(() => {});
   }
 }
 
@@ -292,20 +332,33 @@ export async function captureScreenshot({
   try {
     console.log(`Firefox screenshot: ${url}`);
     await page.goto(url, { waitUntil: "domcontentloaded", timeout: timeoutMs });
-    await page.waitForLoadState("networkidle", { timeout: Math.min(timeoutMs, 15000) }).catch(() => {});
-
-    const selectorCandidates = Array.isArray(selector) ? selector : [selector];
-    for (const candidate of selectorCandidates) {
-      const locator = selectorToLocator(candidate);
-      if (!locator) continue;
-      const visible = await page.locator(locator).first().waitFor({ state: "visible", timeout: Math.min(timeoutMs, 15000) }).then(() => true).catch(() => false);
-      if (visible) break;
-    }
-
-    await page.screenshot({ path: screenshotPath, fullPage: true });
-    return screenshotPath;
+    return await screenshotLoadedPage(page, { screenshotPath, selector, timeoutMs });
   } finally {
     await page.close().catch(() => {});
     await context.close().catch(() => {});
   }
+}
+
+async function screenshotLoadedPage(page, { screenshotPath, selector = null, timeoutMs = 60000 }) {
+  await page.waitForLoadState("networkidle", { timeout: Math.min(timeoutMs, 15000) }).catch(() => {});
+  await maybeAcceptConsent(page);
+
+  const selectorCandidates = Array.isArray(selector) ? selector : [selector];
+  for (const candidate of selectorCandidates) {
+    const locator = selectorToLocator(candidate);
+    if (!locator) continue;
+    const visible = await page.locator(locator).first().waitFor({ state: "visible", timeout: Math.min(timeoutMs, 15000) }).then(() => true).catch(() => false);
+    if (visible) break;
+  }
+
+  await page.screenshot({ path: screenshotPath, fullPage: true });
+  return screenshotPath;
+}
+
+// Captures a screenshot from a page already loaded by loadPageHtml (its
+// session stays owned by the caller, who closes it). Reuses the warm
+// page/context instead of paying for a second full load.
+export async function captureScreenshotFromPage({ page, screenshotPath, selector = null, timeoutMs = 60000 }) {
+  await ensureDir(screenshotPath);
+  return screenshotLoadedPage(page, { screenshotPath, selector, timeoutMs });
 }

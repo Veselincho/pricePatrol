@@ -245,10 +245,13 @@ direct as before.
   unreachable. Saving this starts a verification check immediately.
 - `Never` — always direct, even if `PROXY_URL` is set.
 
-**Cost note.** Providers bill per GB. One check downloads the product
-page once, plus a second load when a screenshot is captured — so
-"Screenshot on every check" also spends proxy traffic when enabled.
-To verify routing, run a check and look at the dashboard's
+**Cost note.** Providers bill per GB, so checks are kept lean: when
+no screenshot is expected, the page loads with image, font and media
+downloads blocked (falling back to a full load if the price is not
+found), and a needed screenshot reuses the already-loaded page
+instead of loading it again. "Screenshot on every check" still spends
+extra traffic when enabled. To verify routing, run a check and look
+at the dashboard's
 **Network log**: it shows the route (`direct` / `proxy`) and probed
 exit IP of the latest snapshot, while your provider's dashboard shows
 exact usage.
