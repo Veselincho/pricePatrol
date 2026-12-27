@@ -108,9 +108,13 @@ jobs:
           echo "Tor bootstrap timed out after 90s; continuing without Tor."
           sudo cat /var/log/tor/pricepatrol.log || true
 
+      # VPNGate is the default provider: it runs unless the repository
+      # variable PROXY_PROVIDER is explicitly set to 'custom' (secret-only
+      # routing). Unset (plain fork, nothing configured) therefore tries
+      # the free tunnel first and falls back to the PROXY_URL secret below.
       - name: Set up VPNGate tunnel (optional)
         id: vpnproxy
-        if: vars.PROXY_PROVIDER == 'vpngate' || vars.PROXY_PROVIDER == 'vpngate-then-custom'
+        if: vars.PROXY_PROVIDER != 'custom'
         continue-on-error: true
         env:
           VPNGATE_SMOKE_URL: ${{ vars.VPNGATE_SMOKE_URL }}

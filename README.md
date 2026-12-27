@@ -41,11 +41,11 @@ Set up your own fork in a few steps:
   popup dashboard.
 
 Optional — only if a site returns `HTTP 403` from GitHub: route it
-through a proxy — a custom `PROXY_URL` secret (default), or the free
-VPNGate tunnel by setting the repo variable `PROXY_PROVIDER` to
-`vpngate` or `vpngate-then-custom` (Settings → Secrets and
-variables → Variables → New repository variable) — and set the
-product's mode in its dashboard. See
+through a proxy. Nothing to set for the free route: the workflow
+tries a VPNGate volunteer tunnel by default and falls back to a
+custom `PROXY_URL` secret when one is configured (set the repo
+variable `PROXY_PROVIDER` to `custom` only to turn VPNGate off).
+Then set the product's mode in its dashboard. See
 [Residential proxy](#residential-proxy-optional) for the step-by-step.
 
 Never commit tokens, `.env` files, proxy credentials or downloaded
@@ -216,6 +216,11 @@ Use this only for sites that block GitHub-hosted runners (repeated
 in your own browser). Products that work direct keep working direct —
 the proxy is a per-check fallback, not a replacement backend.
 
+**0) Or just use the free default.** VPNGate is tried by default
+with nothing configured (see **Provider** below), so the paid
+steps below are optional — they add a `PROXY_URL` secret the
+workflow falls back to when no VPNGate candidate passes.
+
 **1) Get a residential proxy.** Any provider works; choose a
 **sticky-session HTTP** plan (not datacenter, not rotating-per-request)
 with a country close to the shop you track — for Bulgarian stores, for
@@ -234,8 +239,8 @@ New repository secret** and create:
 
 Secrets are per-repository: forking or updating this template's code
 does not copy them, and there is no proxy field in the extension
-settings on purpose. With no `PROXY_URL` secret set, checks simply run
-direct as before.
+settings on purpose. With no secret set, the free VPNGate
+default above is the only proxy route.
 
 **3) Pick a mode per product.** Open the product dashboard →
 **Quick actions → Residential proxy**:
@@ -250,11 +255,13 @@ direct as before.
 
 **Provider (whole repository).** The per-product mode above decides
 *when* the proxy route is used; the provider decides *what* it is.
-Set it once in **Settings → Secrets and variables → Variables**:
+You do not have to set it at all. If you want to change it, set it
+once in **Settings → Secrets and variables → Variables**:
 
-- unset or `custom` (default) — use the `PROXY_URL` secret above
-  (any HTTP proxy provider, e.g. a paid residential plan).
-- `vpngate` — free volunteer VPN tunnel created inside the Actions
+- unset, `vpngate` or `vpngate-then-custom` (default) — try the
+  free VPNGate setup first; if no candidate passes preflight,
+  fall back to the `PROXY_URL` secret above when one is configured.
+  VPNGate is a free volunteer VPN tunnel created inside the Actions
   job (isolated network namespace + local proxy). No account, secret
   or per-GB bill, but slower and less reliable: candidates are
   preflighted (exit IP must change and a Camoufox browser load of a
@@ -263,8 +270,9 @@ Set it once in **Settings → Secrets and variables → Variables**:
   operator can see target domains and timing (HTTPS content stays
   protected by TLS). Use it only for public HTTPS pages like this
   checker loads — never for logged-in or sensitive traffic.
-- `vpngate-then-custom` — try the VPNGate setup first; if no
-  candidate passes preflight, fall back to the `PROXY_URL` secret.
+- `custom` — skip VPNGate entirely and use only the `PROXY_URL`
+  secret above (any HTTP proxy provider, e.g. a paid residential
+  plan).
 
 By default the preflight smoke list is derived from your tracked
 products that currently need the proxy; set `VPNGATE_SMOKE_URL` to
