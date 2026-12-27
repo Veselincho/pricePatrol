@@ -8,11 +8,16 @@
 # http://10.200.0.2:3128 (written to $GITHUB_OUTPUT as proxy_url).
 #
 # Tries up to VPNGATE_MAX_TRIES candidates (default 4). A candidate is
-# accepted only when the tunnel completes, the exit IP changes, and a
-# smoke request to VPNGATE_SMOKE_URL (default https://www.ozone.bg/)
-# returns HTTP 200 within 10 seconds. Exits non-zero when no candidate
-# passes; the workflow step is continue-on-error and the monitor then
-# falls back to the PROXY_URL secret when one is configured.
+# accepted only when the tunnel completes and the exit IP changes;
+# when tracked products currently need the proxy route (latest error
+# or Always mode), at least one of their homepages must also produce
+# any HTTP response through the tunnel within 15 seconds. The smoke
+# status itself is only a diagnostic: a curl 403/511 does not predict
+# the Camoufox result, so the monitor remains the per-product judge.
+# VPNGATE_SMOKE_URL overrides that smoke list with a single URL.
+# Exits non-zero when no candidate passes; the workflow step is
+# continue-on-error and the monitor then falls back to the PROXY_URL
+# secret when one is configured.
 set -u
 
 NS_NAME=vpnproxy
@@ -21,7 +26,8 @@ NS_IF=vpns
 HOST_IP=10.200.0.1
 NS_IP=10.200.0.2
 WORK=/tmp/vpngate-setup
-SMOKE_URL="${VPNGATE_SMOKE_URL:-https://www.ozone.bg/}"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_ROOT="$(dirname "$SCRIPT_DIR")"
 MAX_TRIES="${VPNGATE_MAX_TRIES:-4}"
 UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:133.0) Gecko/20100101 Firefox/133.0"
 
@@ -187,6 +193,21 @@ dump_logs() {
   sed 's/^/[tinyproxy-start] /' "$WORK/tinyproxy-start.log" 2>/dev/null || true
 }
 
+# Smoke list: explicit override, else homepages of tracked products
+# that currently need the proxy (see select-smoke-hosts.py). Empty
+# means generic tunnel health only.
+if [ -n "${VPNGATE_SMOKE_URL:-}" ]; then
+  printf '%s\n' "$VPNGATE_SMOKE_URL" > "$WORK/smoke-hosts.txt"
+  log "smoke override: $VPNGATE_SMOKE_URL"
+else
+  python3 "$SCRIPT_DIR/select-smoke-hosts.py" "$REPO_ROOT/data/prices.json" "$WORK/smoke-hosts.txt" || : > "$WORK/smoke-hosts.txt"
+  if [ -s "$WORK/smoke-hosts.txt" ]; then
+    log "smoke hosts: $(tr '\n' ' ' < "$WORK/smoke-hosts.txt")"
+  else
+    log "smoke hosts: none (generic tunnel check only)"
+  fi
+fi
+
 CAND_COUNT=$(python3 -c "import json;print(len(json.load(open('$WORK/manifest.json'))))")
 [ "$CAND_COUNT" -gt 0 ] || { log "no candidates"; exit 1; }
 TRIES=$MAX_TRIES
@@ -224,22 +245,35 @@ for i in $(seq 0 $((TRIES - 1))); do
   CLASS_LINE=$(curl -s --max-time 10 "http://ip-api.com/json/$EXIT_IP?fields=status,countryCode,isp,as,mobile,proxy,hosting,query" || true)
   log "tunnel OK exit=$EXIT_IP class=$CLASS_LINE"
 
-  SMOKE=$(curl -sL --max-time 20 --connect-timeout 6 -A "$UA" -x "http://$NS_IP:3128" -o /dev/null -w "%{http_code}:%{time_total}" "$SMOKE_URL" 2>/dev/null || true)
-  SMOKE_CODE=$(echo "$SMOKE" | cut -d: -f1)
-  SMOKE_TIME=$(echo "$SMOKE" | cut -d: -f2)
-  log "smoke $SMOKE_URL -> code=$SMOKE_CODE time=${SMOKE_TIME}s"
-
-  if [ "$SMOKE_CODE" = "200" ] && awk "BEGIN{exit !($SMOKE_TIME <= 15)}" 2>/dev/null; then
-    log "ready proxy=http://$NS_IP:3128 exit=$EXIT_IP"
-    if [ -n "${GITHUB_OUTPUT:-}" ]; then
-      echo "proxy_url=http://$NS_IP:3128" >> "$GITHUB_OUTPUT"
+  # Site smoke: reachability evidence only. Any HTTP response within
+  # the time budget counts; status codes from curl do not predict the
+  # Camoufox outcome (sites answer curl and browsers differently), so
+  # a fast 403/511 must not reject an otherwise working tunnel.
+  SMOKE_OK=0
+  if [ -s "$WORK/smoke-hosts.txt" ]; then
+    while IFS= read -r SMOKE_URL_ONE || [ -n "$SMOKE_URL_ONE" ]; do
+      [ -n "$SMOKE_URL_ONE" ] || continue
+      SMOKE=$(curl -sL --max-time 20 --connect-timeout 6 -A "$UA" -x "http://$NS_IP:3128" -o /dev/null -w "%{http_code}:%{time_total}" "$SMOKE_URL_ONE" 2>/dev/null || true)
+      SMOKE_CODE=$(echo "$SMOKE" | cut -d: -f1)
+      SMOKE_TIME=$(echo "$SMOKE" | cut -d: -f2)
+      log "smoke $SMOKE_URL_ONE -> code=$SMOKE_CODE time=${SMOKE_TIME}s"
+      if [ -n "$SMOKE_CODE" ] && [ "$SMOKE_CODE" != "000" ] && awk "BEGIN{exit !($SMOKE_TIME <= 15)}" 2>/dev/null; then
+        SMOKE_OK=1
+      fi
+    done < "$WORK/smoke-hosts.txt"
+    if [ "$SMOKE_OK" != "1" ]; then
+      log "candidate rejected: no relevant site reachable through tunnel"
+      dump_logs
+      cleanup_ns
+      continue
     fi
-    exit 0
   fi
 
-  log "candidate rejected by smoke test"
-  dump_logs
-  cleanup_ns
+  log "ready proxy=http://$NS_IP:3128 exit=$EXIT_IP"
+  if [ -n "${GITHUB_OUTPUT:-}" ]; then
+    echo "proxy_url=http://$NS_IP:3128" >> "$GITHUB_OUTPUT"
+  fi
+  exit 0
 done
 
 log "all candidates failed"
