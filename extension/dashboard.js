@@ -194,6 +194,7 @@ function normalizeRecords(snapshots) {
       amount,
       deltaAmount,
       deltaPercent,
+      isFirstReference: amount !== null && previousNumeric === null,
       hasScreenshot,
       screenshotUrl,
       inactiveReason,
@@ -540,7 +541,7 @@ function showTooltip(record, marker, svg, event) {
     <div class="tooltip-title">${escapeHtml(formatDateTime(record.capturedAt))}</div>
     <div class="tooltip-price">${escapeHtml(formatPriceValue(record.amount, record.price?.currency ?? record.currency ?? ""))}</div>
     <div class="tooltip-meta">
-      ${record.deltaAmount === null ? "First reference" : `Change: ${escapeHtml(formatDelta(record.deltaAmount, record.deltaPercent))}`}<br />
+      ${record.isFirstReference ? "First reference" : `Change: ${escapeHtml(formatDelta(record.deltaAmount, record.deltaPercent))}`}<br />
       Status: ${escapeHtml(record.status || "reference")}
     </div>
     <div class="tooltip-status">${escapeHtml(statusLabel)}</div>
@@ -570,7 +571,7 @@ function renderTimelineList(rows) {
   timelineListEl.innerHTML = rows.map((record, index) => {
     const kind = record.kind;
     const statusClass = kind === "increase" ? "changed" : kind === "decrease" ? "good" : kind === "error" ? "error" : kind === "baseline" ? "baseline" : "unchanged";
-    const deltaText = record.deltaAmount === null ? "First reference" : formatDelta(record.deltaAmount, record.deltaPercent);
+    const deltaText = record.isFirstReference ? "First reference" : formatDelta(record.deltaAmount, record.deltaPercent);
     const subtitle = record.inactiveReason || "Click to open the screenshot lightbox.";
     const inactiveClass = record.hasScreenshot ? "" : "is-inactive";
     return `
@@ -638,7 +639,7 @@ function renderModal(record, index) {
   modalMetaEl.innerHTML = [
     `Captured at: ${escapeHtml(formatDateTime(record.capturedAt))}`,
     `Status: ${escapeHtml(record.status || "reference")}`,
-    record.deltaAmount === null ? "First reference" : `Change: ${escapeHtml(formatDelta(record.deltaAmount, record.deltaPercent))}`,
+    record.isFirstReference ? "First reference" : `Change: ${escapeHtml(formatDelta(record.deltaAmount, record.deltaPercent))}`,
     `Selector: ${escapeHtml(record.selector || "—")}`,
     `Network: ${escapeHtml(formatNetworkInfo(record.network))}`,
     record.inactiveReason ? `Note: ${escapeHtml(record.inactiveReason)}` : null,
