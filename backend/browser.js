@@ -271,7 +271,11 @@ export async function loadPageHtml({
         }
       });
     }
-    const response = await page.goto(url, { waitUntil: "domcontentloaded", timeout: timeoutMs });
+    // Extraction waits for "commit", not "domcontentloaded": slow
+    // deferred subresources on sluggish tunnels can delay the latter
+    // long past the point where the price element is already in the
+    // DOM. The selector wait below is the real readiness gate.
+    const response = await page.goto(url, { waitUntil: "commit", timeout: timeoutMs });
     if (!response || !response.ok()) {
       const error = new Error(`HTTP ${response?.status() ?? "no response"} when loading ${url}`);
       error.code = "HTTP_ERROR";
@@ -290,7 +294,7 @@ export async function loadPageHtml({
     // load if extraction fails, so a second blocked load is wasted
     // traffic.
     if (!selectorMatch && selectorCandidates.length && (consentClicked || !blockImages)) {
-      await page.reload({ waitUntil: "domcontentloaded", timeout: timeoutMs }).catch(() => {});
+      await page.reload({ waitUntil: "commit", timeout: timeoutMs }).catch(() => {});
       await maybeAcceptConsent(page);
       selectorMatch = await firstMatchingSelector(page, selectorCandidates, selectorTimeout);
     }
