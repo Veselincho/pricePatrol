@@ -10,14 +10,13 @@
 # Tries up to VPNGATE_MAX_TRIES candidates (default 4). A candidate is
 # accepted only when the tunnel completes and the exit IP changes;
 # when tracked products currently need the proxy route (latest error
-# or Always mode), at least one of their homepages must also produce
-# any HTTP response through the tunnel within 15 seconds. The smoke
-# status itself is only a diagnostic: a curl 403/511 does not predict
-# the Camoufox result, so the monitor remains the per-product judge.
-# VPNGATE_SMOKE_URL overrides that smoke list with a single URL.
-# Exits non-zero when no candidate passes; the workflow step is
-# continue-on-error and the monitor then falls back to the PROXY_URL
-# secret when one is configured.
+# or Always mode), a Camoufox browser load of at least one of their
+# homepages must also succeed through the tunnel (curl status codes
+# do not predict the browser result, so the smoke itself uses the
+# browser). VPNGATE_SMOKE_URL overrides that smoke list with a
+# single URL. Exits non-zero when no candidate passes; the workflow
+# step is continue-on-error and the monitor then falls back to the
+# PROXY_URL secret when one is configured.
 set -u
 
 NS_NAME=vpnproxy
@@ -245,24 +244,15 @@ for i in $(seq 0 $((TRIES - 1))); do
   CLASS_LINE=$(curl -s --max-time 10 "http://ip-api.com/json/$EXIT_IP?fields=status,countryCode,isp,as,mobile,proxy,hosting,query" || true)
   log "tunnel OK exit=$EXIT_IP class=$CLASS_LINE"
 
-  # Site smoke: reachability evidence only. Any HTTP response within
-  # the time budget counts; status codes from curl do not predict the
-  # Camoufox outcome (sites answer curl and browsers differently), so
-  # a fast 403/511 must not reject an otherwise working tunnel.
-  SMOKE_OK=0
+  # Site smoke with the real browser: curl statuses do not predict
+  # the Camoufox result (e.g. eMAG answers curl with 511 while the
+  # browser passes), so candidates are filtered by an actual page
+  # load through the local proxy. The monitor still judges each
+  # product page itself.
   if [ -s "$WORK/smoke-hosts.txt" ]; then
-    while IFS= read -r SMOKE_URL_ONE || [ -n "$SMOKE_URL_ONE" ]; do
-      [ -n "$SMOKE_URL_ONE" ] || continue
-      SMOKE=$(curl -sL --max-time 20 --connect-timeout 6 -A "$UA" -x "http://$NS_IP:3128" -o /dev/null -w "%{http_code}:%{time_total}" "$SMOKE_URL_ONE" 2>/dev/null || true)
-      SMOKE_CODE=$(echo "$SMOKE" | cut -d: -f1)
-      SMOKE_TIME=$(echo "$SMOKE" | cut -d: -f2)
-      log "smoke $SMOKE_URL_ONE -> code=$SMOKE_CODE time=${SMOKE_TIME}s"
-      if [ -n "$SMOKE_CODE" ] && [ "$SMOKE_CODE" != "000" ] && awk "BEGIN{exit !($SMOKE_TIME <= 15)}" 2>/dev/null; then
-        SMOKE_OK=1
-      fi
-    done < "$WORK/smoke-hosts.txt"
-    if [ "$SMOKE_OK" != "1" ]; then
-      log "candidate rejected: no relevant site reachable through tunnel"
+    log "browser smoke: $(tr '\n' ' ' < "$WORK/smoke-hosts.txt")"
+    if ! PROXY_URL="http://$NS_IP:3128" BROWSER_ENGINE=camoufox node "$SCRIPT_DIR/vpngate-browser-smoke.js" "$WORK/smoke-hosts.txt" 25000; then
+      log "candidate rejected by browser smoke"
       dump_logs
       cleanup_ns
       continue

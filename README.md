@@ -257,16 +257,18 @@ Set it once in **Settings → Secrets and variables → Variables**:
 - `vpngate` — free volunteer VPN tunnel created inside the Actions
   job (isolated network namespace + local proxy). No account, secret
   or per-GB bill, but slower and less reliable: candidates are
-  preflighted (exit IP must change and the smoke homepage must answer
-  in time), exit country/IP vary between runs, and the volunteer
+  preflighted (exit IP must change and a Camoufox browser load of a
+  currently blocked shop homepage must succeed when such products
+  exist), exit country/IP vary between runs, and the volunteer
   operator can see target domains and timing (HTTPS content stays
   protected by TLS). Use it only for public HTTPS pages like this
   checker loads — never for logged-in or sensitive traffic.
 - `vpngate-then-custom` — try the VPNGate setup first; if no
   candidate passes preflight, fall back to the `PROXY_URL` secret.
 
-Optionally set `VPNGATE_SMOKE_URL` to the homepage used for VPNGate
-candidate preflight (default: `https://www.ozone.bg/`).
+By default the preflight smoke list is derived from your tracked
+products that currently need the proxy; set `VPNGATE_SMOKE_URL` to
+override it with a single homepage.
 
 **Cost note.** Providers bill per GB, so checks are kept lean: when
 no screenshot is expected, the page loads with image, font and media
