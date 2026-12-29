@@ -39,9 +39,12 @@ Set up your own copy in a few steps:
   use git, `git clone` your copy instead.)
 - [ ] **Load the extension from the unzipped folder:** Chrome / Edge /
   Brave — `chrome://extensions`, Developer mode on, **Load unpacked**,
-  select the `extension/` folder **inside the unzipped copy**. Firefox —
-  `about:debugging`, **Load Temporary Add-on**, select the
-  `extension/manifest.json` file inside it.
+  open the `extension/` folder **inside the unzipped copy** and click
+  **Select Folder**. That is all: the folder picker shows folders only,
+  so not seeing `manifest.json` is normal — Chrome reads it from the
+  folder you select. Firefox is different: `about:debugging`,
+  **Load Temporary Add-on**, select the `extension/manifest.json` file
+  inside it.
 - [ ] Open the extension **Settings** and enter: your copy as
   `owner/repo`, branch `main`, and a fine-grained GitHub PAT scoped
   to **that repository only** with **Contents: Read and write** and
@@ -138,7 +141,10 @@ Then load the `extension/` folder inside it as an unpacked extension:
 
 - **Chrome / Edge / Brave** — open `chrome://extensions` (or
   `edge://extensions`), enable **Developer mode**, click **Load unpacked**,
-  and select the `extension/` folder inside your unzipped copy.
+  open the `extension/` folder inside your unzipped copy, and click
+  **Select Folder**. You pick the folder, not a file: the picker shows
+  folders only, so `manifest.json` staying invisible is normal — Chrome
+  reads it automatically from the folder you select.
 - **Firefox** — open `about:debugging#/runtime/this-firefox`, click
   **Load Temporary Add-on**, and select the `extension/manifest.json`
   file inside your unzipped copy. Temporary add-ons disappear when
