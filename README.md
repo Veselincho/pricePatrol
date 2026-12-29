@@ -24,8 +24,14 @@ Set up your own copy in a few steps:
   should not be public (a plain fork is always public), or fork the
   repository if you do not mind that. Then open the **Actions** tab in
   your copy once so GitHub enables workflows there.
-- [ ] In your copy go to **Settings → Actions → General → Workflow
-  permissions** and select **Read and write permissions**.
+- [ ] **Allow the workflow to write back:** in your copy click
+  **Settings** (top-right tab of the repository page), then **Actions**
+  in the left sidebar, then the **General** tab at the top of that page
+  (not the repository's own General settings). Scroll to **Workflow
+  permissions**, select **Read and write permissions**, and click
+  **Save**. Shortcut: open
+  `https://github.com/OWNER/REPO/settings/actions` with your own
+  owner/repo filled in — that lands directly on the right tab.
 - [ ] **Download your copy to your computer:** on your repository page
   click the green **Code** button → **Download ZIP**, then unzip it
   somewhere permanent (e.g. `Documents/pricePatrol`). Keep that folder —
@@ -40,8 +46,15 @@ Set up your own copy in a few steps:
   `owner/repo`, branch `main`, and a fine-grained GitHub PAT scoped
   to **that repository only** with **Contents: Read and write** and
   **Actions: Read and write** (Metadata: Read-only is added
-  automatically; [create one](https://github.com/settings/personal-access-tokens/new)).
-  The token stays only in your browser storage.
+  automatically).
+  Creating it, step by step: open [New personal access token](https://github.com/settings/personal-access-tokens/new)
+  while logged in as the account that owns your copy; set **Repository
+  access** to **Only select repositories** and tick your copy (and pick
+  an expiration you will remember to renew); under **Permissions →
+  Repository permissions** set **Contents** and **Actions** to **Read
+  and write**; click **Generate token** at the bottom and copy the
+  token immediately — GitHub shows it only once. Paste it into the
+  extension's token field. The token stays only in your browser storage.
 - [ ] Open a product page, click the extension icon → **Save current
   price**, click the price element, confirm/edit the value, currency
   and product name (required), and save.
@@ -91,10 +104,16 @@ file, so it should not be used for images.
 
 In your copy, open the **Actions** tab once to enable workflows, then:
 
-1. Go to **Settings**
-2. Open **Actions** → **General**
-3. Under **Workflow permissions**, select **Read and write permissions**
-4. Save the setting
+1. At the top of your repository page, click **Settings**.
+2. In the left sidebar, click **Actions** (under the "Code and
+   automation" heading, if shown).
+3. At the top of the Actions settings page, click the **General** tab.
+   This is the Actions **General** tab — not the repository's own
+   General settings page. Shortcut: open
+   `https://github.com/OWNER/REPO/settings/actions` with your own
+   owner/repo filled in; that lands directly on this tab.
+4. Scroll down to **Workflow permissions**, select **Read and write
+   permissions**, and click **Save**.
 
 The workflow itself also declares:
 
@@ -130,11 +149,18 @@ Then open **Settings** inside the extension and enter:
 - GitHub repository in `owner/repo` format, for example `you/pricePatrol`
   (your copy from the TL;DR step above)
 - the branch name if your default branch is not `main`
-- a GitHub Personal Access Token with access to that repository. A
-  fine-grained token works: **Contents: Read and write** and
-  **Actions: Read and write** (Metadata: Read-only is added automatically).
-  Create one at
-  <https://github.com/settings/personal-access-tokens/new>.
+- a GitHub Personal Access Token with access to that repository. Create
+  a fine-grained one while logged in as the account that owns your copy:
+
+  1. Open <https://github.com/settings/personal-access-tokens/new>.
+  2. **Repository access:** choose **Only select repositories** and tick
+     your copy. Pick an expiration period you will remember to renew.
+  3. **Permissions → Repository permissions:** set **Contents** to
+     **Read and write** and **Actions** to **Read and write**.
+     (Metadata: Read-only is added automatically.)
+  4. Click **Generate token** at the bottom and copy the token right
+     away — it is shown only once. Paste it into the extension's token
+     field, then save the extension settings.
 
 The token is stored only in the extension's local browser storage. Never
 commit tokens, `.env` files or proxy credentials to the repository.
