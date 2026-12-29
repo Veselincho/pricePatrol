@@ -17,26 +17,29 @@ GitHub API.
 
 ## TL;DR
 
-Set up your own fork in a few steps:
+Set up your own copy in a few steps:
 
-- [ ] **Fork this repository** and open the **Actions** tab in your fork
-  once so GitHub enables workflows there.
-- [ ] In your fork go to **Settings → Actions → General → Workflow
+- [ ] **Create your own copy** — click **Use this template → Create a new
+  repository** above and choose **Private** if your tracked items
+  should not be public (a plain fork is always public), or fork the
+  repository if you do not mind that. Then open the **Actions** tab in
+  your copy once so GitHub enables workflows there.
+- [ ] In your copy go to **Settings → Actions → General → Workflow
   permissions** and select **Read and write permissions**.
 - [ ] **Load the extension:** Chrome / Edge / Brave —
   `chrome://extensions`, Developer mode on, **Load unpacked**, select
   the `extension/` folder. Firefox — `about:debugging`,
   **Load Temporary Add-on**, select `extension/manifest.json`.
-- [ ] Open the extension **Settings** and enter: your fork as
+- [ ] Open the extension **Settings** and enter: your copy as
   `owner/repo`, branch `main`, and a fine-grained GitHub PAT scoped
-  to **that fork only** with **Contents: Read and write** and
+  to **that repository only** with **Contents: Read and write** and
   **Actions: Read and write** (Metadata: Read-only is added
   automatically; [create one](https://github.com/settings/personal-access-tokens/new)).
   The token stays only in your browser storage.
 - [ ] Open a product page, click the extension icon → **Save current
   price**, click the price element, confirm/edit the value, currency
   and product name (required), and save.
-- [ ] Wait for the first **Check prices** run in your fork's Actions tab
+- [ ] Wait for the first **Check prices** run in your copy's Actions tab
   (saving dispatches it automatically), then open the product from the
   popup dashboard.
 
@@ -76,11 +79,11 @@ Screenshots are stored as repo-relative paths and loaded through GitHub's
 media URL (LFS objects). The raw URL only serves the small LFS pointer
 file, so it should not be used for images.
 
-## Use your own fork
+## Use your own copy
 
 ### 1) Enable GitHub Actions and write permission
 
-In your fork, open the **Actions** tab once to enable workflows, then:
+In your copy, open the **Actions** tab once to enable workflows, then:
 
 1. Go to **Settings**
 2. Open **Actions** → **General**
@@ -110,7 +113,7 @@ Load the `extension/` folder as an unpacked extension:
 Then open **Settings** inside the extension and enter:
 
 - GitHub repository in `owner/repo` format, for example `you/pricePatrol`
-  (your fork)
+  (your copy from the TL;DR step above)
 - the branch name if your default branch is not `main`
 - a GitHub Personal Access Token with access to that repository. A
   fine-grained token works: **Contents: Read and write** and
@@ -137,7 +140,8 @@ commit tokens, `.env` files or proxy credentials to the repository.
   Optionally, paste a `page.locator('...')` copied from SelectorsHub in the
   editor's Advanced / Manual section — CSS stays plain, XPath is stored as
   `xpath=...`, and the selector is validated to match exactly one element.
-  This is the most stable way to target a price.
+  This is the most stable way to target a price. Pressing Esc or
+  clicking outside the editor panel closes it without saving.
 - Optionally tick "Screenshot on every check" if you want a capture even
   when the price is unchanged.
 - The item is stored in your repository and the workflow is dispatched.
@@ -147,17 +151,20 @@ commit tokens, `.env` files or proxy credentials to the repository.
 - In the extension popup, use the search box to filter the product
   list, then click a product row to open its dashboard.
 - The dashboard opens with price history, reference days, and screenshot
-  links.
+  links. The timeline list initially shows the latest 50 records — use
+  **Show all** for the full list.
 - To change "Screenshot on every check" after saving, use the 📷 button
   on the product row in the popup or the toggle on the dashboard.
   Turning it on starts a check immediately.
 - The popup shows the last price change at a glance. Dashboard stats
   include overall change, lowest/highest price and last status, and its
-  quick actions can run a check now or delete the product.
+  quick actions can run a check now or delete the product (deleting
+  takes two clicks: once to arm, once to confirm).
 - If a site redesign breaks the saved selector, replace it from the
   dashboard's Price selector section (CSS, `xpath=...` or a SelectorsHub
-  `page.locator('...')`); the previous selector is kept for restore and
-  a verification check starts right away.
+  `page.locator('...')`); the previous selector is kept for restore,
+  syntactically invalid selectors are rejected before saving, and a
+  verification check starts right away.
 - To route checks for this product through a residential proxy, use the
   **Residential proxy** dropdown in the dashboard's Quick actions
   (`Auto` / `Always` / `Never` — see the
@@ -174,8 +181,10 @@ repository:
 - `data/screenshots/` with the reference images produced by GitHub
   Actions, stored via Git LFS (see `.gitattributes`)
 
-Everything tracked in your fork is visible to anyone who can see that
-repository.
+Everything tracked in your copy is visible to anyone who can see that
+repository. Forks are always public; a repository created from this
+template can be private — choose Private there if your tracked items
+should stay visible only to you.
 
 ## GitHub Actions
 
@@ -229,7 +238,7 @@ enough for one check run. This was tested with RoundProxies residential
 proxies; other providers with the same HTTP `USER:PASS@HOST:PORT` format
 work the same way.
 
-**2) Add it as a secret in your fork.** In your fork go to
+**2) Add it as a secret in your copy.** In your copy go to
 **Settings → Secrets and variables → Actions → Repository secrets →
 New repository secret** and create:
 
@@ -303,6 +312,25 @@ classification flags. Your provider's dashboard shows exact usage.
   redesign, replace the selector in the dashboard instead (step 4).
 - Tor (`USE_TOR`) and `PROXY_URL` are mutually exclusive; leave Tor
   off when using a residential proxy.
+
+## Updating your copy
+
+Copies created from this template are independent — they do not update
+automatically when this repository changes. To move to a newer version:
+
+1. Download the newest code from this repository (**Code → Download
+   ZIP**, or clone it into a separate folder).
+2. In your own repository, replace `extension/`, `backend/`, `.github/`,
+   `.gitignore` and `.gitattributes` with the new versions. Do not
+   overwrite your `data/` folder — it holds your tracked products and
+   history.
+3. Commit and push the updated files to your repository.
+4. Reload the unpacked extension (`chrome://extensions` → Reload) so
+   the browser picks up the new picker/popup/dashboard code. The
+   workflow uses the new backend code from the next run.
+
+Your saved products and history in `data/` are not touched by the
+update itself; check the Actions tab for the first run after pushing.
 
 ## Notes and limitations
 
