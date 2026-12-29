@@ -179,7 +179,10 @@ function renderItem(item) {
   del.type = "button";
   del.className = "delete-btn";
   del.dataset.deleteId = item.id;
-  del.append(iconSvg("trash"), document.createTextNode("Delete"));
+  const deleteLabel = document.createElement("span");
+  deleteLabel.className = "delete-label";
+  deleteLabel.textContent = "Delete";
+  del.append(iconSvg("trash"), deleteLabel);
   del.title = "Delete this product";
   del.setAttribute("aria-label", `Delete ${item.productName || item.pageTitle || "this product"}`);
 
@@ -266,6 +269,22 @@ async function loadList() {
   }
 }
 
+async function refreshSaveAvailability() {
+  try {
+    const tab = await activeTab();
+    const url = tab?.url || "";
+    if (url && !/^https?:\/\//i.test(url)) {
+      saveBtn.disabled = true;
+      saveBtn.title = "Open a product page first — pricePatrol cannot run on this page";
+    } else if (url) {
+      saveBtn.disabled = false;
+      saveBtn.title = "";
+    }
+  } catch {
+    // Leave the button enabled; the click handler reports the error.
+  }
+}
+
 saveBtn.addEventListener("click", async () => {
   try {
     const tab = await activeTab();
@@ -337,7 +356,30 @@ listEl.addEventListener("click", async (e) => {
   e.stopPropagation();
 
   const id = delBtn.dataset.deleteId;
-  if (!confirm("Delete this product?")) return;
+  const deleteLabel = delBtn.querySelector(".delete-label");
+  if (delBtn.dataset.confirming !== "true") {
+    listEl.querySelectorAll("button[data-delete-id].is-confirming").forEach((button) => {
+      if (button === delBtn) return;
+      button.dataset.confirming = "false";
+      button.classList.remove("is-confirming");
+      if (button._confirmTimer) clearTimeout(button._confirmTimer);
+      const otherLabel = button.querySelector(".delete-label");
+      if (otherLabel) otherLabel.textContent = "Delete";
+    });
+    delBtn.dataset.confirming = "true";
+    delBtn.classList.add("is-confirming");
+    if (deleteLabel) deleteLabel.textContent = "Confirm?";
+    delBtn._confirmTimer = setTimeout(() => {
+      delBtn.dataset.confirming = "false";
+      delBtn.classList.remove("is-confirming");
+      if (deleteLabel?.isConnected) deleteLabel.textContent = "Delete";
+    }, 3500);
+    return;
+  }
+  if (delBtn._confirmTimer) clearTimeout(delBtn._confirmTimer);
+  delBtn.dataset.confirming = "false";
+  delBtn.classList.remove("is-confirming");
+  if (deleteLabel) deleteLabel.textContent = "Deleting…";
 
   // Disable every delete button while one deletion is running so rapid
   // clicks cannot start overlapping writes to prices.json.
@@ -348,6 +390,7 @@ listEl.addEventListener("click", async (e) => {
     renderList(renderedItems);
     setStatus("Product deleted.", "success");
   } catch (error) {
+    if (deleteLabel) deleteLabel.textContent = "Delete";
     setStatus("Delete failed: " + (error?.message || String(error)), "error");
   } finally {
     listEl.querySelectorAll("button[data-delete-id]").forEach((button) => { button.disabled = false; });
@@ -355,5 +398,6 @@ listEl.addEventListener("click", async (e) => {
 });
 
 renderLoading();
+refreshSaveAvailability();
 loadSettingsLine();
 loadList();

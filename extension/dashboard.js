@@ -41,7 +41,7 @@ const modalPrevEl = document.getElementById("modal-prev");
 const modalNextEl = document.getElementById("modal-next");
 const modalOpenScreenshotEl = document.getElementById("modal-open-screenshot");
 
-const DATE_TIME_FORMAT = new Intl.DateTimeFormat(undefined, {
+const DATE_TIME_FORMAT = new Intl.DateTimeFormat("bg-BG", {
   day: "numeric",
   month: "short",
   year: "numeric",
@@ -52,6 +52,8 @@ const DATE_TIME_FORMAT = new Intl.DateTimeFormat(undefined, {
 let currentProduct = null;
 let currentSettings = null;
 let records = [];
+const TIMELINE_VISIBLE_LIMIT = 50;
+let timelineShowAll = false;
 let currentModalIndex = -1;
 let checkPollTimer = null;
 let lastFocusBeforeModal = null;
@@ -362,8 +364,10 @@ function validateSelectorSyntax(selector) {
   return text;
 }
 
-function setSelectorStatus(message) {
-  if (selectorStatusEl) selectorStatusEl.textContent = message || "";
+function setSelectorStatus(message, kind = "") {
+  if (!selectorStatusEl) return;
+  selectorStatusEl.textContent = message || "";
+  selectorStatusEl.dataset.kind = kind;
 }
 
 function renderSelectorSetting(target) {
@@ -375,11 +379,17 @@ function renderSelectorSetting(target) {
 }
 
 function drawChart(rows) {
-  const points = rows.filter((record) => Number.isFinite(record.amount));
-  if (!points.length) {
+  const allPoints = rows.filter((record) => Number.isFinite(record.amount));
+  if (!allPoints.length) {
     timelineChartHostEl.innerHTML = `<div class="empty">No numeric price history is available yet.</div>`;
     timelineLegendEl.classList.add("hidden");
     return;
+  }
+  const CHART_POINT_LIMIT = 240;
+  let points = allPoints;
+  if (allPoints.length > CHART_POINT_LIMIT) {
+    const step = (allPoints.length - 1) / (CHART_POINT_LIMIT - 1);
+    points = Array.from({ length: CHART_POINT_LIMIT }, (_, i) => allPoints[Math.round(i * step)]);
   }
 
   const width = 1120;
@@ -388,8 +398,8 @@ function drawChart(rows) {
   const paddingY = 34;
   const innerW = width - paddingX * 2;
   const innerH = height - paddingY * 2;
-  const min = Math.min(...points.map((point) => point.amount));
-  const max = Math.max(...points.map((point) => point.amount));
+  const min = Math.min(...allPoints.map((point) => point.amount));
+  const max = Math.max(...allPoints.map((point) => point.amount));
   const span = Math.max(max - min, 1);
   const stepX = points.length === 1 ? 0 : innerW / (points.length - 1);
 
@@ -568,7 +578,13 @@ function renderTimelineList(rows) {
     return;
   }
 
-  timelineListEl.innerHTML = rows.map((record, index) => {
+  const visibleRows = timelineShowAll ? rows : rows.slice(-TIMELINE_VISIBLE_LIMIT);
+  const hiddenCount = rows.length - visibleRows.length;
+  const showAllMarkup = hiddenCount > 0
+    ? `<button type="button" class="toggle-btn timeline-show-all" id="timeline-show-all">Show all ${rows.length} records (showing latest ${visibleRows.length})</button>`
+    : "";
+  timelineListEl.innerHTML = showAllMarkup + visibleRows.map((record) => {
+    const index = record.index;
     const kind = record.kind;
     const statusClass = kind === "increase" ? "changed" : kind === "decrease" ? "good" : kind === "error" ? "error" : kind === "baseline" ? "baseline" : "unchanged";
     const deltaText = record.isFirstReference ? "First reference" : formatDelta(record.deltaAmount, record.deltaPercent);
@@ -591,6 +607,10 @@ function renderTimelineList(rows) {
 
   timelineListEl.querySelectorAll("button.timeline-row").forEach((button) => {
     button.addEventListener("click", () => openRecord(Number(button.dataset.index), button));
+  });
+  timelineListEl.querySelector("#timeline-show-all")?.addEventListener("click", () => {
+    timelineShowAll = true;
+    renderTimelineList(records);
   });
 }
 
@@ -869,13 +889,13 @@ proxyModeEl?.addEventListener("change", async () => {
       }
       try {
         await dispatchWorkflow();
-        setProductActionStatus("Proxy mode saved (Always). A check was started — watch the status here.");
+        setProductActionStatus("Proxy mode saved (Always). A check was started — watch the status here.", "success");
         pollCheckRun({ afterId, startedAt: Date.now() });
       } catch {
-        setProductActionStatus("Proxy mode saved (Always). It will apply from the next scheduled check.");
+        setProductActionStatus("Proxy mode saved (Always). It will apply from the next scheduled check.", "success");
       }
     } else {
-      setProductActionStatus(`Proxy mode saved (${nextMode}). It applies from the next check.`);
+      setProductActionStatus(`Proxy mode saved (${nextMode}). It applies from the next check.`, "success");
     }
   } catch (error) {
     renderProxyMode(currentProduct);
@@ -885,8 +905,10 @@ proxyModeEl?.addEventListener("change", async () => {
   }
 });
 
-function setProductActionStatus(message) {
-  if (productActionStatusEl) productActionStatusEl.textContent = message || "";
+function setProductActionStatus(message, kind = "") {
+  if (!productActionStatusEl) return;
+  productActionStatusEl.textContent = message || "";
+  productActionStatusEl.dataset.kind = kind;
 }
 
 const RUN_CHECK_POLL_MS = 10000;
@@ -914,7 +936,7 @@ function finishCheckPolling(message) {
   stopCheckPolling();
   setProductActionsBusy(false);
   if (runCheckEl) runCheckEl.textContent = "Run check now";
-  setProductActionStatus(message);
+  setProductActionStatus(message, "success");
 }
 
 function pollCheckRun({ afterId = null, onlyId = null, startedAt = Date.now() } = {}) {
@@ -1011,11 +1033,26 @@ runCheckEl?.addEventListener("click", async () => {
   }
 });
 
+let deleteConfirmTimer = null;
+let deleteOriginalText = "Delete product";
+
 deleteProductEl?.addEventListener("click", async () => {
   if (!currentProduct) return;
-  const name = currentProduct.productName || currentProduct.pageTitle || currentProduct.hostname || "this product";
-  if (!confirm(`Delete ${name} and all its history? This cannot be undone.`)) return;
-  const originalText = deleteProductEl.textContent;
+  if (deleteProductEl.dataset.confirming !== "true") {
+    deleteOriginalText = deleteProductEl.textContent;
+    deleteProductEl.dataset.confirming = "true";
+    deleteProductEl.classList.add("is-confirming");
+    deleteProductEl.textContent = "Click again to confirm delete";
+    deleteConfirmTimer = setTimeout(() => {
+      deleteProductEl.dataset.confirming = "false";
+      deleteProductEl.classList.remove("is-confirming");
+      deleteProductEl.textContent = deleteOriginalText;
+    }, 4000);
+    return;
+  }
+  if (deleteConfirmTimer) clearTimeout(deleteConfirmTimer);
+  deleteProductEl.dataset.confirming = "false";
+  deleteProductEl.classList.remove("is-confirming");
   deleteProductEl.disabled = true;
   deleteProductEl.textContent = "Deleting…";
   try {
@@ -1023,7 +1060,7 @@ deleteProductEl?.addEventListener("click", async () => {
     location.href = "popup.html";
   } catch (error) {
     deleteProductEl.disabled = false;
-    deleteProductEl.textContent = originalText;
+    deleteProductEl.textContent = deleteOriginalText;
     setError(error?.message || String(error));
   }
 });
@@ -1050,10 +1087,10 @@ async function applySelector(newSelector) {
     }
     try {
       await dispatchWorkflow();
-      setSelectorStatus("Selector saved. A check was started to verify it — watch the status in Quick actions above.");
+      setSelectorStatus("Selector saved. A check was started to verify it — watch the status in Quick actions above.", "success");
       pollCheckRun({ afterId, startedAt: Date.now() });
     } catch {
-      setSelectorStatus("Selector saved. Starting the verification check failed — it will be verified on the next scheduled check.");
+      setSelectorStatus("Selector saved. Starting the verification check failed — it will be verified on the next scheduled check.", "success");
     }
   } finally {
     if (!checkPollTimer) setProductActionsBusy(false);
@@ -1066,7 +1103,7 @@ selectorSaveEl?.addEventListener("click", async () => {
   try {
     parsed = parseSelectorInput(selectorInputEl?.value || "");
   } catch (error) {
-    setSelectorStatus(error?.message || String(error));
+    setSelectorStatus(error?.message || String(error), "error");
     return;
   }
   if (parsed === currentProduct.selector) {
@@ -1076,7 +1113,7 @@ selectorSaveEl?.addEventListener("click", async () => {
   try {
     await applySelector(parsed);
   } catch (error) {
-    setSelectorStatus(error?.message || String(error));
+    setSelectorStatus(error?.message || String(error), "error");
   }
 });
 
@@ -1092,7 +1129,7 @@ selectorRestoreEl?.addEventListener("click", async () => {
   try {
     await applySelector(currentProduct.selectorBackup);
   } catch (error) {
-    setSelectorStatus(error?.message || String(error));
+    setSelectorStatus(error?.message || String(error), "error");
   }
 });
 

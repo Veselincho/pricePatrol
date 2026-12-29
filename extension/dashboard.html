@@ -280,6 +280,45 @@
       color: var(--danger);
     }
 
+    .danger-btn.is-confirming {
+      background: var(--danger);
+      border-color: var(--danger);
+      color: #fff;
+    }
+
+    #selector-status[data-kind="success"],
+    #product-action-status[data-kind="success"] {
+      color: var(--success);
+      font-weight: 600;
+    }
+
+    #selector-status[data-kind="error"],
+    #product-action-status[data-kind="error"] {
+      color: var(--danger);
+      font-weight: 600;
+    }
+
+    .chart-scroll {
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding-bottom: 4px;
+      scrollbar-gutter: stable;
+    }
+
+    .timeline-show-all {
+      width: 100%;
+      margin-bottom: 2px;
+    }
+
+    .proxy-details summary {
+      cursor: pointer;
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .proxy-details .section-note { margin-top: 8px; }
+
     #product-action-status:empty { display: none; }
 
     .selector-current {
@@ -787,9 +826,12 @@
             <option value="never">Never — direct only</option>
           </select>
         </div>
-        <div class="section-note">The configured proxy comes from the repository settings: a custom <code>PROXY_URL</code> secret, or the optional free VPNGate tunnel (volunteer VPN created inside the Actions job — no account or credentials; slower and less reliable). Credentials are never entered here and never stored in the tracked data.</div>
+        <details class="proxy-details">
+          <summary>How proxy routing works</summary>
+          <div class="section-note">The configured proxy comes from the repository settings: a custom <code>PROXY_URL</code> secret, or the optional free VPNGate tunnel (volunteer VPN created inside the Actions job — no account or credentials; slower and less reliable). Credentials are never entered here and never stored in the tracked data.</div>
+        </details>
         <div class="product-actions">
-          <button id="run-check" class="toggle-btn" type="button">Run check now</button>
+          <button id="run-check" class="toggle-btn primary-btn" type="button">Run check now</button>
           <button id="delete-product" class="toggle-btn danger-btn" type="button">Delete product</button>
         </div>
         <div id="product-action-status" class="section-note" role="status" style="margin: 0;"></div>
@@ -825,7 +867,7 @@
       <div id="timeline-wrap" class="timeline-wrap">
         <div id="timeline-loading" class="timeline-loading">Loading timeline…</div>
         <div id="timeline-tooltip" class="timeline-tooltip" aria-hidden="true"></div>
-        <div id="timeline-chart-host"></div>
+        <div class="chart-scroll"><div id="timeline-chart-host"></div></div>
         <div id="timeline-legend" class="timeline-legend hidden" aria-label="Timeline legend"></div>
         <div id="timeline-list" class="timeline-list"></div>
       </div>

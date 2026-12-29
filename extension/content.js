@@ -11,6 +11,7 @@
   let selectedElement = null;
   let currentDraft = null;
   let editor = null;
+  let editorKeydownHandler = null;
 
   const box = document.createElement("div");
   Object.assign(box.style, {
@@ -25,6 +26,7 @@
   });
 
   const banner = document.createElement("div");
+  banner.className = "pricepatrol-ui";
   banner.textContent = "pricePatrol: click the price · Esc to cancel";
   Object.assign(banner.style, {
     position: "fixed",
@@ -60,8 +62,45 @@
     box.style.display = "none";
   }
 
+  function refreshBox() {
+    if (box.style.display === "none") return;
+    const el = hovered || selectedElement;
+    if (el) placeBox(el);
+  }
+
+  function onBoxViewportChange() {
+    refreshBox();
+  }
+
+  function addBoxViewportListeners() {
+    document.addEventListener("scroll", onBoxViewportChange, true);
+    window.addEventListener("resize", onBoxViewportChange);
+  }
+
+  function removeBoxViewportListeners() {
+    document.removeEventListener("scroll", onBoxViewportChange, true);
+    window.removeEventListener("resize", onBoxViewportChange);
+  }
+
+  // Host pages restyle buttons/inputs aggressively; pin the few properties
+  // our injected UI depends on, scoped to our overlay and toast/banner.
+  function ensureEditorStyles() {
+    if (document.getElementById("pricepatrol-editor-style")) return;
+    const style = document.createElement("style");
+    style.id = "pricepatrol-editor-style";
+    style.textContent = [
+      "#pricepatrol-editor-overlay, #pricepatrol-editor-overlay *, .pricepatrol-ui { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif !important; }",
+      "#pricepatrol-editor-overlay *, #pricepatrol-editor-overlay *::before, #pricepatrol-editor-overlay *::after { box-sizing: border-box !important; }",
+      "#pricepatrol-editor-overlay button { font-size: inherit !important; }",
+      "#pricepatrol-editor-overlay input, #pricepatrol-editor-overlay select { color: #111827 !important; background-color: #ffffff !important; }",
+      "#pricepatrol-editor-overlay input::placeholder { color: #9ca3af !important; }",
+    ].join("\n");
+    document.documentElement.append(style);
+  }
+
   function toast(text, ok = true, timeoutMs = 3500) {
     const t = document.createElement("div");
+    t.className = "pricepatrol-ui";
     t.textContent = text;
     Object.assign(t.style, {
       position: "fixed",
@@ -590,7 +629,10 @@
     document.removeEventListener("keydown", onKey, true);
     banner.remove();
     document.documentElement.style.cursor = "";
-    if (!keepBox) hideBox();
+    if (!keepBox) {
+      hideBox();
+      if (!editor) removeBoxViewportListeners();
+    }
   }
 
   function onClick(e) {
@@ -607,9 +649,16 @@
   }
 
   function closeEditor({ keepHighlight = false } = {}) {
+    if (editorKeydownHandler) {
+      document.removeEventListener("keydown", editorKeydownHandler, true);
+      editorKeydownHandler = null;
+    }
     if (editor) editor.remove();
     editor = null;
-    if (!keepHighlight) hideBox();
+    if (!keepHighlight) {
+      hideBox();
+      removeBoxViewportListeners();
+    }
   }
 
   function openEditor(el, draftError = "") {
@@ -653,6 +702,7 @@
 
     closeEditor({ keepHighlight: false });
     showBox(resolvedEl);
+    addBoxViewportListeners();
 
     editor = document.createElement("div");
     Object.assign(editor.style, {
@@ -666,6 +716,9 @@
       padding: "16px",
       boxSizing: "border-box",
     });
+    editor.id = "pricepatrol-editor-overlay";
+    editor.setAttribute("role", "dialog");
+    editor.setAttribute("aria-modal", "true");
 
     const panel = document.createElement("div");
     Object.assign(panel.style, {
@@ -681,6 +734,8 @@
     });
 
     const title = document.createElement("h2");
+    title.id = "pricepatrol-editor-title";
+    editor.setAttribute("aria-labelledby", "pricepatrol-editor-title");
     title.textContent = rawText ? "Confirm the record" : "Enter the value manually";
     Object.assign(title.style, { margin: "0 0 8px", fontSize: "18px" });
 
@@ -1292,6 +1347,49 @@
     actions.append(cancelBtn, saveBtn);
     panel.append(title, note, error, preview, valueWrap, currencyWrap, nameWrap, screenshotWrap, selectorWrap, actions);
     editor.append(panel);
+
+    editor.addEventListener("click", (event) => {
+      if (event.target === editor) closeEditor({ keepHighlight: false });
+    });
+    editorKeydownHandler = (event) => {
+      if (!editor) return;
+      if (event.key === "Escape") {
+        event.preventDefault();
+        event.stopPropagation();
+        const returnTo = selectedElement;
+        closeEditor({ keepHighlight: false });
+        if (returnTo) {
+          try {
+            returnTo.tabIndex = -1;
+            returnTo.focus({ preventScroll: true });
+          } catch { /* element may not be focusable */ }
+        }
+        return;
+      }
+      if (event.key === "Enter" && (event.target === selectorEditInput || event.target === advancedInput)) {
+        event.preventDefault();
+        event.stopPropagation();
+        submit();
+        return;
+      }
+      if (event.key !== "Tab") return;
+      const focusables = [...editor.querySelectorAll('button:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])')]
+        .filter((el) => el.getClientRects().length > 0);
+      if (!focusables.length) return;
+      const first = focusables[0];
+      const last = focusables.at(-1);
+      if (!editor.contains(document.activeElement)) {
+        event.preventDefault();
+        first.focus();
+      } else if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    };
+    document.addEventListener("keydown", editorKeydownHandler, true);
     document.documentElement.append(editor);
     valueInput.focus();
     valueInput.select();
@@ -1301,6 +1399,8 @@
     if (active) return;
     active = true;
     hovered = null;
+    ensureEditorStyles();
+    addBoxViewportListeners();
     document.documentElement.append(box, banner);
     document.documentElement.style.cursor = "crosshair";
     document.addEventListener("mousemove", onMove, true);

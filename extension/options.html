@@ -15,8 +15,27 @@
     button { border: 0; border-radius: 8px; padding: 10px 14px; font: inherit; cursor: pointer; }
     #save { background: #2563eb; color: #fff; }
     #status { margin-top: 12px; min-height: 20px; color: #047857; }
+    #status[data-kind="error"] { color: #dc2626; }
     .hint { font-size: 13px; color: #6b7280; margin-top: 6px; }
     code { background: #eef2ff; padding: 2px 6px; border-radius: 6px; }
+    .token-toggle { background: none; border: 0; color: #2563eb; padding: 4px 0; font-size: 13px; cursor: pointer; }
+    .proxy-details summary { cursor: pointer; color: #4b5563; font-weight: 600; font-size: 13px; margin-top: 6px; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0b1220; color: #e5e7eb; }
+      .card { background: #101826; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+      p { color: #9ca3af; }
+      input { background: #0f1724; border-color: #2a3952; color: #e5e7eb; }
+      #status { color: #4ade80; }
+      #status[data-kind="error"] { color: #f87171; }
+      .hint { color: #94a3b8; }
+      code { background: #1e2a44; color: #93c5fd; }
+      .token-toggle { color: #93c5fd; }
+      .proxy-details summary { color: #9ca3af; }
+    }
+    @media (max-width: 640px) {
+      .row { grid-template-columns: 1fr; }
+      .actions { flex-wrap: wrap; }
+    }
   </style>
 </head>
 <body>
@@ -37,17 +56,21 @@
       <div>
         <label for="token">GitHub Personal Access Token</label>
         <input id="token" type="password" placeholder="ghp_..." autocomplete="new-password" spellcheck="false" />
+        <div><button id="token-toggle" type="button" class="token-toggle">Show token</button></div>
         <div class="hint">For fine-grained tokens, grant Contents: read/write and Actions: read/write.</div>
+        <details class="proxy-details">
+          <summary>Advanced: proxy configuration</summary>
         <div class="hint">Residential proxy credentials are intentionally <strong>not</strong> collected here. If the price checker should route through a proxy, set the proxy address as the <code>PROXY_URL</code> repository secret in GitHub (Settings → Secrets and variables → Actions) of the repository above. Never paste proxy credentials into this extension or into tracked data files. Free alternative, on by default: the workflow first tries a volunteer VPN tunnel (VPNGate) inside the job — slower and less reliable, no account or setting needed — and falls back to the secret when no candidate passes; set the repository <em>variable</em> <code>PROXY_PROVIDER</code> to <code>custom</code> only to turn that off and use the secret alone. See the README's Residential proxy section.</div>
+                </details>
       </div>
     </div>
 
     <div class="actions">
-      <button id="save">Save settings</button>
+      <button id="save" type="button">Save settings</button>
       <button id="open-popup" type="button">Close window</button>
     </div>
 
-    <div id="status"></div>
+    <div id="status" role="status" aria-live="polite"></div>
   </div>
   <script type="module" src="options.js"></script>
 </body>
