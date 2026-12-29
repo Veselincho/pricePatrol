@@ -26,10 +26,16 @@ Set up your own copy in a few steps:
   your copy once so GitHub enables workflows there.
 - [ ] In your copy go to **Settings → Actions → General → Workflow
   permissions** and select **Read and write permissions**.
-- [ ] **Load the extension:** Chrome / Edge / Brave —
-  `chrome://extensions`, Developer mode on, **Load unpacked**, select
-  the `extension/` folder. Firefox — `about:debugging`,
-  **Load Temporary Add-on**, select `extension/manifest.json`.
+- [ ] **Download your copy to your computer:** on your repository page
+  click the green **Code** button → **Download ZIP**, then unzip it
+  somewhere permanent (e.g. `Documents/pricePatrol`). Keep that folder —
+  the browser loads the extension from it, so do not delete it. (If you
+  use git, `git clone` your copy instead.)
+- [ ] **Load the extension from the unzipped folder:** Chrome / Edge /
+  Brave — `chrome://extensions`, Developer mode on, **Load unpacked**,
+  select the `extension/` folder **inside the unzipped copy**. Firefox —
+  `about:debugging`, **Load Temporary Add-on**, select the
+  `extension/manifest.json` file inside it.
 - [ ] Open the extension **Settings** and enter: your copy as
   `owner/repo`, branch `main`, and a fine-grained GitHub PAT scoped
   to **that repository only** with **Contents: Read and write** and
@@ -102,13 +108,22 @@ the repo. Without it, the automation will not be able to update the data.
 
 ### 2) Connect the extension to your repository
 
-Load the `extension/` folder as an unpacked extension:
+First download your copy to your computer: on your repository page
+click **Code → Download ZIP** and unzip it somewhere permanent (or
+`git clone` it). The browser will load the extension from inside that
+unzipped folder, so keep the folder where it is — moving or deleting
+it breaks the unpacked load until you point the browser at the new
+location.
+
+Then load the `extension/` folder inside it as an unpacked extension:
 
 - **Chrome / Edge / Brave** — open `chrome://extensions` (or
   `edge://extensions`), enable **Developer mode**, click **Load unpacked**,
-  and select the `extension/` folder.
+  and select the `extension/` folder inside your unzipped copy.
 - **Firefox** — open `about:debugging#/runtime/this-firefox`, click
-  **Load Temporary Add-on**, and select `extension/manifest.json`.
+  **Load Temporary Add-on**, and select the `extension/manifest.json`
+  file inside your unzipped copy. Temporary add-ons disappear when
+  Firefox restarts, so repeat this step after restarting Firefox.
 
 Then open **Settings** inside the extension and enter:
 
